@@ -8,45 +8,106 @@
   const esc = U.esc;
   UI.me = () => H.G && H.G.C[H.G.player];
 
+  // ---------- Nur ändern, was sich wirklich geändert hat ----------
+  // Statt innerHTML komplett zu ersetzen, wird der vorhandene Baum angeglichen: kein Flackern,
+  // Scrollposition, Hover, Animationen und angefangene Klicks bleiben erhalten.
+  const tplEl = document.createElement('template');
+  function morphAttrs(a, b) {
+    const ba = b.attributes; for (let i = ba.length - 1; i >= 0; i--) { const n = ba[i].name, v = ba[i].value; if (a.getAttribute(n) !== v) a.setAttribute(n, v); }
+    const aa = a.attributes; for (let i = aa.length - 1; i >= 0; i--) { const n = aa[i].name; if (!b.hasAttribute(n)) a.removeAttribute(n); }
+  }
+  function morphKids(a, b) {
+    let x = a.firstChild, y = b.firstChild;
+    while (y) {
+      const ny = y.nextSibling;
+      if (!x) { a.appendChild(y); y = ny; continue; }
+      const nx = x.nextSibling;
+      if (x.nodeType === y.nodeType && x.nodeName === y.nodeName && (x.nodeType !== 1 || (x.id || '') === (y.id || ''))) {
+        if (x.nodeType === 1) {
+          const tag = x.nodeName, focused = document.activeElement === x;
+          const want = tag === 'SELECT' ? ((y.querySelector('option[selected]') || y.querySelector('option') || {}).value) : null;
+          morphAttrs(x, y);
+          if (tag === 'INPUT') { if (!focused && x.value !== y.value) x.value = y.value; if (x.checked !== y.checked) x.checked = y.checked; }
+          else if (tag === 'TEXTAREA') { if (!focused && x.value !== y.value) x.value = y.value; }
+          else { morphKids(x, y); if (tag === 'SELECT' && !focused && want !== undefined && x.value !== want) x.value = want; }
+        } else if (x.nodeValue !== y.nodeValue) x.nodeValue = y.nodeValue;
+      } else a.replaceChild(y, x);
+      x = nx; y = ny;
+    }
+    while (x) { const nx = x.nextSibling; a.removeChild(x); x = nx; }
+  }
+  UI.morph = function (el, html) { tplEl.innerHTML = html; morphKids(el, tplEl.content); tplEl.innerHTML = ''; };
+
   // ---------- Symbole ----------
   const IC = {
-    pol: '<path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M2.5 10h19L12 3z"/>',
-    tech: '<path d="M9 3h6M10 3v6l-5.2 9a2 2 0 0 0 1.7 3h11a2 2 0 0 0 1.7-3L14 9V3M7.5 15h9"/>',
-    focus: '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z"/>',
-    dip: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>',
-    build: '<path d="M4 20l8.5-8.5"/><path d="M10 7l7 7 3-3-4-4 1-1-2-2-3 1z"/>',
-    prod: '<path d="M3 21V10l6 4v-4l6 4V5h6v16zM7 17h2M12 17h2M17 17h2"/>',
-    army: '<path d="M4 15a8 8 0 0 1 16 0v1H4zM2 16h20v2H2zM12 7v9"/>',
-    air: '<path d="M12 2c1 0 1.6 1.5 1.6 4v3.5L22 14v2l-8.4-2.4V18l2.4 1.8V21L12 20l-4 1v-1.2L10.4 18v-4.4L2 16v-2l8.4-4.5V6c0-2.5.6-4 1.6-4z"/>',
-    navy: '<circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3c0 5 4 9 9 9s9-4 9-9h-2M8 11h8"/>',
-    trade: '<path d="M4 8h14l-3-3M20 16H6l3 3"/>', menu: '<path d="M4 6h16M4 12h16M4 18h16"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
-    pause: '<path d="M8 5v14M16 5v14"/>', play: '<path d="M7 4l13 8-13 8z"/>', plus: '<path d="M12 5v14M5 12h14"/>', minus: '<path d="M5 12h14"/>',
-    fast: '<path d="M4 5l8 7-8 7zM13 5l8 7-8 7z"/>', slow: '<path d="M20 5l-8 7 8 7zM11 5l-8 7 8 7z"/>',
-    pp: '<circle cx="12" cy="10" r="6"/><path d="M8.5 15L7 22l5-2.5 5 2.5-1.5-7"/>', stab: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
-    ws: '<path d="M7 21v-4l-2-3v-4a1.5 1.5 0 0 1 3 0V8.5a1.5 1.5 0 0 1 3 0V8a1.5 1.5 0 0 1 3 0v.5a1.5 1.5 0 0 1 3 0V14l-2 3v4M8 10v2.5M11 8.5v3M14 8.5v3M5 13.5c1.6-1 4-1 5.5.6"/>', mp: '<circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/>',
-    mil: '<circle cx="12" cy="12" r="7"/><path d="M12 2v6M12 16v6M2 12h6M16 12h6"/>', dock: '<path d="M3 16l2 5h14l2-5zM5 16V9h14v7M9 9V5h6v4M12 5V2"/>',
-    oil: '<path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/>', steel: '<path d="M6 8h12l3 9H3z"/>',
-    tension: '<path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2.5-7 2 1 3 2.5 3.5 4 .5-2 0-5 0-9z"/>',
-    warn: '<path d="M12 3l10 18H2zM12 10v5M12 18v.5"/>', info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.5"/>',
-    layers: '<path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5M3 17l9 5 9-5"/>', zin: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M8 11h6M11 8v6"/>', zout: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M8 11h6"/>',
-    target: '<circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>', save: '<path d="M5 3h12l4 4v14H3V3zM7 3v6h9V3M7 21v-7h10v7"/>',
-    sound: '<path d="M3 9v6h4l5 4V5L7 9zM16 9a4 4 0 0 1 0 6"/>', help: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17v.5"/>',
-    trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14"/>', up: '<path d="M12 19V5M5 12l7-7 7 7"/>', down: '<path d="M12 5v14M5 12l7 7 7-7"/>', check: '<path d="M4 12l5 5L20 6"/>',
-    lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-    flag: '<path d="M5 21V4M5 4h13l-3 4 3 4H5"/>', battle: '<path d="M5 3l9 9M19 3l-9 9M3 17l4 4M21 17l-4 4M7 21l3-3M17 21l-3-3M10 14l-4 4M14 14l4 4M5 3v3M5 3h3M19 3v3M19 3h-3"/>',
-    halt: '<rect x="6" y="6" width="12" height="12" rx="1"/>', split: '<path d="M12 3v6M12 9l-6 6v6M12 9l6 6v6"/>',
-    group: '<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 14.3c.6-.2 1.3-.3 2-.3 3.3 0 6 2.7 6 6"/>',
-    list: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>', gear: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>',
-    fort: '<path d="M4 21V9h3V6h3v3h4V6h3v3h3v12zM10 21v-5h4v5"/>', infra: '<path d="M8 3L4 21M16 3l4 18M12 4v3M12 10v4M12 17v4"/>',
-    eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', music: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
-    home: '<path d="M3 11l9-8 9 8M5 10v11h14V10"/>', right: '<path d="M9 5l7 7-7 7"/>', left: '<path d="M15 5l-7 7 7 7"/>', star: '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z"/>',
-    nuke: '<circle cx="12" cy="12" r="2.2"/><path d="M12 3a9 9 0 0 0-4.5 1.2l2.7 4.7a3.6 3.6 0 0 1 3.6 0l2.7-4.7A9 9 0 0 0 12 3zM3.3 14.3A9 9 0 0 0 7.5 19.8l2.7-4.7a3.6 3.6 0 0 1-1.8-3.1H3a9 9 0 0 0 .3 2.3zM20.7 14.3a9 9 0 0 1-4.2 5.5l-2.7-4.7a3.6 3.6 0 0 0 1.8-3.1H21a9 9 0 0 1-.3 2.3z"/>',
-    civ: '<path d="M3 21V10l6 4v-4l6 4V5h6v16zM7 17h2M12 17h2M17 17h2"/>', ref: '<path d="M6 21V9h5v12M13 21V5h5v16M3 21h18M8 9V6M15.5 5V3"/>', aa: '<path d="M4 20h16M12 20v-6M12 14L5 5M12 14l7-9M12 14V4"/>', port: '<circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 12H3c0 5 4 9 9 9s9-4 9-9h-2M8 11h8"/>',
-    sword: '<path d="M14.5 3H21v6.5L9 21.5l-2-2-2.5 2.5-2-2L5 17.5l-2-2z"/>',
-    front: '<path d="M2 17c3.3-3 6.7-3 10 0s6.7 3 10 0"/><path d="M4.5 15.2L7 9.5l2.2 4.8M14.8 18.6l2.4-5.6 2.3 4.6"/>',
-    offense: '<path d="M3 20c5-1.5 9.5-5.5 12.5-12"/><path d="M10.6 7.4L16.4 6l1.6 5.6"/>', edit: '<path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/>',
+    pol: '<path class="d" d="M8 9a4 4 0 0 1 8 0zM4 17.5h16V20H4z"/><path d="M12 3.2V5M8 9a4 4 0 0 1 8 0M3.5 9h17M6 11.5v5.5M10 11.5v5.5M14 11.5v5.5M18 11.5v5.5M4 17.5h16M3 20.5h18"/>',
+    tech: '<path class="d" d="M6.6 15h10.8l2 3.4a1.7 1.7 0 0 1-1.5 2.6H6.1a1.7 1.7 0 0 1-1.5-2.6z"/><path d="M9.2 3h5.6M10.3 3v6.2L4.6 18.4A1.7 1.7 0 0 0 6.1 21h11.8a1.7 1.7 0 0 0 1.5-2.6L13.7 9.2V3M6.8 15h10.4"/><circle class="s" cx="10.6" cy="18.2" r="1"/><circle class="s" cx="13.8" cy="17.3" r=".75"/>',
+    focus: '<circle class="d" cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="9"/><path class="s" d="M12 4.2l2.1 5.7 5.7 2.1-5.7 2.1-2.1 5.7-2.1-5.7L4.2 12l5.7-2.1z"/><circle cx="12" cy="12" r="1" fill="#000" fill-opacity=".35" stroke="none"/>',
+    dip: '<circle class="d" cx="12" cy="10" r="6.8"/><circle cx="12" cy="10" r="6.8"/><path d="M5.4 7.8h13.2M5.4 12.2h13.2M12 3.2c-2.6 2.1-2.6 11.5 0 13.6M12 3.2c2.6 2.1 2.6 11.5 0 13.6M19.6 4.3A9 9 0 0 1 6.4 17.5M12 19v2M8.5 21.2h7"/>',
+    build: '<path class="d" d="M15.8 10.4h3.4V13h-3.4zM2.5 4.6H5V7H2.5z"/><path d="M3.5 21h8M6 21V4.6M9 21V4.6M6 7.5l3 3M9 10.5l-3 3M6 13.5l3 3M9 16.5l-3 3M2.5 4.6h19M2.5 4.6L7.5 2l14 2.6M17.5 4.6v5.8M15.8 10.4h3.4V13h-3.4z"/>',
+    prod: '<path class="d" d="M3 12.6l4.4 2.8v-2.8l4.4 2.8v-2.8l4.4 2.8V21H3z"/><path d="M3 21v-8.4l4.4 2.8v-2.8l4.4 2.8v-2.8l4.4 2.8V7.5h3.6V21M2 21h20M5.8 18h2M10.2 18h2"/><path d="M18 4.8c.3-1.4 2-1 2.4-2.3"/>',
+    army: '<path class="d" d="M3 15.4l1.9-.3C5.2 10 8.4 6.7 12.5 6.7c4.2 0 7 3.4 7 8l2.6 3.9C16 18.6 8.6 17.4 3 15.4z"/><path d="M3 15.4l1.9-.3C5.2 10 8.4 6.7 12.5 6.7c4.2 0 7 3.4 7 8l2.6 3.9C16 18.6 8.6 17.4 3 15.4zM4.9 15.1c4.6 1.3 9.6 1.9 14.6 1.9"/><circle class="s" cx="15.6" cy="11.4" r="1"/>',
+    air: '<path class="d" d="M2.5 11.2l9.2-1.4h.6l9.2 1.4v2.3l-9.2.7h-.6l-9.2-.7z"/><path d="M12 3.6c.8 0 1.2 1.2 1.2 2.6v11.6l2.8 1.6v1.3l-4-.7-4 .7v-1.3l2.8-1.6V6.2c0-1.4.4-2.6 1.2-2.6zM2.5 11.2l9.2-1.4M21.5 11.2l-9.2-1.4M2.5 11.2v2.3l8.5.7M21.5 11.2v2.3l-8.5.7M9.4 3h5.2"/>',
+    navy: '<path class="d" d="M2 14.5h20l-2.4 4.5H4.6z"/><path d="M2 14.5h20l-2.4 4.5H4.6zM6.5 14.5v-2.4h3.6V9h3.8v3.1h3.6v2.4M12 9V4.5M10.2 6.2h3.6M17.5 12.4l3.3-.9M6.5 12.4l-3.3-.9"/>',
+    trade: '<path d="M4 8.5h14M14.5 5L18 8.5 14.5 12M20 15.5H6M9.5 12L6 15.5 9.5 19"/>',
+    menu: '<path d="M4 6.5h16M4 12h16M4 17.5h16"/>',
+    x: '<path d="M6 6l12 12M18 6L6 18"/>',
+    pause: '<rect class="s" x="6.3" y="5" width="4" height="14" rx="1"/><rect class="s" x="13.7" y="5" width="4" height="14" rx="1"/>',
+    play: '<path class="s" d="M7.5 5c0-.9 1-1.4 1.7-.9l9.9 6.9c.7.5.7 1.5 0 2l-9.9 6.9c-.7.5-1.7 0-1.7-.9z"/>',
+    plus: '<path d="M12 5v14M5 12h14"/>',
+    minus: '<path d="M5 12h14"/>',
+    fast: '<path class="s" d="M3.5 6.4c0-.8.9-1.2 1.5-.8l7 5.6c.5.4.5 1.2 0 1.6l-7 5.6c-.6.4-1.5 0-1.5-.8zM12 6.4c0-.8.9-1.2 1.5-.8l7 5.6c.5.4.5 1.2 0 1.6l-7 5.6c-.6.4-1.5 0-1.5-.8z"/>',
+    slow: '<path class="s" d="M20.5 6.4c0-.8-.9-1.2-1.5-.8l-7 5.6c-.5.4-.5 1.2 0 1.6l7 5.6c.6.4 1.5 0 1.5-.8zM12 6.4c0-.8-.9-1.2-1.5-.8l-7 5.6c-.5.4-.5 1.2 0 1.6l7 5.6c.6.4 1.5 0 1.5-.8z"/>',
+    pp: '<path class="d" d="M8.7 13.4L7.2 21.5l4.8-2.5 4.8 2.5-1.5-8.1z"/><path d="M8.7 13.4L7.2 21.5l4.8-2.5 4.8 2.5-1.5-8.1"/><circle class="d" cx="12" cy="8.6" r="6"/><circle cx="12" cy="8.6" r="6"/><path class="s" d="M12.00 5.30L12.88 7.69L15.42 7.79L13.43 9.36L14.12 11.81L12.00 10.40L9.88 11.81L10.57 9.36L8.58 7.79L11.12 7.69z"/>',
+    stab: '<path class="d" d="M12 2.8l8 3v6.1c0 5-3.4 8.2-8 9.3-4.6-1.1-8-4.3-8-9.3V5.8z"/><path d="M12 2.8l8 3v6.1c0 5-3.4 8.2-8 9.3-4.6-1.1-8-4.3-8-9.3V5.8zM12 2.8v18.4M4 11.2h16"/>',
+    ws: '<path class="d" d="M7.2 21v-3.3C5.8 16.6 5 15 5 13.2V10a1.6 1.6 0 0 1 3.2 0V8.9a1.6 1.6 0 0 1 3.2 0v-.4a1.6 1.6 0 0 1 3.2 0v.4a1.6 1.6 0 0 1 3.2 0v4.9c0 1.8-.8 3.2-2 4.1V21z"/><path d="M7.2 21v-3.3C5.8 16.6 5 15 5 13.2V10a1.6 1.6 0 0 1 3.2 0V8.9a1.6 1.6 0 0 1 3.2 0v-.4a1.6 1.6 0 0 1 3.2 0v.4a1.6 1.6 0 0 1 3.2 0v4.9c0 1.8-.8 3.2-2 4.1V21M8.2 10v2.4M11.4 8.9v3M14.6 8.9v3M5 13.1c1.7-1.2 4.6-1.4 6.6.5"/>',
+    mp: '<path class="d" d="M4.5 21c0-4.2 3.4-7.4 7.5-7.4s7.5 3.2 7.5 7.4z"/><path d="M4.5 21c0-4.2 3.4-7.4 7.5-7.4s7.5 3.2 7.5 7.4M9.6 13.9l2.4 3 2.4-3"/><circle cx="12" cy="7.6" r="3.6"/>',
+    mil: '<path class="d" d="M9 9.6c0-3.5 1.4-6 3-7.1 1.6 1.1 3 3.6 3 7.1V19H9z"/><path d="M9 9.6c0-3.5 1.4-6 3-7.1 1.6 1.1 3 3.6 3 7.1V19H9zM9 10h6M9 16h6M7.8 19h8.4v2.3H7.8z"/>',
+    dock: '<path class="d" d="M2.5 14.2h13.5l-2.2 4H4.6z"/><path d="M2.5 14.2h13.5l-2.2 4H4.6zM6 14.2v-2.4h5.5v2.4M19.5 21V4.5h-8.5M19.5 4.5l2 2M14 4.5v4.2M2 21h20"/><path class="s" d="M12.8 8.7h2.4v1.8h-2.4z"/>',
+    oil: '<path class="d" d="M12 2.8c4 5 6 8 6 11.2a6 6 0 0 1-12 0c0-3.2 2-6.2 6-11.2z"/><path d="M12 2.8c4 5 6 8 6 11.2a6 6 0 0 1-12 0c0-3.2 2-6.2 6-11.2zM9 14.4a3 3 0 0 0 2.6 3"/>',
+    steel: '<path class="d" d="M4.5 4.5h15v3.2h-5.4v8.6h5.4v3.2h-15v-3.2h5.4V7.7H4.5z"/><path d="M4.5 4.5h15v3.2h-5.4v8.6h5.4v3.2h-15v-3.2h5.4V7.7H4.5z"/>',
+    tension: '<path class="d" d="M12 2.5c1 4 6 5.6 6 11.5a6 6 0 0 1-12 0c0-3 1.6-4.4 2.4-6.6 1.6 1 2.6 2.4 3 3.9.6-2.1.3-5.2.6-8.8z"/><path d="M12 2.5c1 4 6 5.6 6 11.5a6 6 0 0 1-12 0c0-3 1.6-4.4 2.4-6.6 1.6 1 2.6 2.4 3 3.9.6-2.1.3-5.2.6-8.8zM12 20a2.5 2.5 0 0 1-2.5-2.5c0-1.6 1.3-2.4 2.5-4 1.2 1.6 2.5 2.4 2.5 4A2.5 2.5 0 0 1 12 20z"/>',
+    warn: '<path class="d" d="M10.3 3.9a2 2 0 0 1 3.4 0l8 13.8a2 2 0 0 1-1.7 3H4a2 2 0 0 1-1.7-3z"/><path d="M10.3 3.9a2 2 0 0 1 3.4 0l8 13.8a2 2 0 0 1-1.7 3H4a2 2 0 0 1-1.7-3zM12 9v5"/><circle class="s" cx="12" cy="17.1" r="1.1"/>',
+    info: '<circle class="d" cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><circle class="s" cx="12" cy="7.6" r="1.15"/>',
+    layers: '<path class="d" d="M12 3l9 5-9 5-9-5z"/><path d="M12 3l9 5-9 5-9-5zM3 12.3l9 5 9-5M3 16.3l9 5 9-5"/>',
+    zin: '<circle class="d" cx="10.5" cy="10.5" r="6.5"/><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3L21 21M7.5 10.5h6M10.5 7.5v6"/>',
+    zout: '<circle class="d" cx="10.5" cy="10.5" r="6.5"/><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3L21 21M7.5 10.5h6"/>',
+    target: '<circle cx="12" cy="12" r="7"/><circle class="s" cx="12" cy="12" r="2"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/>',
+    save: '<path class="d" d="M7 3.5h8V9H7z"/><path d="M4.5 3.5h12l3 3v14h-15zM7 3.5V9h8V3.5M7.5 20.5V14h9v6.5"/>',
+    sound: '<path class="d" d="M3.5 9.5v5h3.8l4.7 4V5.5l-4.7 4z"/><path d="M3.5 9.5v5h3.8l4.7 4V5.5l-4.7 4zM15.5 9.2a4 4 0 0 1 0 5.6M18.3 6.6a7.6 7.6 0 0 1 0 10.8"/>',
+    help: '<circle class="d" cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="9"/><path d="M9.4 9.4a2.7 2.7 0 1 1 3.8 2.4c-.8.4-1.2 1-1.2 1.8v.5"/><circle class="s" cx="12" cy="17.1" r="1.1"/>',
+    trash: '<path class="d" d="M6 7h12l-1 13.5H7z"/><path d="M4 7h16M9.5 7V4h5v3M6 7l1 13.5h10L18 7M10 10.5v6.5M14 10.5v6.5"/>',
+    up: '<path d="M12 19.5V5M5.5 11.5L12 5l6.5 6.5"/>',
+    down: '<path d="M12 4.5V19M5.5 12.5L12 19l6.5-6.5"/>',
+    check: '<path d="M4.5 12.5l4.5 4.5L19.5 6.5"/>',
+    lock: '<rect class="d" x="5" y="10.5" width="14" height="10.5" rx="2"/><rect x="5" y="10.5" width="14" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5M12 14.5V17"/>',
+    clock: '<circle class="d" cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>',
+    flag: '<path class="d" d="M6 4.5c3-1.5 5 1.5 8 0s4-.5 5 0v8c-1-.5-2-1.5-5 0s-5-1.5-8 0z"/><path d="M6 21.5V3.5M6 4.5c3-1.5 5 1.5 8 0s4-.5 5 0v8c-1-.5-2-1.5-5 0s-5-1.5-8 0"/>',
+    battle: '<path d="M4 4l10.6 10.6M20 4L9.4 14.6M12.4 17.6l5.2-5.2M6.4 12.4l5.2 5.2M15.8 15.8l4 4M8.2 15.8l-4 4"/><path class="s" d="M3 3h2.6l9.4 9.4-1.3 1.3L3 5.6zM21 3h-2.6L9 12.4l1.3 1.3L21 5.6z" opacity=".35"/>',
+    halt: '<rect class="s" x="5.5" y="5.5" width="13" height="13" rx="2"/>',
+    split: '<path d="M12 3v6.5M12 9.5l-6 5.5v6M12 9.5l6 5.5v6"/><circle class="s" cx="12" cy="9.5" r="1.7"/>',
+    group: '<circle class="d" cx="8.5" cy="8" r="3.2"/><circle cx="8.5" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.6"/><path class="d" d="M2.5 20c0-3.4 2.7-6 6-6s6 2.6 6 6z"/><path d="M2.5 20c0-3.4 2.7-6 6-6s6 2.6 6 6M15 14.3c.5-.1 1-.2 1.5-.2 2.8 0 5 2.2 5 5"/>',
+    list: '<path d="M9 6.5h11M9 12h11M9 17.5h11"/><circle class="s" cx="4.8" cy="6.5" r="1.25"/><circle class="s" cx="4.8" cy="12" r="1.25"/><circle class="s" cx="4.8" cy="17.5" r="1.25"/>',
+    gear: '<path class="d" d="M19.02 10.38L21.41 10.68L21.41 13.32L19.02 13.62L18.11 15.82L19.59 17.72L17.72 19.59L15.82 18.11L13.62 19.02L13.32 21.41L10.68 21.41L10.38 19.02L8.18 18.11L6.28 19.59L4.41 17.72L5.89 15.82L4.98 13.62L2.59 13.32L2.59 10.68L4.98 10.38L5.89 8.18L4.41 6.28L6.28 4.41L8.18 5.89L10.38 4.98L10.68 2.59L13.32 2.59L13.62 4.98L15.82 5.89L17.72 4.41L19.59 6.28L18.11 8.18z"/><path d="M19.02 10.38L21.41 10.68L21.41 13.32L19.02 13.62L18.11 15.82L19.59 17.72L17.72 19.59L15.82 18.11L13.62 19.02L13.32 21.41L10.68 21.41L10.38 19.02L8.18 18.11L6.28 19.59L4.41 17.72L5.89 15.82L4.98 13.62L2.59 13.32L2.59 10.68L4.98 10.38L5.89 8.18L4.41 6.28L6.28 4.41L8.18 5.89L10.38 4.98L10.68 2.59L13.32 2.59L13.62 4.98L15.82 5.89L17.72 4.41L19.59 6.28L18.11 8.18z"/><circle cx="12" cy="12" r="3"/>',
+    fort: '<path class="d" d="M4 21V9h3V6h3v3h4V6h3v3h3v12z"/><path d="M4 21V9h3V6h3v3h4V6h3v3h3v12zM10 21v-4.5a2 2 0 0 1 4 0V21M2.5 21h19"/>',
+    infra: '<path d="M8.5 3L5 21M15.5 3L19 21M7.8 6.5h8.4M7 10.7h10M6.2 15.2h11.6M5.3 19.6h13.4"/>',
+    eye: '<path class="d" d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><circle class="s" cx="12" cy="12" r="1.2"/>',
+    music: '<path d="M9 18V5.5l11-2V16"/><circle class="d" cx="6" cy="18" r="3"/><circle cx="6" cy="18" r="3"/><circle class="d" cx="17" cy="16" r="3"/><circle cx="17" cy="16" r="3"/>',
+    home: '<path class="d" d="M5 10.5V21h14V10.5L12 4.3z"/><path d="M3 11.5l9-8 9 8M5 10v11h14V10M10 21v-5.5h4V21"/>',
+    right: '<path d="M9 5l7 7-7 7"/>',
+    left: '<path d="M15 5l-7 7 7 7"/>',
+    star: '<path class="s" d="M12.00 3.40L14.23 9.33L20.56 9.62L15.61 13.57L17.29 19.68L12.00 16.20L6.71 19.68L8.39 13.57L3.44 9.62L9.77 9.33z"/>',
+    civ: '<path class="d" d="M3 21v-8.6l4.4 2.8v-2.8l4.4 2.8v-2.8l4.4 2.8 4.8-.1V21z"/><path d="M3 21v-8.6l4.4 2.8v-2.8l4.4 2.8v-2.8l4.4 2.8H21V21M2 21h20M6 18h2M10.4 18h2M14.8 18h2"/>',
+    ref: '<path class="d" d="M3 21v-7a3 3 0 0 1 6 0v7z"/><path d="M3 21v-7a3 3 0 0 1 6 0v7M12 21V6h3v15M15 9.5h2.5M17.5 21V11h3v10M2 21h20M13.5 2.8V6"/>',
+    aa: '<path class="d" d="M4 20.5h10l-1.6-3H5.6z"/><path d="M4 20.5h10l-1.6-3H5.6zM9 17.5V16M10.4 12.6l9.1-9.1M11.8 13.6l2.6-2.6"/><circle cx="9" cy="14" r="2"/>',
+    port: '<circle cx="12" cy="5" r="2"/><path d="M12 7v14M4.5 13H3c0 4.6 4 8 9 8s9-3.4 9-8h-1.5M8.5 10.5h7"/>',
+    sword: '<path class="d" d="M20.5 3.5l-.8 4.3L9.4 18.1 5.9 14.6 16.2 4.3z"/><path d="M20.5 3.5l-.8 4.3L9.4 18.1 5.9 14.6 16.2 4.3zM4.6 12.6l6.8 6.8M7.3 17.3l-3.8 3.8"/>',
+    front: '<path d="M2.5 17h19"/><path class="s" d="M4.3 17l2-4.8 2 4.8zM10 17l2-4.8 2 4.8zM15.7 17l2-4.8 2 4.8z"/>',
+    offense: '<path d="M3.5 20c5.5-1.5 10-5.8 12.6-11.4"/><path class="s" d="M12.3 7.9l7.2-3.4.3 7.8z"/>',
+    edit: '<path class="d" d="M4 20h4L19 9l-4-4L4 16z"/><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/>',
+    nuke: '<circle class="s" cx="12" cy="12" r="2.2"/><path class="s" d="M12 3a9 9 0 0 0-4.5 1.2l2.7 4.7a3.6 3.6 0 0 1 3.6 0l2.7-4.7A9 9 0 0 0 12 3zM3.3 14.3A9 9 0 0 0 7.5 19.8l2.7-4.7a3.6 3.6 0 0 1-1.8-3.1H3a9 9 0 0 0 .3 2.3zM20.7 14.3a9 9 0 0 1-4.2 5.5l-2.7-4.7a3.6 3.6 0 0 0 1.8-3.1H21a9 9 0 0 1-.3 2.3z"/>',
   };
-  const FILLED = { play: 1, fast: 1, slow: 1, star: 1, nuke: 1, halt: 1, tension: 1 };
+  const FILLED = {};
   UI.ico = (n, cls) => '<svg class="i' + (FILLED[n] ? ' f' : '') + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24">' + (IC[n] || IC.info) + '</svg>';
   const ico = UI.ico;
 
@@ -116,7 +177,8 @@
   }
 
   // ---------- Dialoge ----------
-  UI.modal = function (html, cls) { const m = $('modal'); m.innerHTML = '<div class="dlg ' + (cls || '') + '">' + html + '</div>'; m.classList.remove('hidden'); UI.modalOpen = true; };
+  UI.evBan = () => '<div class="evban"><span>Lagebericht</span><span>' + (H.G ? U.dateStr(H.G.hour, true) : '') + '</span></div>';
+  UI.modal = function (html, cls) { const m = $('modal'); if (!cls && html.indexOf('class="evban"') >= 0) cls = 'paper'; m.innerHTML = '<div class="dlg ' + (cls || '') + '">' + html + '</div>'; m.classList.remove('hidden'); UI.modalOpen = true; };
   UI.closeModal = function () { $('modal').classList.add('hidden'); $('modal').innerHTML = ''; UI.modalOpen = false; UI.evShown = null; UI.nextEvent(); };
   UI.dialog = function (title, body, buttons) {
     UI.modal('<header><h2>' + esc(title) + '</h2><button class="x" data-a="mclose">' + ico('x') + '</button></header><div class="bd">' + body + '</div><footer class="rowf">' + (buttons || '<button class="btn pri" data-a="mclose">Schließen</button>') + '</footer>');
@@ -137,20 +199,20 @@
     const e = G.evq[0]; UI.evShown = e;
     if (e.k === 'ev') {
       const t = H.Po.evText(e);
-      UI.modal('<div class="evban"></div><header><h2>' + esc(t.title) + '</h2></header><div class="bd"><p>' + esc(t.text) + '</p></div><footer>' + t.o.map((o, i) => '<button class="opt" data-a="evopt" data-i="' + i + '"><b>' + esc(o.t) + '</b><span>' + esc(o.d || '') + '</span></button>').join('') + '</footer>');
+      UI.modal(UI.evBan() + '<header><h2>' + esc(t.title) + '</h2></header><div class="bd"><p>' + esc(t.text) + '</p></div><footer>' + t.o.map((o, i) => '<button class="opt" data-a="evopt" data-i="' + i + '"><b>' + esc(o.t) + '</b><span>' + esc(o.d || '') + '</span></button>').join('') + '</footer>');
       H.A.sfx('event');
     } else if (e.k === 'peace') {
       const L = G.C[e.loser], n = H.W.name(e.loser);
-      UI.modal('<div class="evban"></div><header>' + UI.flag(e.loser, 26) + '<h2>' + esc(n) + ' ist besiegt</h2></header><div class="bd"><p>' + esc(n) + ' hat kapituliert. Als wichtigste Siegermacht entscheiden Sie über das Schicksal des Landes.</p><p class="dim sm">Gebiete, auf die Sie oder Ihre Verbündeten Anspruch erheben, wechseln in jedem Fall den Besitzer.</p></div><footer>' +
+      UI.modal(UI.evBan() + '<header>' + UI.flag(e.loser, 26) + '<h2>' + esc(n) + ' ist besiegt</h2></header><div class="bd"><p>' + esc(n) + ' hat kapituliert. Als wichtigste Siegermacht entscheiden Sie über das Schicksal des Landes.</p><p class="dim sm">Gebiete, auf die Sie oder Ihre Verbündeten Anspruch erheben, wechseln in jedem Fall den Besitzer.</p></div><footer>' +
         '<button class="opt" data-a="peace" data-o="annex"><b>Annektieren</b><span>Das Land wird aufgelöst. Jeder Sieger behält, was er besetzt hält – der Rest fällt an Sie.</span></button>' +
         '<button class="opt" data-a="peace" data-o="puppet"><b>Vasallenstaat errichten</b><span>' + esc(n) + ' behält sein Gebiet, übernimmt Ihre Staatsform und folgt Ihnen in jeden Krieg.</span></button>' +
         '<button class="opt" data-a="peace" data-o="regime"><b>Neue Regierung einsetzen</b><span>' + esc(n) + ' bleibt unabhängig, übernimmt Ihre Staatsform und tritt Ihrem Bündnis bei. Früher eroberte Staaten werden befreit.</span></button></footer>');
       void L; H.A.sfx('victory');
     } else if (e.k === 'victory') {
-      UI.modal('<div class="evban"></div><header><h2>Sieg!</h2></header><div class="bd"><p>Keine rivalisierende Großmacht steht Ihnen mehr im Weg. ' + esc(H.W.name(G.player)) + ' bestimmt die Ordnung der Welt.</p>' + UI.summaryHtml() + '</div><footer><button class="btn pri" data-a="evok">Weiterspielen</button></footer>');
+      UI.modal(UI.evBan() + '<header><h2>Sieg!</h2></header><div class="bd"><p>Keine rivalisierende Großmacht steht Ihnen mehr im Weg. ' + esc(H.W.name(G.player)) + ' bestimmt die Ordnung der Welt.</p>' + UI.summaryHtml() + '</div><footer><button class="btn pri" data-a="evok">Weiterspielen</button></footer>');
       H.A.sfx('victory');
     } else if (e.k === 'end') {
-      UI.modal('<div class="evban"></div><header><h2>1. Januar 1950</h2></header><div class="bd"><p>Die Chronik endet hier. So steht Ihr Land da:</p>' + UI.summaryHtml() + '</div><footer><button class="btn pri" data-a="evok">Weiterspielen</button></footer>');
+      UI.modal(UI.evBan() + '<header><h2>1. Januar 1950</h2></header><div class="bd"><p>Die Chronik endet hier. So steht Ihr Land da:</p>' + UI.summaryHtml() + '</div><footer><button class="btn pri" data-a="evok">Weiterspielen</button></footer>');
     } else { G.evq.shift(); UI.nextEvent(); }
   };
   UI.summaryHtml = function () {
@@ -177,18 +239,18 @@
   UI.render = function () {
     const id = UI.panel; if (!id || !H.G) return;
     const p = UI.P[id], c = UI.me(); if (!c) return;
-    $('ptitle').textContent = p.t; $('pico').innerHTML = ico(p.i);
+    if (UI._pico !== id) { UI._pico = id; $('ptitle').textContent = p.t; $('pico').innerHTML = ico(p.i); }
     const tabs = typeof p.tabs === 'function' ? p.tabs(c) : p.tabs;
     let tab = UI.tab[id]; if (tabs && (!tab || !tabs.some((t) => t[0] === tab))) tab = UI.tab[id] = tabs[0][0];
     const th = tabs ? tabs.map((t) => '<button data-a="tab" data-t="' + t[0] + '" class="' + (t[0] === tab ? 'on' : '') + '">' + t[1] + '</button>').join('') : '';
-    if (th !== UI._lastTabs) { $('ptabs').innerHTML = th; UI._lastTabs = th; }
+    if (th !== UI._lastTabs) { UI.morph($('ptabs'), th); UI._lastTabs = th; }
     let html; try { html = p.r(c, tab); } catch (e) { console.error(e); html = '<div class="empty">Anzeigefehler: ' + esc(e.message) + '</div>'; }
     if (html !== UI._last) {
       const b = $('pbody'); const st = b.scrollTop; const ft = $('ftree'); const fs = ft ? [ft.scrollLeft, ft.scrollTop] : null;
       const ae = document.activeElement; const keep = ae && ae.id && b.contains(ae) ? [ae.id, ae.selectionStart] : null;
-      b.innerHTML = html; b.scrollTop = st; UI._last = html;
-      const ft2 = $('ftree'); if (ft2 && fs) { ft2.scrollLeft = fs[0]; ft2.scrollTop = fs[1]; } else if (ft2 && p.after) p.after(c);
-      if (keep) { const el = $(keep[0]); if (el) { el.focus(); try { el.setSelectionRange(keep[1], keep[1]); } catch (e) { /* egal */ } } }
+      UI.morph(b, html); if (b.scrollTop !== st) b.scrollTop = st; UI._last = html;
+      const ft2 = $('ftree'); if (ft2 && fs) { if (ft2.scrollLeft !== fs[0]) ft2.scrollLeft = fs[0]; if (ft2.scrollTop !== fs[1]) ft2.scrollTop = fs[1]; } else if (ft2 && p.after) p.after(c);
+      if (keep && document.activeElement !== $(keep[0])) { const el = $(keep[0]); if (el) { el.focus(); try { el.setSelectionRange(keep[1], keep[1]); } catch (e) { /* egal */ } } }
     }
   };
   UI.refresh = function (now) { UI.dirty = true; if (now) { UI.hud(); UI.render(); UI.renderSel(); UI.renderProv(); UI.dirty = false; UI.lastRender = performance.now(); } };
@@ -213,7 +275,7 @@
       chip('prod', '', 'prod', '<b class="num">' + (x.civ || 0) + '</b><small>ziv</small><b class="num">' + (x.mil || 0) + '</b><small>rüst</small><b class="num">' + (x.dock || 0) + '</b><small>werft</small>', short ? 'warn' : '', 'Fabriken: zivil / Rüstung / Werften') +
       chip('army', '', 'army', '<b class="num">' + (x.divs || 0) + '</b><small>Div.</small>', '', 'Divisionen') +
       chip('dip', 'world', 'tension', '<b class="num">' + Math.round(G.tension) + ' %</b>', G.tension > 60 ? 'bad' : '', 'Weltspannung');
-    if (h !== UI._chips) { $('chips').innerHTML = h; UI._chips = h; }
+    if (h !== UI._chips) { UI.morph($('chips'), h); UI._chips = h; }
     $('date').textContent = U.dateStr(G.hour);
     const sp = (UI.paused ? 'p' : '') + G.speed;
     if (sp !== UI._sp) { UI._sp = sp; $('speedPips').innerHTML = [1, 2, 3, 4, 5].map((i) => '<i class="' + (i <= G.speed ? 'on' : '') + '"></i>').join(''); $('dateBox').classList.toggle('paused', UI.paused); $('bpause').innerHTML = ico(UI.paused ? 'play' : 'pause'); $('bpause').classList.toggle('on', UI.paused); }
@@ -235,7 +297,7 @@
     if (c.pp >= 300) add('pp', 'Politische Macht ungenutzt', 'pol');
     if (c.nukes > 0) add('nuke', c.nukes + ' Atombombe(n) bereit', 'army', 'arm');
     const h = out.slice(0, 6).join('');
-    if (h !== UI._al) { $('alerts').innerHTML = h; UI._al = h; }
+    if (h !== UI._al) { UI.morph($('alerts'), h); UI._al = h; }
   };
   UI.layout = function () {
     const mobile = window.innerWidth <= 760;
@@ -289,7 +351,7 @@
         if (UI.selOpen) html += '<div class="list">' + us.map((u) => { const t = H.Mi.tplOf(u), a = u.army ? H.Mi.armyOf(u) : null; return '<div class="urow" data-a="uone" data-id="' + u.id + '"><span class="nm">' + esc(u.n) + '</span><span class="dim">' + (u.loc < H.M.NP ? esc(H.M.P[u.loc].name) : 'auf See') + (a ? ' · ' + esc(a.n) : '') + '</span><span class="bars">' + UI.bar(u.org, 'g thin') + UI.bar(u.str, 'y thin') + '</span></div>'; void t; }).join('') + '</div>';
       }
     }
-    if (html !== UI._selH) { el.innerHTML = html; UI._selH = html; el.classList.toggle('hidden', !html); UI.layout(); }
+    if (html !== UI._selH) { UI.morph(el, html); UI._selH = html; el.classList.toggle('hidden', !html); UI.layout(); }
   };
   UI.act.desel = () => UI.deselect();
   UI.act.uhalt = () => { for (const u of UI.selUnits()) { H.Mi.halt(u); u.man = H.G.hour + 72; } H.A.sfx('halt'); H.MV.dirty = true; };
@@ -325,7 +387,7 @@
         '<div class="kv sm"><span>Bevölkerung</span><span>' + U.fmt(p.pop * 1000) + '</span><span>Bauplätze</span><span>' + H.W.usedSlots(pid) + ' / ' + H.W.slots(pid) + '</span><span>Nachschub</span><span>' + H.Mi.supplyCap(pid).toFixed(1) + '</span>' + (p.dmg > 0.02 ? '<span>Bombenschäden</span><span class="bad">' + Math.round(p.dmg * 100) + ' %</span>' : '') + (units ? '<span>Eigene Divisionen</span><span>' + units + '</span>' : '') + (foes ? '<span>Feindliche Divisionen</span><span class="bad">' + foes + '</span>' : '') + '</div>' +
         '<div class="btns" style="margin-top:7px">' + (mine ? '<button class="btn sm pri" data-a="provbuild">' + ico('build') + 'Hier bauen</button>' : '') + (units ? '<button class="btn sm" data-a="provsel">' + ico('army') + 'Truppen wählen</button>' : '') + (p.o !== me ? '<button class="btn sm" data-a="provdip" data-t="' + p.o + '">' + ico('dip') + 'Diplomatie</button>' : '') + (UI.me().nukes > 0 && H.Dp.atWar(me, p.c) ? '<button class="btn sm red" data-a="provnuke">' + ico('nuke') + 'Atomschlag</button>' : '') + '</div>';
     }
-    if (html !== UI._provH) { el.innerHTML = html; UI._provH = html; el.classList.toggle('hidden', !html); UI.layout(); }
+    if (html !== UI._provH) { UI.morph(el, html); UI._provH = html; el.classList.toggle('hidden', !html); UI.layout(); }
   };
   UI.act.provx = () => { UI.prov = -1; UI.renderProv(); H.MV.dirty = true; };
   UI.act.provsel = () => { const G = H.G; UI.select(H.rt.at[UI.prov].filter((id) => G.U[id].o === G.player)); };
@@ -364,7 +426,7 @@
     H.on('news', tick);
     H.on('event', () => { if (UI.started) UI.nextEvent(); });
     H.on('day', () => { UI.dirty = true; if (H.G.evq.length) UI.nextEvent(); });
-    H.on('gameover', () => { const G = H.G; UI.modal('<div class="evban"></div><header><h2>Niederlage</h2></header><div class="bd"><p>' + esc(G.over.why) + '</p></div><footer><button class="btn pri" data-a="tomenu">Zum Hauptmenü</button></footer>'); H.A.sfx('defeat'); });
+    H.on('gameover', () => { const G = H.G; UI.modal(UI.evBan() + '<header><h2>Niederlage</h2></header><div class="bd"><p>' + esc(G.over.why) + '</p></div><footer><button class="btn pri" data-a="tomenu">Zum Hauptmenü</button></footer>'); H.A.sfx('defeat'); });
     window.addEventListener('resize', () => { UI.layout(); UI._provH = null; UI.dirty = true; });
   };
 })();

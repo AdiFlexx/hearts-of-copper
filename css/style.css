@@ -22,6 +22,8 @@ button:disabled { cursor: default; opacity: .45; }
 .hidden { display: none !important; }
 svg.i { width: 1.25em; height: 1.25em; flex: none; vertical-align: -0.24em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 svg.i.f { fill: currentColor; stroke: none; }
+svg.i .d { fill: currentColor; fill-opacity: .26; stroke: none; }
+svg.i .s { fill: currentColor; stroke: none; }
 img.flag, canvas.flag { border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.55), 0 1px 2px rgba(0,0,0,.5); display: inline-block; vertical-align: middle; flex: none; }
 
 /* ---------- Kopfleiste ---------- */

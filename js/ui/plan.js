@@ -76,12 +76,12 @@
     const hint = pl.tool === 'fr'
       ? 'Tippe auf die hell markierten Grenzprovinzen oder ziehe darüber. Provinzen im Hinterland ergeben eine Verteidigungslinie.'
       : 'Tippe auf gegnerische Provinzen, die erobert werden sollen. Der Pfeil zeigt die Stoßrichtung.';
-    el.innerHTML = '<div class="hd">' + ico('flag') + '<span>Schlachtplan · ' + esc(a.n) + '</span><span class="hint">Planung ' + Math.round(P.pb * 100) + ' / ' + Math.round(cap * 100) + ' %</span><button class="x" data-a="planx" title="Fertig">' + ico('x') + '</button></div>' +
+    UI.morph(el, '<div class="hd">' + ico('flag') + '<span>Schlachtplan · ' + esc(a.n) + '</span><span class="hint">Planung ' + Math.round(P.pb * 100) + ' / ' + Math.round(cap * 100) + ' %</span><button class="x" data-a="planx" title="Fertig">' + ico('x') + '</button></div>' +
       '<div class="seg" style="display:flex;margin-top:7px"><button style="flex:1" data-a="pltool" data-t="fr" class="' + (pl.tool === 'fr' ? 'on' : '') + '">Frontlinie · ' + P.fr.length + '</button><button style="flex:1" data-a="pltool" data-t="gl" class="' + (pl.tool === 'gl' ? 'on' : '') + '"' + (P.fr.length ? '' : ' disabled') + '>Angriffsziel · ' + P.gl.length + '</button></div>' +
       '<div class="dim sm" style="margin:6px 1px">' + hint + '</div>' +
       '<div class="row wrap" style="gap:6px">' +
       (pl.tool === 'fr' && nb.size ? '<select data-c="plborder" style="flex:1;min-width:0"><option value="">Ganze Grenze zu …</option>' + [...nb].sort((x, y) => H.W.name(x).localeCompare(H.W.name(y))).map((t) => '<option value="' + t + '">' + esc(H.W.name(t)) + (H.Dp.atWar(G.player, t) ? ' (Krieg)' : '') + '</option>').join('') + '</select>' : '<span class="g"></span>') +
-      '<button class="btn sm" data-a="plclear">Leeren</button><button class="btn sm pri" data-a="pldone">' + ico('check') + 'Fertig</button></div>';
+      '<button class="btn sm" data-a="plclear">Leeren</button><button class="btn sm pri" data-a="pldone">' + ico('check') + 'Fertig</button></div>');
     el.classList.remove('hidden');
   };
   UI.act.pltool = (d) => { if (!UI.planning) return; UI.planning.tool = d.t; UI.planBar(); H.MV.dirty = true; H.A.sfx('tab'); };
@@ -148,7 +148,7 @@
         return '<button class="acard' + ((sa && a.id === sa.id) || a === pa ? ' on' : '') + '" data-a="abpick" data-id="' + a.id + '" style="--pc:' + H.MV.planCol(c, a) + '" title="' + esc(a.n + ' · ' + a.gen.n + ' – antippen wählt die Armee aus, nochmal antippen zeigt sie') + '"><span class="nm">' + esc(a.n) + '</span><b>' + (cnt[a.id] || 0) + '</b>' + st + (has ? '<i style="width:calc(' + Math.round(100 * Math.min(1, P.pb / cap)) + '% - 4px)"></i>' : '') + '</button>';
       }).join('') + '<button class="acard add" data-a="abnew" title="Armeen verwalten">' + ico('plus') + '</button>';
     }
-    if (html !== UI._abH) { el.innerHTML = html; UI._abH = html; el.classList.toggle('hidden', !html); UI.layout(); }
+    if (html !== UI._abH) { UI.morph(el, html); UI._abH = html; el.classList.toggle('hidden', !html); UI.layout(); }
   };
   // Auswahlleiste: Schlachtplan-Werkzeuge (Frontlinie, Angriffsziel, Ausführen)
   UI.selPlanRow = function (us, a) {

@@ -201,13 +201,15 @@
     const me = G.player, obs = !!G.opts.observer;
     // Ländernamen
     if ((MV.mode === 'pol' || MV.mode === 'dip') && z < 1.5) {
-      const al = U.clamp((1.5 - z) / 0.5, 0, 1) * 0.62; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      const al = U.clamp((1.5 - z) / 0.5, 0, 1) * 0.62, LS = 'letterSpacing' in ctx; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       for (const l of labels) {
         const fs = Math.min(64, l.fs * z); if (fs < 9) continue; const x = sX(l.x), y = sY(l.y); if (x < -200 || x > W + 200 || y < -50 || y > Hh + 50) continue;
-        ctx.font = '700 ' + fs.toFixed(1) + 'px Georgia, "Times New Roman", serif';
+        ctx.font = '600 ' + fs.toFixed(1) + 'px Bahnschrift, "DIN Condensed", "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif';
+        if (LS) ctx.letterSpacing = (fs * 0.09).toFixed(1) + 'px';
         ctx.lineWidth = Math.max(2, fs * 0.12); ctx.strokeStyle = 'rgba(0,0,0,' + (al * 0.42).toFixed(3) + ')'; ctx.strokeText(l.name, x, y);
-        ctx.fillStyle = 'rgba(255,255,255,' + al.toFixed(3) + ')'; ctx.fillText(l.name, x, y);
+        ctx.fillStyle = 'rgba(255,248,236,' + al.toFixed(3) + ')'; ctx.fillText(l.name, x, y);
       }
+      if (LS) ctx.letterSpacing = '0px';
     }
     // Seezonennamen
     if (z > 0.3) { ctx.font = 'italic 11px Georgia, serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = 'rgba(190,215,232,.42)'; for (const s of M.SZ) { const x = sX(s.c[0]), y = sY(s.c[1]); if (x < -80 || x > W + 80 || y < -20 || y > Hh + 20) continue; ctx.fillText(s.name, x, y + 22); } }
