@@ -74,66 +74,157 @@
   UI.act.autoall = (d) => { const c = UI.me(); for (const a of AUTO) c.auto[a[0]] = d.v === '1'; for (const f of H.G.F) if (f.o === c.tag) f.auto = d.v === '1'; };
 
   // ============================ FORSCHUNG ============================
+  // Baumansicht wie in HoI4: Reiter je Abteilung, Jahre als Zeilen, Linien je Waffengattung
+  const LW = 150, NW = 134, RH = 60, NH = 44, YW = 44, LH = 26;
+  const laneX = (l) => YW + l * LW;
+  const techState = (c, t) => {
+    if (c.tech[t.id]) return 'done';
+    if (c.research.some((r) => r.id === t.id)) return 'run';
+    if (H.E.techAvail(c, t)) return t.y > U.yearFrac(H.G.hour) + 0.05 ? 'av early' : 'av';
+    if (t.ex && !t.req.some((r) => !c.tech[r])) return 'xl';
+    return 'lock';
+  };
+  const techWhy = (c, t) => {
+    const miss = t.req.filter((r) => !c.tech[r]);
+    if (miss.length) return 'Benötigt: ' + miss.map((r) => D.TECH[r].n + (D.TECH[r].cat !== t.cat ? ' (' + D.TECHCAT[D.TECH[r].cat] + ')' : '')).join(', ');
+    if (t.ex) { for (const id in c.tech) { const o = D.TECH[id]; if (o && o.ex === t.ex && o.id !== t.id) return 'Anderer Weg gewählt: ' + o.n; } for (const r of c.research) { const o = D.TECH[r.id]; if (o.ex === t.ex && o.id !== t.id) return 'Anderer Weg wird erforscht: ' + o.n; } }
+    return '';
+  };
+  function techTree(c, tab) {
+    const lanes = D.TECHLANE[tab] || [''];
+    const list = D.TECHK.map((id) => D.TECH[id]).filter((t) => t.cat === tab);
+    let maxRow = 0; for (const t of list) maxRow = Math.max(maxRow, D.techRow(t));
+    const W = YW + lanes.length * LW + 8, Hh = (maxRow + 1) * RH + 12;
+    const yr = U.yearFrac(H.G.hour), nowRow = Math.max(0, Math.min(maxRow + 1, yr - D.TECHY0));
+    const pos = (t) => [laneX(t.l) + (LW - NW) / 2, 8 + D.techRow(t) * RH];
+    let h = '<div id="ftree" class="ttree" data-k="tech:' + tab + '"><div class="tlanes" style="width:' + W + 'px">';
+    lanes.forEach((n, i) => { h += '<span style="left:' + laneX(i) + 'px;width:' + LW + 'px">' + esc(n) + '</span>'; });
+    h += '</div><div class="tcanvas" style="width:' + W + 'px;height:' + Hh + 'px">';
+    // Jahreszeilen
+    for (let r = 0; r <= maxRow; r++) h += '<div class="tyear' + (r % 2 ? ' odd' : '') + '" style="top:' + (2 + r * RH) + 'px;height:' + RH + 'px"><span>' + (r === 0 ? 'früher' : D.TECHY0 + r) + '</span></div>';
+    h += '<div class="tnow" style="top:' + (2 + nowRow * RH) + 'px" title="Heute"></div>';
+    // Verbindungen: gerade in derselben Linie, sonst über die Gasse zwischen den Linien
+    let svg = '<svg width="' + W + '" height="' + Hh + '">';
+    const byLane = {}; for (const t of list) (byLane[t.l] = byLane[t.l] || []).push(D.techRow(t));
+    for (const t of list) for (const r of t.req) {
+      const p = D.TECH[r]; if (!p || p.cat !== tab) continue;
+      const [ax, ay] = pos(p), [bx, by] = pos(t); const x1 = ax + NW / 2, y1 = ay + NH, x2 = bx + NW / 2, y2 = by;
+      const ra = D.techRow(p), rb = D.techRow(t);
+      const blocked = (byLane[p.l] || []).some((q) => q > ra && q < rb);
+      const col = c.tech[r] ? '#5fae8e' : '#3c4a55';
+      let d;
+      if (p.l === t.l && !blocked) d = 'M' + x1 + ' ' + y1 + ' V' + y2;
+      else { const gx = t.l >= p.l ? laneX(p.l) + LW : laneX(p.l); d = 'M' + x1 + ' ' + y1 + ' V' + (y1 + 7) + ' H' + gx + ' V' + (y2 - 8) + ' H' + x2 + ' V' + y2; }
+      svg += '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="2"/>';
+    }
+    svg += '</svg>';
+    h += svg;
+    for (const t of list) {
+      const [x, y] = pos(t), st = techState(c, t), run = c.research.find((r) => r.id === t.id);
+      h += '<div class="tnode ' + st + (t.ex ? ' exg' : '') + (UI.tpick === t.id ? ' pick' : '') + '" data-a="tpick" data-id="' + t.id + '" style="left:' + x + 'px;top:' + y + 'px">' +
+        '<b>' + esc(t.n) + '</b>' + (st === 'done' ? ico('check') : '') + (run ? '<i style="width:' + Math.round(100 * Math.min(1, run.p / H.E.techCost(c, t))) + '%"></i>' : '') + '</div>';
+    }
+    return h + '</div></div>';
+  }
+  function techCard(c, t, spd, full) {
+    const st = techState(c, t), cost = H.E.techCost(c, t), run = c.research.find((r) => r.id === t.id);
+    const why = st === 'lock' || st === 'xl' ? techWhy(c, t) : '';
+    const early = t.y > U.yearFrac(H.G.hour);
+    let btn;
+    if (st === 'done') btn = '<span class="tag good">' + ico('check') + 'erforscht</span>';
+    else if (run) btn = '<button class="btn" data-a="rcancel" data-id="' + t.id + '">' + ico('x') + 'Abbrechen</button>';
+    else btn = '<button class="btn pri" data-a="research" data-id="' + t.id + '" ' + (st.indexOf('av') < 0 || full ? 'disabled' : '') + '>Erforschen</button>';
+    return '<div class="card sel tcard"><div class="row"><div class="g"><div class="t">' + esc(t.n) + ' <span class="dim sm">' + t.y + ' · ' + esc(D.TECHLANE[t.cat][t.l]) + '</span>' + (t.ex ? ' <span class="tag warn">' + esc(D.TECHEX[t.ex] || 'Weg') + ': nur ein Weg</span>' : '') + '</div>' +
+      '<div class="d">' + esc(t.d) + '</div>' +
+      (st !== 'done' ? '<div class="sm dim">' + ico('clock') + ' ' + Math.ceil((cost - (run ? run.p : 0)) / spd) + ' Tage' + (early ? ' <span class="warn">· der Zeit voraus: +' + Math.round((cost / t.cost - 1) * 100) + ' % Aufwand</span>' : '') + '</div>' : '') +
+      (why ? '<div class="sm warn">' + esc(why) + '</div>' : '') + (st.indexOf('av') >= 0 && full ? '<div class="sm warn">Alle Forschungsplätze sind belegt.</div>' : '') +
+      '</div>' + btn + '</div>' + (run ? bar(run.p / cost) : '') + '</div>';
+  }
   P.tech = {
-    t: 'Forschung', i: 'tech', tabs: () => Object.keys(D.TECHCAT).map((k) => [k, D.TECHCAT[k]]),
+    t: 'Forschung', i: 'tech', wide: 1,
+    tabs: (c) => Object.keys(D.TECHCAT).map((k) => [k, D.TECHCAT[k] + (c.research.some((r) => D.TECH[r.id].cat === k) ? ' <i class="tdot"></i>' : '')]),
     r(c, tab) {
       const m = H.E.mods(c); const spd = (1 + (m.research || 0)) * (0.9 + 0.2 * c.stab);
-      let h = '<div class="card"><div class="row"><b class="g">Forschungsplätze</b><span class="dim sm">Tempo ' + U.sgnPct(spd - 1) + '</span></div>';
+      const full = c.research.length >= c.rs;
+      let h = '<div class="card tslots"><div class="row"><b class="g">Forschungsplätze ' + c.research.length + '/' + c.rs + '</b><span class="dim sm">Tempo ' + U.sgnPct(spd - 1) + '</span></div><div class="tsl">';
       for (let i = 0; i < c.rs; i++) {
         const r = c.research[i];
-        if (r) { const t = D.TECH[r.id], cost = H.E.techCost(c, t); h += '<div class="row" style="margin-top:6px"><div class="g"><div class="row sm"><b class="g">' + esc(t.n) + '</b><span class="dim">noch ' + Math.max(1, Math.ceil((cost - r.p) / spd)) + ' Tage</span></div>' + bar(r.p / cost) + '</div><button class="btn sm sq" data-a="rcancel" data-id="' + r.id + '" title="Abbrechen">' + ico('x') + '</button></div>'; }
-        else h += '<div class="row" style="margin-top:6px"><div class="g dim sm" style="padding:7px 9px;border:1px dashed var(--line2);border-radius:6px">Frei – unten eine Technologie wählen</div></div>';
+        if (r) { const t = D.TECH[r.id], cost = H.E.techCost(c, t); h += '<div class="tslot" data-a="tgo" data-id="' + r.id + '"><div class="row sm"><b class="g">' + esc(t.n) + '</b><span class="dim">' + Math.max(1, Math.ceil((cost - r.p) / spd)) + ' T.</span></div>' + bar(r.p / cost) + '<span class="dim sm">' + esc(D.TECHCAT[t.cat]) + '</span></div>'; }
+        else h += '<div class="tslot free"><span class="dim sm">Frei – Technologie im Baum wählen</span></div>';
       }
-      h += '</div>';
-      const list = D.TECHK.map((id) => D.TECH[id]).filter((t) => t.cat === tab).sort((a, b) => a.y - b.y || a.cost - b.cost);
-      const yr = U.yearFrac(H.G.hour); const full = c.research.length >= c.rs;
-      for (const t of list) {
-        const done = !!c.tech[t.id], run = c.research.some((r) => r.id === t.id), av = H.E.techAvail(c, t);
-        const cost = H.E.techCost(c, t); const early = t.y > yr;
-        let st = '', cls = '';
-        if (done) { st = '<span class="tag good">' + ico('check') + 'erforscht</span>'; cls = ' off'; }
-        else if (run) { st = '<span class="tag cop">läuft</span>'; cls = ' sel'; }
-        else if (av) st = '<button class="btn sm pri" data-a="research" data-id="' + t.id + '" ' + (full ? 'disabled' : '') + '>Erforschen</button>';
-        else { const miss = t.req.filter((r) => !c.tech[r]).map((r) => D.TECH[r].n); st = '<span class="tag">' + ico('lock') + (miss.length ? 'gesperrt' : 'anderer Weg gewählt') + '</span>'; cls = ' off'; if (miss.length) t._miss = miss.join(', '); else t._miss = ''; }
-        h += '<div class="card' + cls + '"><div class="row"><div class="g"><div class="t">' + esc(t.n) + ' <span class="dim sm">' + t.y + '</span>' + (t.ex ? ' <span class="tag warn">Doktrin</span>' : '') + '</div><div class="d">' + esc(t.d) + '</div>' +
-          (!done ? '<div class="sm dim">' + Math.ceil(cost / spd) + ' Tage' + (early && !done ? ' <span class="warn">(der Zeit voraus: +' + Math.round((cost / t.cost - 1) * 100) + ' %)</span>' : '') + (!av && !run && t._miss ? ' · benötigt: ' + esc(t._miss) : '') + '</div>' : '') + '</div>' + st + '</div></div>';
-      }
+      h += '</div></div>';
+      h += techTree(c, tab);
+      let s = UI.tpick && D.TECH[UI.tpick];
+      if (!s || s.cat !== tab) { const list = D.TECHK.map((id) => D.TECH[id]).filter((t) => t.cat === tab); s = list.find((t) => c.research.some((r) => r.id === t.id)) || list.filter((t) => techState(c, t) === 'av').sort((a, b) => a.y - b.y)[0] || null; }
+      h += s ? techCard(c, s, spd, full) : '<p class="dim sm c">In diesem Reiter ist alles erforscht oder gesperrt.</p>';
+      h += '<p class="dim sm tlegend"><i class="lg done"></i>erforscht <i class="lg av"></i>verfügbar <i class="lg run"></i>in Arbeit <i class="lg early"></i>der Zeit voraus <i class="lg xl"></i>anderer Weg gewählt</p>';
       return h;
     },
+    after(c, tab) {
+      const el = document.getElementById('ftree'); if (!el) return;
+      const list = D.TECHK.map((id) => D.TECH[id]).filter((t) => t.cat === tab);
+      const f = list.find((t) => t.id === UI.tpick) || list.find((t) => techState(c, t) === 'run') || list.filter((t) => techState(c, t) === 'av').sort((a, b) => a.y - b.y)[0];
+      if (f) { el.scrollTop = Math.max(0, 8 + D.techRow(f) * RH - el.clientHeight / 2 + LH); el.scrollLeft = Math.max(0, laneX(f.l) - el.clientWidth / 2 + LW / 2); }
+    },
   };
+  UI.act.tpick = (d) => {
+    const c = UI.me(), t = D.TECH[d.id];
+    // Zweiter Tipp auf eine verfügbare Technologie startet sie gleich
+    if (UI.tpick === d.id && t && H.E.techAvail(c, t) && c.research.length < c.rs) { if (H.E.startResearch(c, d.id)) H.A.sfx('confirm'); return; }
+    UI.tpick = d.id; H.A.sfx('tap');
+  };
+  UI.act.tgo = (d) => { const t = D.TECH[d.id]; if (!t) return; UI.tpick = d.id; UI.tab.tech = t.cat; H.A.sfx('tap'); };
   UI.act.research = (d) => { if (H.E.startResearch(UI.me(), d.id)) H.A.sfx('confirm'); else UI.toast('Kein Forschungsplatz frei', 'err'); };
   UI.act.rcancel = (d) => H.E.cancelResearch(UI.me(), d.id);
 
   // ============================ FOKUS ============================
-  const FX = 160, FY = 76, FW = 148, FH = 54;
+  const FX = 160, FY = 76, FW = 148, FH = 54, FT = 30;
+  const fpos = (n) => [8 + n.x * FX, FT + 8 + n.y * FY];
   P.focus = {
-    t: 'Nationaler Fokus', i: 'focus',
+    t: 'Nationaler Fokus', i: 'focus', wide: 1,
     r(c) {
       const tree = H.Po.tree(c), f = c.focus;
       let h = '';
       if (f.cur) { const d = H.Po.focusDef(c, f.cur); h += '<div class="card sel"><div class="row"><b class="g">' + esc(d.n) + '</b><span class="dim sm">noch ' + Math.max(1, d.days - f.p) + ' Tage</span></div>' + bar(f.p / d.days) + '<div class="d">' + esc(d.d || '') + '</div></div>'; }
       else h += '<div class="card"><b class="warn">Kein Fokus gewählt.</b> <span class="dim sm">Tippen Sie auf ein kupferfarbenes Feld.</span></div>';
       let mx = 0, my = 0; for (const n of tree) { if (n.x > mx) mx = n.x; if (n.y > my) my = n.y; }
-      const w = (mx + 1) * FX + 16, hh = (my + 1) * FY + 16;
+      const w = (mx + 1) * FX + 16, hh = FT + (my + 1) * FY + 16;
       let svg = '<svg width="' + w + '" height="' + hh + '">';
-      const pos = {}; for (const n of tree) pos[n.id] = [8 + n.x * FX + FW / 2, 8 + n.y * FY];
-      for (const n of tree) for (const r of (n.req || []).concat(n.any || [])) { const a = pos[r], b = pos[n.id]; if (!a) continue; const done = f.done[r]; const y1 = a[1] + FH, y2 = b[1]; const mid = (y1 + y2) / 2; svg += '<path d="M' + a[0] + ' ' + y1 + ' V' + mid + ' H' + b[0] + ' V' + y2 + '" fill="none" stroke="' + (done ? '#5fae6a' : '#4a5564') + '" stroke-width="2"' + (n.any && n.any.indexOf(r) >= 0 ? ' stroke-dasharray="5 4"' : '') + '/>'; }
+      const pos = {}; for (const n of tree) { const p = fpos(n); pos[n.id] = [p[0] + FW / 2, p[1]]; }
+      for (const n of tree) for (const r of (n.req || []).concat(n.any || [])) { const a = pos[r], b = pos[n.id]; if (!a) continue; const done = f.done[r]; const y1 = a[1] + FH, y2 = b[1]; const mid = y2 - (FY - FH) / 2; svg += '<path d="M' + a[0] + ' ' + y1 + ' V' + mid + ' H' + b[0] + ' V' + y2 + '" fill="none" stroke="' + (done ? '#5fae8e' : '#4a5564') + '" stroke-width="2"' + (n.any && n.any.indexOf(r) >= 0 ? ' stroke-dasharray="5 4"' : '') + '/>'; }
+      // Sich ausschließende Nachbarn: rote Klammer mit Verbotszeichen
+      const seen = {};
+      for (const n of tree) for (const e of n.ex || []) {
+        const o = tree.find((q) => q.id === e); if (!o || o.y !== n.y || seen[o.id + n.id]) continue; seen[n.id + o.id] = 1;
+        const [l, r] = n.x < o.x ? [n, o] : [o, n];
+        if (tree.some((q) => q.y === n.y && q.x > l.x && q.x < r.x)) continue;
+        const x1 = fpos(l)[0] + FW, x2 = fpos(r)[0], y = fpos(n)[1] + FH / 2, cx = (x1 + x2) / 2;
+        svg += '<path d="M' + x1 + ' ' + y + ' H' + x2 + '" stroke="#b5483e" stroke-width="2" stroke-dasharray="3 3"/><circle cx="' + cx + '" cy="' + y + '" r="6.5" fill="#1a0f0e" stroke="#d0574a" stroke-width="2"/><path d="M' + (cx - 4) + ' ' + (y + 4) + ' L' + (cx + 4) + ' ' + (y - 4) + '" stroke="#d0574a" stroke-width="2"/>';
+      }
       svg += '</svg>';
       let nodes = '';
+      if (tree.br) for (const b of tree.br) nodes += '<div class="fbr" style="left:' + (8 + b[0] * FX) + 'px;width:' + ((b[1] - b[0]) * FX + FW) + 'px">' + esc(b[2]) + '</div>';
       for (const n of tree) {
-        const why = H.Po.focusAvail(c, n); const cls = f.done[n.id] ? 'done' : f.cur === n.id ? 'cur' : !why ? 'av' : 'lock';
-        nodes += '<div class="fnode ' + cls + (UI.fpick === n.id ? ' pick' : '') + '" data-a="fpick" data-id="' + n.id + '" style="left:' + (8 + n.x * FX) + 'px;top:' + (8 + n.y * FY) + 'px">' + esc(n.n) + '</div>';
+        const why = H.Po.focusAvail(c, n); const cls = f.done[n.id] ? 'done' : f.cur === n.id ? 'cur' : !why ? 'av' : n.ex && n.ex.some((e) => f.done[e] || f.cur === e) ? 'xl' : 'lock';
+        const p = fpos(n);
+        nodes += '<div class="fnode ' + cls + (n.alt ? ' alt' : '') + (UI.fpick === n.id ? ' pick' : '') + '" data-a="fpick" data-id="' + n.id + '" style="left:' + p[0] + 'px;top:' + p[1] + 'px">' + esc(n.n) + (f.cur === n.id ? '<i style="width:' + Math.round(100 * f.p / n.days) + '%"></i>' : '') + '</div>';
       }
-      h += '<div id="ftree">' + svg + nodes + '</div>';
+      h += '<div id="ftree" data-k="focus:' + H.Po.treeId(c) + '" style="--fw:' + w + 'px;--fh:' + hh + 'px">' + svg + nodes + '</div>';
+      h += '<p class="dim sm tlegend"><i class="lg done"></i>abgeschlossen <i class="lg av"></i>verfügbar <i class="lg xl"></i>ausgeschlossen <i class="lg alt"></i>alternative Geschichte</p>';
       const s = UI.fpick && H.Po.focusDef(c, UI.fpick);
       if (s) {
         const why = H.Po.focusAvail(c, s), done = f.done[s.id], cur = f.cur === s.id;
-        h += '<div class="card sel"><div class="row"><div class="g"><div class="t" style="font:600 16px var(--serif)">' + esc(s.n) + '</div><div class="d">' + esc(s.d || '') + '</div><div class="sm dim" style="margin-top:3px">' + ico('clock') + ' ' + s.days + ' Tage' + (s.ex ? ' · schließt aus: ' + s.ex.map((e) => esc(H.Po.focusDef(c, e).n)).join(', ') : '') + '</div>' + (why && !done ? '<div class="sm warn">' + esc(why) + '</div>' : '') + '</div>' +
+        const nm = (id) => { const q = H.Po.focusDef(c, id); return q ? q.n : id; };
+        h += '<div class="card sel"><div class="row"><div class="g"><div class="t" style="font:600 16px var(--serif)">' + esc(s.n) + (s.alt ? ' <span class="tag alt">Alternative Geschichte</span>' : '') + '</div><div class="d">' + esc(s.d || '') + '</div><div class="sm dim" style="margin-top:3px">' + ico('clock') + ' ' + s.days + ' Tage' +
+          (s.req ? ' · braucht: ' + s.req.map((e) => esc(nm(e))).join(', ') : '') + (s.any ? ' · braucht eines von: ' + s.any.map((e) => esc(nm(e))).join(', ') : '') +
+          (s.ex ? ' · <span class="warn">schließt aus: ' + s.ex.map((e) => esc(nm(e))).join(', ') + '</span>' : '') + '</div>' +
+          (s.alt ? '<div class="sm dim">Im historischen Modus wählt die KI diesen Weg nie – er gehört Ihnen.</div>' : '') +
+          (why && !done ? '<div class="sm warn">' + esc(why) + '</div>' : '') + '</div>' +
           (done ? '<span class="tag good">' + ico('check') + 'fertig</span>' : cur ? '<span class="tag cop">läuft</span>' : '<button class="btn pri" data-a="fstart" data-id="' + s.id + '" ' + (why ? 'disabled' : '') + '>' + (f.cur ? 'Wechseln' : 'Beginnen') + '</button>') + '</div></div>';
       } else h += '<p class="dim sm c">Tippen Sie auf ein Feld, um Wirkung und Voraussetzungen zu sehen.</p>';
       return h;
     },
-    after(c) { const el = document.getElementById('ftree'); if (!el) return; const cur = c.focus.cur && H.Po.focusDef(c, c.focus.cur); const first = cur || H.Po.tree(c).find((n) => !H.Po.focusAvail(c, n)); if (first) { el.scrollLeft = Math.max(0, 8 + first.x * FX - el.clientWidth / 2 + FW / 2); el.scrollTop = Math.max(0, 8 + first.y * FY - el.clientHeight / 2 + FH / 2); } },
+    after(c) { const el = document.getElementById('ftree'); if (!el) return; const cur = c.focus.cur && H.Po.focusDef(c, c.focus.cur); const first = cur || H.Po.tree(c).find((n) => !H.Po.focusAvail(c, n)); if (first) { const p = fpos(first); el.scrollLeft = Math.max(0, p[0] - el.clientWidth / 2 + FW / 2); el.scrollTop = Math.max(0, p[1] - el.clientHeight / 2 + FH / 2); } },
   };
   UI.act.fpick = (d) => { UI.fpick = d.id; H.A.sfx('tap'); };
   UI.act.fstart = (d) => {

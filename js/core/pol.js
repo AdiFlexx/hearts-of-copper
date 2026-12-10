@@ -19,6 +19,31 @@
     if (!silent) H.W.news('Machtwechsel: ' + H.W.name(c.tag) + ' ist nun ' + D.IDEO[ideo].a + '.', 'dip', [c.tag]);
   };
   Po.popShift = (c, k, v) => H.E.shiftPop(c, k, v);
+  // Regierungswechsel durch Fokus oder Ereignis: neue Ideologie, neuer Name, neue Flagge, neuer Anführer
+  // o = { ideo, name, flag, leader, stab, ws, spirit, days, news }
+  Po.regime = function (c, o) {
+    const G = H.G;
+    if (o.name) c.name = o.name;
+    if (o.flag !== undefined) c.flagKey = o.flag || null;
+    if (o.leader) c.leader = o.leader;
+    if (o.ideo) Po.setIdeology(c, o.ideo, true);
+    if (o.stab) Po.addStab(c, o.stab);
+    if (o.ws) Po.addWs(c, o.ws);
+    if (o.spirit) Po.addSpirit(c, o.spirit, o.days);
+    // Ein Bündnis mit anderer Ausrichtung wird verlassen
+    if (o.ideo && c.fac && G.fac[c.fac]) {
+      const f = G.fac[c.fac], lead = G.C[f.leader];
+      if (f.leader === c.tag ? f.members.length > 1 && f.members.some((m) => m !== c.tag && G.C[m].ideo !== o.ideo) : lead.ideo !== o.ideo) H.Dp.leaveFaction(c.tag);
+    }
+    c.md = 1; H.rt.mapDirty = true;
+    H.W.news(o.news || 'Machtwechsel in ' + H.W.name(c.tag) + ': ' + (o.leader ? o.leader + ' führt nun das Land.' : 'Die neue Regierung ist ' + D.IDEO[c.ideo].a + '.'), 'dip', [c.tag]);
+    if (c.tag === G.player) H.emit('toast', 'Neue Regierung: ' + c.name, 'focus');
+  };
+  // Lädt Staaten in ein Bündnis ein; jeder entscheidet über ein Ereignis
+  Po.invite = function (c, fid, tags) {
+    const G = H.G; if (!G.fac[fid]) return;
+    for (const t of tags) { const d = G.C[t]; if (d && d.on && d.tag !== c.tag && d.fac !== fid && !H.Dp.atWar(c.tag, t) && !d.lord) Po.fire(t, 'fac_invite', { from: c.tag, fid }); }
+  };
 
   // ---------- Gesetze, Berater, Entscheidungen ----------
   Po.lawAvail = function (c, cat, idx) {

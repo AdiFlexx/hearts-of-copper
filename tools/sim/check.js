@@ -29,5 +29,7 @@ for (const t in D.C) {
 }
 // Staaten ohne Provinz
 for (const t in G.C) if (G.C[t].on && !G.P.some((p) => p.o === t)) bad.push('Staat ohne Provinz: ' + t);
+// Fokusbäume und Forschung
+require('./check-focus.js')(H, bad, root);
 console.log(M.NP + ' Provinzen, ' + Object.keys(G.C).filter((t) => G.C[t].on).length + ' Staaten');
 console.log(bad.length ? [...new Set(bad)].join('\n') : 'Alles in Ordnung');

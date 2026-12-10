@@ -143,8 +143,48 @@ label.chk input { width: 20px; height: 20px; accent-color: var(--copper2); flex:
 .fnode.done { background: #26452d; border-color: #4f9a5c; color: #d8f5dd; }
 .fnode.av { background: linear-gradient(#5a3a22, #432a17); border-color: var(--copper2); color: #ffe7d2; }
 .fnode.cur { background: linear-gradient(#c8763a, #8a4f25); border-color: #ffd0a6; color: #fff; animation: glow 1.6s ease-in-out infinite alternate; }
-.fnode.lock { opacity: .55; }
+.fnode.lock { opacity: .8; color: #93a1aa; }
 .fnode.pick { outline: 2px solid #fff; outline-offset: 2px; }
+.fnode { overflow: hidden; }
+.fnode > i, .tnode > i { position: absolute; left: 0; bottom: 0; height: 3px; background: #ffe0b8; box-shadow: 0 0 6px rgba(255,224,184,.7); }
+.fnode.xl, .tnode.xl { opacity: .45; background: repeating-linear-gradient(135deg, #2a1d1d 0 6px, #231717 6px 12px); border-color: #6b3a35; color: #c9a7a2; text-decoration: line-through; }
+.fnode.alt::before { content: ''; position: absolute; left: 5px; top: 5px; width: 7px; height: 7px; border-radius: 50%; background: #b08ad8; box-shadow: 0 0 0 1px rgba(0,0,0,.55); }
+.fbr { position: absolute; top: 6px; height: 22px; font: 700 11px/22px var(--din, sans-serif); letter-spacing: .14em; text-transform: uppercase; color: #c79a6b; text-align: center; border-bottom: 1px solid rgba(229,165,107,.35); pointer-events: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tag.alt { background: rgba(176,138,216,.16); color: #dccbf2; border-color: rgba(176,138,216,.45); }
+/* Baumansichten bekommen ein breites Panel */
+#app.widep { --panelW: min(1120px, calc(100vw - 24px)); }
+#app.widep #ftree { height: min(60vh, 640px); }
+@media (max-width: 760px) { #app.widep #ftree { height: 50vh; } }
+/* Viele Reiter (Forschung): auf dem Desktop in zwei Reihen statt abgeschnitten */
+@media (min-width: 761px) { #app.widep #ptabs { flex-wrap: wrap; row-gap: 3px; overflow: visible; } #app.widep #ptabs button { padding: 6px 11px 5px; font-size: 13px; letter-spacing: .05em; } }
+/* Forschungsbaum: Linien als Spalten, Jahre als Zeilen */
+#ftree.ttree { background: #10161b; }
+.ttree .tlanes { position: sticky; top: 0; z-index: 4; height: 26px; background: linear-gradient(#111a1f, #0c1215); border-bottom: 1px solid #24323a; }
+.ttree .tlanes span { position: absolute; top: 0; height: 26px; padding: 0 6px; font: 700 11px/26px var(--din, sans-serif); letter-spacing: .1em; text-transform: uppercase; color: #c79a6b; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ttree .tcanvas { position: relative; }
+.tyear { position: absolute; left: 0; right: 0; border-top: 1px solid rgba(255,255,255,.045); pointer-events: none; }
+.tyear.odd { background: rgba(255,255,255,.02); }
+.tyear span { position: absolute; left: 6px; top: 7px; font: 600 12px var(--din, sans-serif); color: #6f8794; }
+.tnow { position: absolute; left: 0; right: 0; border-top: 2px dashed rgba(229,165,107,.5); pointer-events: none; z-index: 1; }
+.tnode { position: absolute; z-index: 2; width: 134px; height: 44px; padding: 4px 7px; gap: 4px; border-radius: 3px; background: #26303a; border: 1px solid #3a4a54; font: 600 12.5px/1.12 var(--din, sans-serif); display: flex; align-items: center; cursor: pointer; overflow: hidden; color: #dfe6ea; box-shadow: 0 2px 5px rgba(0,0,0,.45); }
+.tnode b { flex: 1; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tnode svg.i { width: 14px; height: 14px; flex: none; }
+.tnode.done { background: linear-gradient(180deg, #2c5b50, #1d3e37); border-color: #5fae8e; color: #dcf5ee; }
+.tnode.av { background: linear-gradient(180deg, #4d331f, #33220f); border-color: var(--copper2); color: #ffe8d1; }
+.tnode.av.early { background: linear-gradient(180deg, #3a3020, #282116); border: 1px dashed #a5844f; color: #ead7b4; }
+.tnode.run { background: linear-gradient(180deg, #c8763a, #8a4f25); border-color: #ffd5ad; color: #fff; }
+.tnode.lock { opacity: .8; background: #1c252c; border-color: #2f3d46; color: #93a1aa; }
+.tnode.exg { box-shadow: inset 3px 0 0 #b5483e, 0 2px 5px rgba(0,0,0,.45); }
+.tnode.pick { outline: 2px solid #fff; outline-offset: 2px; z-index: 3; }
+.tslots .tsl { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px; margin-top: 6px; }
+.tslot { padding: 5px 7px; border: 1px solid var(--line2); border-radius: 4px; background: rgba(0,0,0,.18); cursor: pointer; min-height: 46px; }
+.tslot.free { border-style: dashed; cursor: default; display: flex; align-items: center; }
+#ptabs .tdot { display: inline-block; width: 7px; height: 7px; margin-left: 5px; border-radius: 50%; background: var(--copper2); box-shadow: 0 0 6px var(--copper2); vertical-align: 1px; }
+.tlegend { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; margin: 6px 2px 8px; }
+.tlegend .lg { display: inline-block; width: 12px; height: 10px; margin-right: 4px; border-radius: 2px; border: 1px solid #3a4a54; vertical-align: -1px; }
+.lg.done { background: #2c5b50; border-color: #5fae8e; } .lg.av { background: #4d331f; border-color: var(--copper2); } .lg.run { background: #c8763a; border-color: #ffd5ad; }
+.lg.early { background: #3a3020; border: 1px dashed #a5844f; } .lg.xl { background: repeating-linear-gradient(135deg, #2a1d1d 0 3px, #452525 3px 6px); border-color: #6b3a35; }
+.lg.alt { width: 8px; height: 8px; border-radius: 50%; background: #b08ad8; border: 0; }
 @keyframes glow { from { box-shadow: 0 0 4px rgba(227,154,92,.4); } to { box-shadow: 0 0 16px rgba(227,154,92,.9); } }
 
 /* ---------- Provinz- und Auswahlkarten ---------- */

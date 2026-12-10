@@ -204,6 +204,28 @@
     industrial: { n: 'Industrialisierung', d: 'Staatliche Investitionen in die Schwerindustrie.', m: { conSpeed: 0.1 } },
     armsexp: { n: 'Rüstungsexporte', d: 'Waffenschmieden von Weltruf.', m: { prodOut: 0.1 } },
     fortress: { n: 'Festungsgürtel', d: 'Die Grenzen sind stark befestigt.', m: { def: 0.08 } },
+    // ---- Regierungswechsel und alternative Wege ----
+    machtkampf: { n: 'Machtkampf', d: 'Die neue Regierung muss sich erst behaupten.', m: { stab: -0.1, ppGain: -0.15, ws: -0.05 } },
+    preussen: { n: 'Preußische Tugenden', d: 'Pflicht, Gehorsam und Drill.', m: { org: 0.05, trainSpeed: 0.1, def: 0.04 } },
+    rechtsstaat: { n: 'Rechtsstaat', d: 'Gewaltenteilung und freie Presse festigen die Republik.', m: { stab: 0.06, ppGain: 0.1 } },
+    marktwirt: { n: 'Soziale Marktwirtschaft', d: 'Wettbewerb mit sozialem Ausgleich.', m: { conCiv: 0.1, prodCap: 0.05, consGoods: -0.02 } },
+    raete: { n: 'Räteherrschaft', d: 'Arbeiterräte lenken die Betriebe.', m: { conMil: 0.1, ws: 0.05, research: -0.03 } },
+    nep: { n: 'Neue Ökonomische Politik', d: 'Bauern und Kleinhändler dürfen wieder wirtschaften.', m: { conCiv: 0.1, stab: 0.05, consGoods: -0.03 } },
+    permrev: { n: 'Permanente Revolution', d: 'Die Revolution darf an keiner Grenze haltmachen.', m: { ws: 0.1, mpFactor: 0.1, stab: -0.05 } },
+    kingsparty: { n: 'Partei des Königs', d: 'Die Krone regiert wieder mit.', m: { ppGain: 0.1, stab: 0.04 } },
+    firstam: { n: 'America First', d: 'Amerika zuerst – keine fremden Kriege.', m: { ws: -0.15, conCiv: 0.08, stab: 0.05 } },
+    revnat: { n: 'Nationale Revolution', d: 'Arbeit, Familie, Vaterland.', m: { stab: 0.05, ppGain: 0.1, research: -0.03 } },
+    commune: { n: 'Kommune', d: 'Die Arbeiter haben die Fabriken übernommen.', m: { ws: 0.1, conMil: 0.08, stab: -0.03 } },
+    savoia: { n: 'Haus Savoyen', d: 'Der König hat den Duce entmachtet.', m: { stab: 0.05, ws: -0.05 } },
+    habsburg: { n: 'Habsburgs Erbe', d: 'Die Doppeladler-Monarchie lebt auf.', m: { stab: 0.08, ppGain: 0.05 } },
+    ironguard: { n: 'Legionärsbewegung', d: 'Die Eiserne Garde marschiert.', m: { ws: 0.1, stab: -0.05, mpFactor: 0.05 } },
+    etatism: { n: 'Etatismus', d: 'Der Staat baut die Industrie auf.', m: { conCiv: 0.08, conMil: 0.05 } },
+    folkhem: { n: 'Volksheim', d: 'Der schwedische Wohlfahrtsstaat.', m: { stab: 0.08, consGoods: -0.02 } },
+    mannerheim: { n: 'Mannerheim-Linie', d: 'Bunker und Gräben auf der Karelischen Landenge.', m: { coreDef: 0.1, def: 0.03 } },
+    anarch: { n: 'Libertäre Revolution', d: 'Milizen statt Kasernen, Kollektive statt Fabrikherren.', m: { ws: 0.1, prodOut: -0.05, mpFactor: 0.1 } },
+    sanacja: { n: 'Sanacja', d: 'Die Erben Piłsudskis regieren mit fester Hand.', m: { stab: 0.05, ppGain: 0.05 } },
+    homearmy: { n: 'Heimatarmee', d: 'Im Untergrund vorbereitet, jeder Wald ein Stützpunkt.', m: { coreDef: 0.12, supplyUse: -0.05 } },
+    kemalist: { n: 'Sechs Pfeile', d: 'Republik, Nation, Volk, Staat, Laizismus, Reform.', m: { stab: 0.05, research: 0.03 } },
   };
 
   // ---- Entscheidungen (einmalige oder wiederholbare Aktionen für politische Macht) ----

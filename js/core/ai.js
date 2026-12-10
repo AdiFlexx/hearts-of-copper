@@ -5,7 +5,6 @@
   const AI = (H.AI = {});
   const C = (t) => H.G.C[t];
   const hashTag = (t) => { let h = 0; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) % 997; return h; };
-  const LANDDOC = { GER: 'mw1', SOV: 'ds1', FRA: 'fp1', ENG: 'fp1', USA: 'fp1', ITA: 'fp1', JAP: 'mm1', CHI: 'mm1', POL: 'mw1', FIN: 'ds1' };
   const NAVAL = { ENG: [0.1, 0.15, 0.2, 0.35, 0.2], USA: [0.1, 0.18, 0.2, 0.34, 0.18], JAP: [0.1, 0.2, 0.2, 0.32, 0.18], GER: [0.06, 0, 0.14, 0.2, 0.6], ITA: [0.1, 0, 0.25, 0.35, 0.3], FRA: [0.1, 0.05, 0.25, 0.35, 0.25], SOV: [0.05, 0, 0.2, 0.35, 0.4] };
 
   // ---------- Kriegspläne (aus Fokussen/Ereignissen) ----------
@@ -431,20 +430,23 @@
   };
   AI.research = function (c) {
     const G = H.G; const yr = U.yearFrac(G.hour); const major = !!D.C[c.tag].major;
-    const landDoc = LANDDOC[c.tag] || ['mw1', 'fp1', 'ds1', 'mm1'][hashTag(c.tag) % 4];
+    // Je Exklusivgruppe (Heer-, Luft-, Marinedoktrin, Industrieform) ein fester Weg pro Land
+    const roots = AI.exRoots || (AI.exRoots = (() => { const r = {}; for (const id of D.TECHK) { const t = D.TECH[id]; if (t.ex) (r[t.ex] = r[t.ex] || []).push(id); } return r; })());
+    const pick = {}; for (const g in roots) pick[g] = (D.AIDOC[g] && D.AIDOC[g][c.tag]) || roots[g][hashTag(c.tag) % roots[g].length];
     const navy = (c.x.dock || 0) >= 4;
     let guard = 0;
     while (c.research.length < c.rs && guard++ < 6) {
       let best = null, bw = 0;
       for (const id of D.TECHK) {
         const t = D.TECH[id]; if (!H.E.techAvail(c, t)) continue;
-        if (t.ex === 'land' && t.id !== landDoc) continue;
+        if (t.ex && t.id !== pick[t.ex]) continue;
         const ahead = Math.max(0, t.y - yr);
         if (ahead > 1.2) continue;
         let w = (D.AIRESEARCH[t.cat] || 1) / (1 + ahead * 3.5) * U.rand(0.6, 1.4);
-        if (t.cat === 'nav') w *= navy ? 1.6 : 0.15;
+        if (D.AILANE[t.cat]) w *= D.AILANE[t.cat][t.l] || 1;
+        if (t.cat === 'nav' || t.cat === 'ndoc') w *= navy ? 1.3 : 0.15;
         if (t.cat === 'pz') w *= major ? 1.2 : c.tech.pz1 ? 0.6 : 0.25;
-        if (t.cat === 'air' && (c.x.mil || 0) < 4) w *= 0.3;
+        if ((t.cat === 'air' || t.cat === 'adoc') && (c.x.mil || 0) < 4) w *= 0.3;
         if (id.indexOf('atom') === 0) w *= major && (c.tag === 'USA' || c.tag === 'GER' || c.tag === 'ENG' || c.tag === 'SOV') ? 1.5 : 0;
         if (id.indexOf('strat') === 0 && c.tag !== 'ENG' && c.tag !== 'USA') w *= 0.2;
         if (id.indexOf('synth') === 0) w *= c.x.ratio && (c.x.ratio[4] < 0.9 || c.x.ratio[2] < 0.9) ? 2 : 0.3;
@@ -482,6 +484,7 @@
     let urgent = null, ut = 1e12, nextDue = 1e12; const free = [];
     for (const f of tree) {
       if (c.focus.done[f.id]) continue;
+      if (hist && f.alt) continue; // alternative Geschichte: nur der Spieler oder freie Partien
       if (f.at && f._at === undefined) f._at = U.hourOf(f.at);
       const av = !H.Po.focusAvail(c, f);
       if (f.at && hist) {

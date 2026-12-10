@@ -114,6 +114,17 @@
       { t: 'Neutral bleiben', d: 'Siam verteidigt seine Unabhängigkeit.', ai: 0, rnd: 4, fx: () => {} }],
   };
 
+  // ---------------- Bündnisangebot (aus Fokusbäumen) ----------------
+  const facN = (x) => (H.G.fac[x.fid] ? H.G.fac[x.fid].n : 'Bündnis');
+  E.fac_invite = {
+    t: (x) => 'Einladung in das Bündnis „' + facN(x) + '“',
+    d: (x) => H.W.name(x.from) + ' bietet uns an, dem Bündnis „' + facN(x) + '“ beizutreten. Wer beitritt, zieht mit allen Partnern in den Krieg.',
+    o: [{ t: 'Wir treten bei', d: 'Seite an Seite mit unseren neuen Verbündeten.', rnd: 2,
+      ai: (c, x) => { const f = C(x.from); if (!f || !f.on) return -9; return H.Dp.opinion(c.tag, x.from) / 25 + (c.ideo === f.ideo ? 1.5 : -1) + (H.Dp.threatened(c.tag) ? 1.5 : 0) - (c.fac ? 4 : 0); },
+      fx: (c, x) => { if (!H.Dp.joinFaction(c.tag, x.fid)) news(H.W.name(c.tag) + ' kann dem Bündnis „' + facN(x) + '“ nicht beitreten.', 'dip', [c.tag]); } },
+      { t: 'Wir lehnen ab', d: 'Wir binden uns nicht.', ai: 0.5, rnd: 2, fx: (c, x) => H.Dp.addRel(c.tag, x.from, -5) }],
+  };
+
   // ---------------- Spanischer Bürgerkrieg ----------------
   S.spain = function () {
     const G = H.G, a = C('SPA'), b = C('SPN');

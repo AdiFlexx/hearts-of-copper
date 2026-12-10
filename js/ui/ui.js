@@ -246,10 +246,11 @@
     if (th !== UI._lastTabs) { UI.morph($('ptabs'), th); UI._lastTabs = th; }
     let html; try { html = p.r(c, tab); } catch (e) { console.error(e); html = '<div class="empty">Anzeigefehler: ' + esc(e.message) + '</div>'; }
     if (html !== UI._last) {
-      const b = $('pbody'); const st = b.scrollTop; const ft = $('ftree'); const fs = ft ? [ft.scrollLeft, ft.scrollTop] : null;
+      const b = $('pbody'); const st = b.scrollTop; const ft = $('ftree'); const fs = ft ? [ft.scrollLeft, ft.scrollTop, ft.dataset.k] : null;
       const ae = document.activeElement; const keep = ae && ae.id && b.contains(ae) ? [ae.id, ae.selectionStart] : null;
       UI.morph(b, html); if (b.scrollTop !== st) b.scrollTop = st; UI._last = html;
-      const ft2 = $('ftree'); if (ft2 && fs) { if (ft2.scrollLeft !== fs[0]) ft2.scrollLeft = fs[0]; if (ft2.scrollTop !== fs[1]) ft2.scrollTop = fs[1]; } else if (ft2 && p.after) p.after(c);
+      // Baumansichten behalten ihre Scrollposition, solange derselbe Baum/Reiter gezeigt wird
+      const ft2 = $('ftree'); if (ft2 && fs && fs[2] === ft2.dataset.k) { if (ft2.scrollLeft !== fs[0]) ft2.scrollLeft = fs[0]; if (ft2.scrollTop !== fs[1]) ft2.scrollTop = fs[1]; } else if (ft2 && p.after) p.after(c, tab);
       if (keep && document.activeElement !== $(keep[0])) { const el = $(keep[0]); if (el) { el.focus(); try { el.setSelectionRange(keep[1], keep[1]); } catch (e) { /* egal */ } } }
     }
   };
@@ -302,6 +303,8 @@
   UI.layout = function () {
     const mobile = window.innerWidth <= 760;
     document.getElementById('app').classList.toggle('pnl', !!UI.panel);
+    // Baumansichten (Fokus, Forschung) bekommen ein breites Panel
+    document.getElementById('app').classList.toggle('widep', !!(UI.panel && UI.P[UI.panel] && UI.P[UI.panel].wide));
     // Provinzkarte über der Auswahlleiste stapeln, statt sie zu verdecken
     const ab = $('armybar'); document.documentElement.style.setProperty('--abH', ab && !ab.classList.contains('hidden') ? (ab.offsetHeight + 6) + 'px' : '0px');
     const sel = $('sel'), pv = $('prov');
