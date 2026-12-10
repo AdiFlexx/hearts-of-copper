@@ -1,0 +1,12 @@
+{
+  "name": "Hearts of Copper",
+  "short_name": "Hearts of Copper",
+  "description": "Großstrategie 1936 bis 1950",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#11141a",
+  "theme_color": "#12151a",
+  "lang": "de",
+  "icons": [{ "src": "img/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

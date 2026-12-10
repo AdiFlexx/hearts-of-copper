@@ -1,0 +1,1962 @@
+{
+ "group": "POL_WEST",
+ "units": {
+  "POL0": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL1": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL2": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL3": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL4": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL5": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL6": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL7": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL8": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL9": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL10": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL11": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL12": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL13": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL14": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL15": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL16": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL17": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL18": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL19": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL20": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL21": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL22": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL23": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL24": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL25": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL26": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL27": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL28": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL29": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL30": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL31": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL32": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL33": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL34": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL35": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL36": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL37": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL38": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL39": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL40": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL41": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL42": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL43": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL44": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL45": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL46": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL47": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL48": [
+   "GER",
+   1,
+   "Breslau"
+  ],
+  "POL49": [
+   "POL",
+   1,
+   "Przemyśl"
+  ],
+  "POL50": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL51": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL52": [
+   "POL",
+   1,
+   "Przemyśl"
+  ],
+  "POL53": [
+   "POL",
+   1,
+   "Tschenstochau"
+  ],
+  "POL54": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL55": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL56": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL57": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL58": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL59": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL60": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL61": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL62": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL63": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL64": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL65": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL66": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL67": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL68": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL69": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL70": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL71": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL72": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL73": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL74": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL75": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL76": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL77": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL78": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL79": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL80": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL81": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL82": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL83": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL84": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL85": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL86": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL87": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL88": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL89": [
+   "POL",
+   1,
+   "Przemyśl"
+  ],
+  "POL90": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL91": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL92": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL93": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL94": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL95": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL96": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL97": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL98": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL99": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL100": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL101": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL102": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL103": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL104": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL105": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL106": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL107": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL108": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL109": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL110": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL111": [
+   "GER",
+   1,
+   "Köslin"
+  ],
+  "POL112": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL113": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL114": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL115": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL116": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL117": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL118": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL119": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL120": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL121": [
+   "POL",
+   1,
+   "Kattowitz"
+  ],
+  "POL122": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL123": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL124": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL125": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL126": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL127": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL128": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL129": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL130": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL131": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL132": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL133": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL134": [
+   "GER",
+   1,
+   "Liegnitz"
+  ],
+  "POL135": [
+   "GER",
+   1,
+   "Oppeln"
+  ],
+  "POL136": [
+   "POL",
+   1,
+   "Przemyśl"
+  ],
+  "POL137": [
+   "POL",
+   1,
+   "Gdingen"
+  ],
+  "POL138": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL139": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL140": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL141": [
+   "DZG",
+   1,
+   "Danzig"
+  ],
+  "POL142": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL143": [
+   "GER",
+   1,
+   "Landsberg"
+  ],
+  "POL144": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL145": [
+   "POL",
+   1,
+   "Przemyśl"
+  ],
+  "POL146": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL147": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL148": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL149": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL150": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL151": [
+   "POL",
+   1,
+   "Przemyśl"
+  ],
+  "POL152": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL153": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL154": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL155": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL156": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL157": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL158": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL159": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL160": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL161": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL162": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL163": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL164": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL165": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL166": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL167": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL168": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL169": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL170": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL171": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL172": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL173": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL174": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL175": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL176": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL177": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL178": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL179": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL180": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL181": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL182": [
+   "DZG",
+   1,
+   "Danzig"
+  ],
+  "POL183": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL184": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL185": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL186": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL187": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL188": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL189": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL190": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL191": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL192": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL193": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL194": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL195": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL196": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL197": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL198": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL199": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL200": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL201": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL202": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL203": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL204": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL205": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL206": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL207": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL208": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL209": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL210": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL211": [
+   "POL",
+   1,
+   "Przemyśl"
+  ],
+  "POL212": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL213": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL214": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL215": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL216": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL217": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL218": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL219": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL220": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL221": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL222": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL223": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL224": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL225": [
+   "POL",
+   1,
+   "Przemyśl"
+  ],
+  "POL226": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL227": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL228": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL229": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL230": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL231": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL232": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL233": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL234": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL235": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL236": [
+   "GER",
+   1,
+   "Schneidemühl"
+  ],
+  "POL237": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL238": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL239": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL240": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL241": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL242": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL243": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL244": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL245": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL246": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL247": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL248": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL249": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL250": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL251": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL252": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL253": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL254": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL255": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL256": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL257": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL258": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL259": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL260": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL261": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL262": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL263": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL264": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL265": [
+   "DZG",
+   1,
+   "Danzig"
+  ],
+  "POL266": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL267": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL268": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL269": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL270": [
+   "POL",
+   1,
+   "Thorn"
+  ],
+  "POL271": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL272": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL273": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL274": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL275": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL276": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL277": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL278": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL279": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL280": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL281": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL282": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL283": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL284": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL285": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL286": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL287": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL288": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL289": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL290": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL291": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL292": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL293": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL294": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL295": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL296": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL297": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL298": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL299": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL300": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL301": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL302": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL303": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL304": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL305": [
+   "POL",
+   1,
+   "Kielce"
+  ],
+  "POL306": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL307": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL308": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL309": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL310": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL311": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL312": [
+   "GER",
+   1,
+   "Elbing"
+  ],
+  "POL313": [
+   "GER",
+   1,
+   "Gleiwitz"
+  ],
+  "POL314": [
+   "POL",
+   1,
+   "Przemyśl"
+  ],
+  "POL315": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL316": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL317": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL318": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL319": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL320": [
+   "DZG",
+   1,
+   "Danzig"
+  ],
+  "POL321": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL322": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL323": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL324": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL325": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL326": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL327": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL328": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL329": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL330": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL331": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL332": [
+   "GER",
+   1,
+   "Stettin"
+  ],
+  "POL333": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL334": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL335": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL336": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL337": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL338": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL339": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL340": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL341": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL342": [
+   "POL",
+   1,
+   "Rzeszów"
+  ],
+  "POL343": [
+   "POL",
+   1,
+   "Lublin"
+  ],
+  "POL344": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL345": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL346": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL347": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL348": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL349": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL350": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL351": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL352": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL353": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL354": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL355": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL356": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL357": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL358": [
+   "POL",
+   1,
+   "Krakau"
+  ],
+  "POL359": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL360": [
+   "POL",
+   1,
+   "Bialystok"
+  ],
+  "POL361": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL362": [
+   "GER",
+   1,
+   "Allenstein"
+  ],
+  "POL363": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL364": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL365": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL366": [
+   "POL",
+   1,
+   "Posen"
+  ],
+  "POL367": [
+   "POL",
+   1,
+   "Lodz"
+  ],
+  "POL368": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL369": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL370": [
+   "POL",
+   1,
+   "Bromberg"
+  ],
+  "POL371": [
+   "POL",
+   1,
+   "Przemyśl"
+  ],
+  "POL372": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL373": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL374": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL375": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL376": [
+   "GER",
+   1,
+   ""
+  ],
+  "POL377": [
+   "POL",
+   1,
+   "Warschau"
+  ],
+  "POL378": [
+   "POL",
+   1,
+   ""
+  ],
+  "POL379": [
+   "POL",
+   1,
+   ""
+  ]
+ },
+ "newSeeds": [
+  {
+   "tag": "GER",
+   "region": "CEU",
+   "name": "Schneidemühl",
+   "lon": 16.74,
+   "lat": 53.15,
+   "vp": 2,
+   "terr": "p"
+  },
+  {
+   "tag": "GER",
+   "region": "CEU",
+   "name": "Gleiwitz",
+   "lon": 18.67,
+   "lat": 50.3,
+   "vp": 3,
+   "terr": "u"
+  },
+  {
+   "tag": "POL",
+   "region": "EEU",
+   "name": "Thorn",
+   "lon": 18.62,
+   "lat": 53.01,
+   "vp": 3,
+   "terr": "u"
+  },
+  {
+   "tag": "POL",
+   "region": "EEU",
+   "name": "Przemyśl",
+   "lon": 22.78,
+   "lat": 49.78,
+   "vp": 2,
+   "terr": "h"
+  },
+  {
+   "tag": "POL",
+   "region": "EEU",
+   "name": "Rzeszów",
+   "lon": 22.0,
+   "lat": 50.04,
+   "vp": 2,
+   "terr": "p"
+  },
+  {
+   "tag": "POL",
+   "region": "EEU",
+   "name": "Tschenstochau",
+   "lon": 19.12,
+   "lat": 50.81,
+   "vp": 2,
+   "terr": "p"
+  }
+ ],
+ "notes": "GER: Grenzmark (Schneidemühl, Deutsch Krone, Flatow), Hinterpommern inkl. Bütow/Lauenburg/Stolp, Neumark, Lausitz, Niederschlesien, Oppelner Land, deutsches Oberschlesien (Gleiwitz, Beuthen, Hindenburg, Tarnowitz, Ratibor, Piekary), Ostpreußen-Süd inkl. Marienwerder/Stuhm/Marienburg. DZG: Danzig, Zoppot, Danziger Höhe/Niederung, Nowy Dwór. POL: Rest inkl. Korridor, Pommerellen, Posen, Kujawy, Ostoberschlesien. Unsicherheiten: Piekary Śląskie (GER vs POL), Tarnowskie Góry (GER gesetzt), Rybnik/Pszczyna (POL), Meseritz (POL), Fraustadt (POL), Soldau/Działdowo (POL), Nowy Dwór Gdański (DZG), Grenzmark-Kreise Filehne/Czarnikau (POL). Zuordnung zu Keimen der Kuyavien/Pommern-Einheiten und Schlesien-Einheiten ohne Provinzname per automatischem Nächstkeim. Keime Wilna, Brest, Grodno, Lemberg, Luzk haben in POL.tsv keine Einheiten (Hauptstädte liegen außerhalb der Liste) und blieben unberührt. Przemyśl/Rzeszów teilen die Woiwodschaft Lwów (Subkarpaten) nach Länge 22.2."
+}

@@ -1,0 +1,4132 @@
+{
+ "group": "MED_BALKAN",
+ "units": {
+  "ALB-1494": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1495": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1498": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1502": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1504": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1521": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1523": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1524": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1525": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1526": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1528": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "ALB-1529": [
+   "ALB",
+   1,
+   "Tirana"
+  ],
+  "AUT-2320": [
+   "AUS",
+   1,
+   "Innsbruck"
+  ],
+  "AUT-2322": [
+   "AUS",
+   1,
+   "Wien"
+  ],
+  "AUT-2323": [
+   "AUS",
+   1,
+   "Graz"
+  ],
+  "AUT-2325": [
+   "AUS",
+   1,
+   "Graz"
+  ],
+  "AUT-2326": [
+   "AUS",
+   1,
+   "Linz"
+  ],
+  "AUT-2327": [
+   "AUS",
+   1,
+   "Linz"
+  ],
+  "AUT-2329": [
+   "AUS",
+   1,
+   "Innsbruck"
+  ],
+  "AUT-2330": [
+   "AUS",
+   1,
+   "Wien"
+  ],
+  "AUT-2331": [
+   "AUS",
+   1,
+   "Wien"
+  ],
+  "BGR-2231": [
+   "BUL",
+   1,
+   "Plowdiw"
+  ],
+  "BGR-2232": [
+   "BUL",
+   1,
+   "Plowdiw"
+  ],
+  "BGR-2233": [
+   "BUL",
+   1,
+   "Plowdiw"
+  ],
+  "BGR-2234": [
+   "BUL",
+   1,
+   "Plowdiw"
+  ],
+  "BGR-2235": [
+   "BUL",
+   1,
+   "Plowdiw"
+  ],
+  "BGR-2236": [
+   "BUL",
+   1,
+   "Plowdiw"
+  ],
+  "BGR-2237": [
+   "BUL",
+   1,
+   "Plowdiw"
+  ],
+  "BGR-2243": [
+   "BUL",
+   1,
+   "Sofia"
+  ],
+  "BGR-2244": [
+   "BUL",
+   1,
+   "Sofia"
+  ],
+  "BGR-2245": [
+   "BUL",
+   1,
+   "Sofia"
+  ],
+  "BGR-2246": [
+   "BUL",
+   1,
+   "Plowdiw"
+  ],
+  "BGR-2247": [
+   "BUL",
+   1,
+   "Plowdiw"
+  ],
+  "BGR-2248": [
+   "BUL",
+   1,
+   "Sofia"
+  ],
+  "BGR-2249": [
+   "BUL",
+   1,
+   "Plowdiw"
+  ],
+  "BGR-2250": [
+   "BUL",
+   1,
+   "Sofia"
+  ],
+  "BGR-2251": [
+   "BUL",
+   1,
+   "Sofia"
+  ],
+  "BGR-2252": [
+   "BUL",
+   1,
+   "Sofia"
+  ],
+  "BGR-2253": [
+   "BUL",
+   1,
+   "Sofia"
+  ],
+  "BGR-2254": [
+   "BUL",
+   1,
+   "Warna"
+  ],
+  "BGR-2255": [
+   "BUL",
+   1,
+   "Warna"
+  ],
+  "BGR-2256": [
+   "BUL",
+   1,
+   "Warna"
+  ],
+  "BGR-2257": [
+   "BUL",
+   1,
+   "Warna"
+  ],
+  "BGR-2258": [
+   "BUL",
+   1,
+   "Warna"
+  ],
+  "BGR-2259": [
+   "ROM",
+   1,
+   "Konstanza"
+  ],
+  "BGR-2260": [
+   "BUL",
+   1,
+   "Warna"
+  ],
+  "BGR-2261": [
+   "ROM",
+   1,
+   "Konstanza"
+  ],
+  "BGR-2262": [
+   "BUL",
+   1,
+   "Warna"
+  ],
+  "BGR-3002": [
+   "BUL",
+   1,
+   "Sofia"
+  ],
+  "BIH-2224": [
+   "YUG",
+   1,
+   "Banja Luka"
+  ],
+  "BIH-2225": [
+   "YUG",
+   1,
+   "Banja Luka"
+  ],
+  "BIH-2226": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-2227": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-2228": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-2887": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-2889": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-2890": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-2891": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-3153": [
+   "YUG",
+   1,
+   "Banja Luka"
+  ],
+  "BIH-4801": [
+   "YUG",
+   1,
+   "Banja Luka"
+  ],
+  "BIH-4802": [
+   "YUG",
+   1,
+   "Banja Luka"
+  ],
+  "BIH-4803": [
+   "YUG",
+   1,
+   "Banja Luka"
+  ],
+  "BIH-4804": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-4805": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-4806": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-4807": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "BIH-4808": [
+   "YUG",
+   1,
+   "Sarajevo"
+  ],
+  "CYN+00?": [
+   "ENG",
+   0,
+   "Nikosia"
+  ],
+  "CYP-3463": [
+   "ENG",
+   0,
+   "Nikosia"
+  ],
+  "CYP-3464": [
+   "ENG",
+   0,
+   "Nikosia"
+  ],
+  "CYP-3465": [
+   "ENG",
+   0,
+   "Nikosia"
+  ],
+  "CYP-3466": [
+   "ENG",
+   0,
+   "Nikosia"
+  ],
+  "CYP-3489": [
+   "ENG",
+   0,
+   "Nikosia"
+  ],
+  "GRC-2883": [
+   "GRE",
+   1,
+   "Patras"
+  ],
+  "GRC-2884": [
+   "GRE",
+   1,
+   "Athen"
+  ],
+  "GRC-2885": [
+   "GRE",
+   1,
+   "Patras"
+  ],
+  "GRC-2886": [
+   "GRE",
+   1,
+   "Patras"
+  ],
+  "GRC-2892": [
+   "GRE",
+   1,
+   "Ioannina"
+  ],
+  "GRC-2900": [
+   "GRE",
+   1,
+   "Ioannina"
+  ],
+  "GRC-2949": [
+   "GRE",
+   1,
+   "Ioannina"
+  ],
+  "GRC-2988": [
+   "GRE",
+   1,
+   "Athen"
+  ],
+  "GRC-2989": [
+   "GRE",
+   1,
+   "Patras"
+  ],
+  "GRC-2990": [
+   "GRE",
+   1,
+   "Heraklion"
+  ],
+  "GRC-2991": [
+   "GRE",
+   1,
+   "Saloniki"
+  ],
+  "GRC-2992": [
+   "GRE",
+   1,
+   "Kavala"
+  ],
+  "GRC-3001": [
+   "GRE",
+   1,
+   "Kavala"
+  ],
+  "HRV-1490": [
+   "YUG",
+   1,
+   "Split"
+  ],
+  "HRV-1491": [
+   "YUG",
+   1,
+   "Split"
+  ],
+  "HRV-1492": [
+   "YUG",
+   1,
+   "Split"
+  ],
+  "HRV-1493": [
+   "ITA",
+   1,
+   "Zara"
+  ],
+  "HRV-1582": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1583": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1584": [
+   "YUG",
+   1,
+   "Split"
+  ],
+  "HRV-1586": [
+   "ITA",
+   1,
+   "Fiume"
+  ],
+  "HRV-1587": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1588": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1589": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1592": [
+   "ITA",
+   1,
+   "Pola"
+  ],
+  "HRV-1602": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1603": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1604": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1605": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1606": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1607": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1608": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1609": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HRV-1610": [
+   "YUG",
+   1,
+   "Zagreb"
+  ],
+  "HUN-3138": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-3155": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-3156": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-3157": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-3158": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-3159": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-3160": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-3161": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-3162": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-3163": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-3164": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-3165": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-3166": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-3168": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-3169": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-3171": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-3172": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-3173": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-3174": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-3175": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-4903": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-4904": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-4905": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-4906": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-4907": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-4908": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-4909": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-4910": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-4911": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-4912": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-4913": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-4914": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-4915": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-4916": [
+   "HUN",
+   1,
+   "Fünfkirchen"
+  ],
+  "HUN-4917": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-4918": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-4919": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-4920": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-4921": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "HUN-4922": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-4923": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-4924": [
+   "HUN",
+   1,
+   "Debrecen"
+  ],
+  "HUN-4925": [
+   "HUN",
+   1,
+   "Budapest"
+  ],
+  "ITA-5358": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "ITA-5359": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "ITA-5360": [
+   "ITA",
+   1,
+   "Genua"
+  ],
+  "ITA-5361": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5362": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "ITA-5363": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "ITA-5364": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "ITA-5365": [
+   "ITA",
+   1,
+   "Florenz"
+  ],
+  "ITA-5366": [
+   "ITA",
+   1,
+   "Ancona"
+  ],
+  "ITA-5367": [
+   "ITA",
+   1,
+   "Genua"
+  ],
+  "ITA-5368": [
+   "ITA",
+   1,
+   "Genua"
+  ],
+  "ITA-5369": [
+   "ITA",
+   1,
+   "Genua"
+  ],
+  "ITA-5370": [
+   "ITA",
+   1,
+   "Genua"
+  ],
+  "ITA-5371": [
+   "ITA",
+   1,
+   "Cagliari"
+  ],
+  "ITA-5372": [
+   "ITA",
+   1,
+   "Cagliari"
+  ],
+  "ITA-5373": [
+   "ITA",
+   1,
+   "Cagliari"
+  ],
+  "ITA-5374": [
+   "ITA",
+   1,
+   "Cagliari"
+  ],
+  "ITA-5375": [
+   "ITA",
+   1,
+   "Cagliari"
+  ],
+  "ITA-5376": [
+   "ITA",
+   1,
+   "Cagliari"
+  ],
+  "ITA-5377": [
+   "ITA",
+   1,
+   "Cagliari"
+  ],
+  "ITA-5378": [
+   "ITA",
+   1,
+   "Cagliari"
+  ],
+  "ITA-5379": [
+   "ITA",
+   1,
+   "Florenz"
+  ],
+  "ITA-5380": [
+   "ITA",
+   1,
+   "Florenz"
+  ],
+  "ITA-5381": [
+   "ITA",
+   1,
+   "Florenz"
+  ],
+  "ITA-5382": [
+   "ITA",
+   1,
+   "Genua"
+  ],
+  "ITA-5383": [
+   "ITA",
+   1,
+   "Florenz"
+  ],
+  "ITA-5384": [
+   "ITA",
+   1,
+   "Florenz"
+  ],
+  "ITA-5385": [
+   "ITA",
+   1,
+   "Florenz"
+  ],
+  "ITA-5386": [
+   "ITA",
+   1,
+   "Florenz"
+  ],
+  "ITA-5387": [
+   "ITA",
+   1,
+   "Florenz"
+  ],
+  "ITA-5388": [
+   "ITA",
+   1,
+   "Florenz"
+  ],
+  "ITA-5389": [
+   "ITA",
+   1,
+   "Tarent"
+  ],
+  "ITA-5390": [
+   "ITA",
+   1,
+   "Bari"
+  ],
+  "ITA-5391": [
+   "ITA",
+   1,
+   "Tarent"
+  ],
+  "ITA-5392": [
+   "ITA",
+   1,
+   "Tarent"
+  ],
+  "ITA-5393": [
+   "ITA",
+   1,
+   "Reggio Calabria"
+  ],
+  "ITA-5394": [
+   "ITA",
+   1,
+   "Reggio Calabria"
+  ],
+  "ITA-5395": [
+   "ITA",
+   1,
+   "Reggio Calabria"
+  ],
+  "ITA-5396": [
+   "ITA",
+   1,
+   "Neapel"
+  ],
+  "ITA-5397": [
+   "ITA",
+   1,
+   "Neapel"
+  ],
+  "ITA-5398": [
+   "ITA",
+   1,
+   "Neapel"
+  ],
+  "ITA-5399": [
+   "ITA",
+   1,
+   "Neapel"
+  ],
+  "ITA-5400": [
+   "ITA",
+   1,
+   "Neapel"
+  ],
+  "ITA-5401": [
+   "ITA",
+   1,
+   "Neapel"
+  ],
+  "ITA-5402": [
+   "ITA",
+   1,
+   "Neapel"
+  ],
+  "ITA-5403": [
+   "ITA",
+   1,
+   "Bari"
+  ],
+  "ITA-5404": [
+   "ITA",
+   1,
+   "Bari"
+  ],
+  "ITA-5405": [
+   "ITA",
+   1,
+   "Bari"
+  ],
+  "ITA-5406": [
+   "ITA",
+   1,
+   "Tarent"
+  ],
+  "ITA-5407": [
+   "ITA",
+   1,
+   "Tarent"
+  ],
+  "ITA-5408": [
+   "ITA",
+   1,
+   "Tarent"
+  ],
+  "ITA-5409": [
+   "ITA",
+   1,
+   "Palermo"
+  ],
+  "ITA-5410": [
+   "ITA",
+   1,
+   "Palermo"
+  ],
+  "ITA-5411": [
+   "ITA",
+   1,
+   "Reggio Calabria"
+  ],
+  "ITA-5412": [
+   "ITA",
+   1,
+   "Palermo"
+  ],
+  "ITA-5413": [
+   "ITA",
+   1,
+   "Reggio Calabria"
+  ],
+  "ITA-5414": [
+   "ITA",
+   1,
+   "Reggio Calabria"
+  ],
+  "ITA-5415": [
+   "ITA",
+   1,
+   "Reggio Calabria"
+  ],
+  "ITA-5416": [
+   "ITA",
+   1,
+   "Palermo"
+  ],
+  "ITA-5417": [
+   "ITA",
+   1,
+   "Palermo"
+  ],
+  "ITA-5418": [
+   "ITA",
+   1,
+   "Rom"
+  ],
+  "ITA-5419": [
+   "ITA",
+   1,
+   "Ancona"
+  ],
+  "ITA-5420": [
+   "ITA",
+   1,
+   "Rom"
+  ],
+  "ITA-5421": [
+   "ITA",
+   1,
+   "Neapel"
+  ],
+  "ITA-5422": [
+   "ITA",
+   1,
+   "Rom"
+  ],
+  "ITA-5423": [
+   "ITA",
+   1,
+   "Rom"
+  ],
+  "ITA-5424": [
+   "ITA",
+   1,
+   "Rom"
+  ],
+  "ITA-5425": [
+   "ITA",
+   1,
+   "Rom"
+  ],
+  "ITA-5426": [
+   "ITA",
+   1,
+   "Rom"
+  ],
+  "ITA-5427": [
+   "ITA",
+   1,
+   "Ancona"
+  ],
+  "ITA-5428": [
+   "ITA",
+   1,
+   "Ancona"
+  ],
+  "ITA-5429": [
+   "ITA",
+   1,
+   "Ancona"
+  ],
+  "ITA-5430": [
+   "ITA",
+   1,
+   "Ancona"
+  ],
+  "ITA-5431": [
+   "ITA",
+   1,
+   "Ancona"
+  ],
+  "ITA-5432": [
+   "ITA",
+   1,
+   "Ancona"
+  ],
+  "ITA-5433": [
+   "ITA",
+   1,
+   "Rom"
+  ],
+  "ITA-5434": [
+   "ITA",
+   1,
+   "Turin"
+  ],
+  "ITA-5435": [
+   "ITA",
+   1,
+   "Turin"
+  ],
+  "ITA-5436": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5437": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5438": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5439": [
+   "ITA",
+   1,
+   "Genua"
+  ],
+  "ITA-5440": [
+   "ITA",
+   1,
+   "Turin"
+  ],
+  "ITA-5441": [
+   "ITA",
+   1,
+   "Turin"
+  ],
+  "ITA-5442": [
+   "ITA",
+   1,
+   "Turin"
+  ],
+  "ITA-5443": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5444": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5445": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5446": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "ITA-5447": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5448": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5449": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5450": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5451": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5452": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5453": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5454": [
+   "ITA",
+   1,
+   "Mailand"
+  ],
+  "ITA-5455": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "ITA-5456": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "ITA-5457": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "ITA-5458": [
+   "ITA",
+   1,
+   "Triest"
+  ],
+  "ITA-5459": [
+   "ITA",
+   1,
+   "Bozen"
+  ],
+  "ITA-5460": [
+   "ITA",
+   1,
+   "Bozen"
+  ],
+  "ITA-5461": [
+   "ITA",
+   1,
+   "Venedig"
+  ],
+  "ITA-5462": [
+   "ITA",
+   1,
+   "Venedig"
+  ],
+  "ITA-5463": [
+   "ITA",
+   1,
+   "Venedig"
+  ],
+  "ITA-5464": [
+   "ITA",
+   1,
+   "Venedig"
+  ],
+  "ITA-5465": [
+   "ITA",
+   1,
+   "Venedig"
+  ],
+  "ITA-5466": [
+   "ITA",
+   1,
+   "Venedig"
+  ],
+  "ITA-5467": [
+   "ITA",
+   1,
+   "Bozen"
+  ],
+  "KOS-5886": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5887": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5888": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5889": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5890": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5891": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5892": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5893": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5894": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5895": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5896": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5897": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5898": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5899": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5900": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5901": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5902": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5903": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5904": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5905": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5906": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5907": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5908": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5909": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5910": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5911": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5912": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5913": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5914": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "KOS-5915": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2894": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2895": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2896": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2897": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2898": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2899": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2901": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2902": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2903": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2904": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2905": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2906": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2907": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2908": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2909": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2910": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2911": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2912": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2913": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2914": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2915": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2916": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2917": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2918": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2919": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2920": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2921": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2922": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2923": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2924": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2925": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2926": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2927": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2928": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2929": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2930": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2931": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2932": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2933": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2934": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2935": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2936": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2937": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2938": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2939": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2940": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2941": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2942": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2943": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2944": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2945": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2946": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2947": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2948": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2950": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2951": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2952": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2953": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2954": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2955": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2956": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2957": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2958": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2959": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2960": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2961": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2962": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2963": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2993": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2994": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2995": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2996": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2997": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2998": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-2999": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-3000": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-3003": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-3004": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-3005": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-3006": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-3007": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-4845": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-4846": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MKD-5883": [
+   "YUG",
+   1,
+   "Skopje"
+  ],
+  "MLT-5920": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5921": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5922": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5923": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5924": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5925": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5926": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5927": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5928": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5929": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5930": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5931": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5932": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5933": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5934": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5935": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5936": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5937": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5938": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5939": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5940": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5941": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5942": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5943": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5944": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5945": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5946": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5947": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5948": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5949": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5950": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5951": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5952": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5953": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5954": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5955": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5956": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5957": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5958": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5959": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5960": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5961": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5962": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5963": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5964": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5965": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5966": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5967": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5968": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5969": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5970": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5971": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5972": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5973": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5974": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5975": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5976": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5977": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5978": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5979": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5980": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5981": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5982": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5983": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5984": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5985": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5986": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MLT-5987": [
+   "ENG",
+   0,
+   "Malta"
+  ],
+  "MNE-1496": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1497": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1499": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1500": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1501": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1503": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1506": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1507": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1508": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1509": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1510": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1511": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1512": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1513": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1514": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1515": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1516": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1517": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1518": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1519": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "MNE-1520": [
+   "YUG",
+   1,
+   "Cetinje"
+  ],
+  "ROU-122": [
+   "ROM",
+   1,
+   "Craiova"
+  ],
+  "ROU-123": [
+   "ROM",
+   1,
+   "Craiova"
+  ],
+  "ROU-124": [
+   "ROM",
+   1,
+   "Craiova"
+  ],
+  "ROU-126": [
+   "ROM",
+   1,
+   "Craiova"
+  ],
+  "ROU-127": [
+   "ROM",
+   1,
+   "Bukarest"
+  ],
+  "ROU-128": [
+   "ROM",
+   1,
+   "Bukarest"
+  ],
+  "ROU-129": [
+   "ROM",
+   1,
+   "Bukarest"
+  ],
+  "ROU-130": [
+   "ROM",
+   1,
+   "Ploiești"
+  ],
+  "ROU-131": [
+   "ROM",
+   1,
+   "Bukarest"
+  ],
+  "ROU-132": [
+   "ROM",
+   1,
+   "Bukarest"
+  ],
+  "ROU-133": [
+   "ROM",
+   1,
+   "Konstanza"
+  ],
+  "ROU-276": [
+   "ROM",
+   1,
+   "Temeswar"
+  ],
+  "ROU-277": [
+   "ROM",
+   1,
+   "Klausenburg"
+  ],
+  "ROU-278": [
+   "ROM",
+   1,
+   "Temeswar"
+  ],
+  "ROU-280": [
+   "ROM",
+   1,
+   "Temeswar"
+  ],
+  "ROU-287": [
+   "ROM",
+   1,
+   "Jassy"
+  ],
+  "ROU-294": [
+   "ROM",
+   1,
+   "Klausenburg"
+  ],
+  "ROU-295": [
+   "ROM",
+   1,
+   "Klausenburg"
+  ],
+  "ROU-296": [
+   "ROM",
+   1,
+   "Klausenburg"
+  ],
+  "ROU-297": [
+   "ROM",
+   1,
+   "Klausenburg"
+  ],
+  "ROU-298": [
+   "ROM",
+   1,
+   "Klausenburg"
+  ],
+  "ROU-299": [
+   "ROM",
+   1,
+   "Klausenburg"
+  ],
+  "ROU-300": [
+   "ROM",
+   1,
+   "Klausenburg"
+  ],
+  "ROU-301": [
+   "ROM",
+   1,
+   "Klausenburg"
+  ],
+  "ROU-302": [
+   "ROM",
+   1,
+   "Kronstadt"
+  ],
+  "ROU-303": [
+   "ROM",
+   1,
+   "Kronstadt"
+  ],
+  "ROU-304": [
+   "ROM",
+   1,
+   "Craiova"
+  ],
+  "ROU-305": [
+   "ROM",
+   1,
+   "Kronstadt"
+  ],
+  "ROU-306": [
+   "ROM",
+   1,
+   "Kronstadt"
+  ],
+  "ROU-307": [
+   "ROM",
+   1,
+   "Kronstadt"
+  ],
+  "ROU-308": [
+   "ROM",
+   1,
+   "Jassy"
+  ],
+  "ROU-309": [
+   "ROM",
+   1,
+   "Jassy"
+  ],
+  "ROU-310": [
+   "ROM",
+   1,
+   "Ploiești"
+  ],
+  "ROU-311": [
+   "ROM",
+   1,
+   "Jassy"
+  ],
+  "ROU-312": [
+   "ROM",
+   1,
+   "Jassy"
+  ],
+  "ROU-313": [
+   "ROM",
+   1,
+   "Konstanza"
+  ],
+  "ROU-314": [
+   "ROM",
+   1,
+   "Ploiești"
+  ],
+  "ROU-315": [
+   "ROM",
+   1,
+   "Jassy"
+  ],
+  "ROU-316": [
+   "ROM",
+   1,
+   "Jassy"
+  ],
+  "ROU-317": [
+   "ROM",
+   1,
+   "Kronstadt"
+  ],
+  "ROU-4844": [
+   "ROM",
+   1,
+   "Bukarest"
+  ],
+  "ROU-4847": [
+   "ROM",
+   1,
+   "Konstanza"
+  ],
+  "SMR-4883": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "SMR-4884": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "SMR-4885": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "SMR-4886": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "SMR-4887": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "SMR-4888": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "SMR-4889": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "SMR-4890": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "SMR-4891": [
+   "ITA",
+   1,
+   "Bologna"
+  ],
+  "SRB-1059": [
+   "YUG",
+   1,
+   "Novi Sad"
+  ],
+  "SRB-1060": [
+   "YUG",
+   1,
+   "Novi Sad"
+  ],
+  "SRB-1061": [
+   "YUG",
+   1,
+   "Novi Sad"
+  ],
+  "SRB-121": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-125": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-1505": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-273": [
+   "YUG",
+   1,
+   "Novi Sad"
+  ],
+  "SRB-274": [
+   "YUG",
+   1,
+   "Novi Sad"
+  ],
+  "SRB-275": [
+   "YUG",
+   1,
+   "Novi Sad"
+  ],
+  "SRB-279": [
+   "YUG",
+   1,
+   "Belgrad"
+  ],
+  "SRB-281": [
+   "YUG",
+   1,
+   "Novi Sad"
+  ],
+  "SRB-829": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-830": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-831": [
+   "YUG",
+   1,
+   "Belgrad"
+  ],
+  "SRB-832": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-833": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-834": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-835": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-836": [
+   "YUG",
+   1,
+   "Belgrad"
+  ],
+  "SRB-837": [
+   "YUG",
+   1,
+   "Belgrad"
+  ],
+  "SRB-838": [
+   "YUG",
+   1,
+   "Belgrad"
+  ],
+  "SRB-839": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-841": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-843": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SRB-844": [
+   "YUG",
+   1,
+   "Nisch"
+  ],
+  "SVN-1000": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1001": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1002": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1003": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1004": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1005": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1006": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1007": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1008": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1009": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1010": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-1011": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1012": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-1013": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1014": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1015": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1016": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1017": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1018": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-1019": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1020": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1021": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1022": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-1023": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-1024": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-1025": [
+   "ITA",
+   1,
+   "Triest"
+  ],
+  "SVN-1026": [
+   "ITA",
+   1,
+   "Triest"
+  ],
+  "SVN-1027": [
+   "ITA",
+   1,
+   "Triest"
+  ],
+  "SVN-1028": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-1029": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-1030": [
+   "ITA",
+   1,
+   "Triest"
+  ],
+  "SVN-1031": [
+   "ITA",
+   1,
+   "Triest"
+  ],
+  "SVN-1032": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-1033": [
+   "ITA",
+   1,
+   "Triest"
+  ],
+  "SVN-1034": [
+   "ITA",
+   1,
+   "Triest"
+  ],
+  "SVN-1035": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-1039": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1040": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1041": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1042": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1043": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1044": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1045": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1046": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1047": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1048": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1049": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-1050": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-196": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-197": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-198": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-199": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-200": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-201": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-202": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-203": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-204": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-205": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-206": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-207": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-208": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-209": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-210": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-211": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-212": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-213": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-214": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-215": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-216": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-217": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-218": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-219": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-220": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-221": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-222": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-223": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-224": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-225": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-226": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-227": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-228": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-229": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-230": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-231": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-232": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-233": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-234": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-235": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-236": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-237": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-238": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-239": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-240": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-241": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-242": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-243": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-244": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-245": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-247": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-248": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-249": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-250": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-251": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-252": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-253": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-254": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-255": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-256": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-257": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-258": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-259": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-260": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-261": [
+   "ITA",
+   1,
+   "Görz"
+  ],
+  "SVN-263": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-264": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-265": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-266": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-267": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-268": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-269": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-270": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-271": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-272": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-5884": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-5885": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-926": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-927": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-928": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-929": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-930": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-931": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-937": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-938": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-939": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-940": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-941": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-942": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-943": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-944": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-945": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-946": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-947": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-948": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-949": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-950": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-951": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-952": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-953": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-954": [
+   "ITA",
+   1,
+   "Fiume"
+  ],
+  "SVN-955": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-956": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-957": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-958": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-959": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-960": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-961": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-962": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-963": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-964": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-965": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-966": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-967": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-968": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-969": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-970": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-971": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-972": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-973": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-974": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-975": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-976": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-977": [
+   "ITA",
+   1,
+   "Triest"
+  ],
+  "SVN-978": [
+   "ITA",
+   1,
+   "Triest"
+  ],
+  "SVN-979": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-980": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-981": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-982": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-983": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-984": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-985": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-986": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-987": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-988": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-989": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-990": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-991": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-992": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-993": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-994": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-995": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-996": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-997": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "SVN-999": [
+   "YUG",
+   1,
+   "Laibach"
+  ],
+  "TUR-2229": [
+   "TUR",
+   1,
+   "Izmir"
+  ],
+  "TUR-2230": [
+   "TUR",
+   1,
+   "Izmir"
+  ],
+  "TUR-2238": [
+   "TUR",
+   1,
+   "Bursa"
+  ],
+  "TUR-2239": [
+   "TUR",
+   1,
+   "Izmir"
+  ],
+  "TUR-2240": [
+   "TUR",
+   1,
+   "Edirne"
+  ],
+  "TUR-2241": [
+   "TUR",
+   1,
+   "Edirne"
+  ],
+  "TUR-2242": [
+   "TUR",
+   1,
+   "Edirne"
+  ],
+  "TUR-2263": [
+   "TUR",
+   1,
+   "Bursa"
+  ],
+  "TUR-2264": [
+   "TUR",
+   1,
+   "Bursa"
+  ],
+  "TUR-2265": [
+   "TUR",
+   1,
+   "Istanbul"
+  ],
+  "TUR-2266": [
+   "TUR",
+   1,
+   "Istanbul"
+  ],
+  "TUR-2267": [
+   "TUR",
+   1,
+   "Istanbul"
+  ],
+  "TUR-2268": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-2269": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-2270": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-2271": [
+   "TUR",
+   1,
+   "Antalya"
+  ],
+  "TUR-2272": [
+   "TUR",
+   1,
+   "Konya"
+  ],
+  "TUR-2273": [
+   "TUR",
+   1,
+   "Antalya"
+  ],
+  "TUR-2274": [
+   "TUR",
+   1,
+   "Antalya"
+  ],
+  "TUR-2275": [
+   "TUR",
+   1,
+   "Antalya"
+  ],
+  "TUR-2276": [
+   "TUR",
+   1,
+   "Bursa"
+  ],
+  "TUR-2277": [
+   "TUR",
+   1,
+   "Izmir"
+  ],
+  "TUR-2278": [
+   "TUR",
+   1,
+   "Izmir"
+  ],
+  "TUR-2281": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-2282": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-2283": [
+   "TUR",
+   1,
+   "Adana"
+  ],
+  "TUR-2284": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-2285": [
+   "TUR",
+   1,
+   "Adana"
+  ],
+  "TUR-2286": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-2287": [
+   "TUR",
+   1,
+   "Adana"
+  ],
+  "TUR-2288": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-2289": [
+   "FRA",
+   0,
+   "Alexandrette"
+  ],
+  "TUR-2290": [
+   "TUR",
+   1,
+   "Samsun"
+  ],
+  "TUR-2291": [
+   "TUR",
+   1,
+   "Samsun"
+  ],
+  "TUR-2292": [
+   "TUR",
+   1,
+   "Trabzon"
+  ],
+  "TUR-2293": [
+   "TUR",
+   1,
+   "Samsun"
+  ],
+  "TUR-2294": [
+   "TUR",
+   1,
+   "Samsun"
+  ],
+  "TUR-2295": [
+   "TUR",
+   1,
+   "Samsun"
+  ],
+  "TUR-2296": [
+   "TUR",
+   1,
+   "Samsun"
+  ],
+  "TUR-2297": [
+   "TUR",
+   1,
+   "Samsun"
+  ],
+  "TUR-2298": [
+   "TUR",
+   1,
+   "Erzurum"
+  ],
+  "TUR-2299": [
+   "TUR",
+   1,
+   "Erzurum"
+  ],
+  "TUR-2300": [
+   "TUR",
+   1,
+   "Trabzon"
+  ],
+  "TUR-2301": [
+   "TUR",
+   1,
+   "Trabzon"
+  ],
+  "TUR-2302": [
+   "TUR",
+   1,
+   "Trabzon"
+  ],
+  "TUR-2307": [
+   "TUR",
+   1,
+   "Erzurum"
+  ],
+  "TUR-2308": [
+   "TUR",
+   1,
+   "Erzurum"
+  ],
+  "TUR-2309": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-2310": [
+   "TUR",
+   1,
+   "Erzurum"
+  ],
+  "TUR-2311": [
+   "TUR",
+   1,
+   "Erzurum"
+  ],
+  "TUR-3008": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-3009": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-3010": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-3011": [
+   "TUR",
+   1,
+   "Konya"
+  ],
+  "TUR-3012": [
+   "TUR",
+   1,
+   "Konya"
+  ],
+  "TUR-3014": [
+   "TUR",
+   1,
+   "Bursa"
+  ],
+  "TUR-3016": [
+   "TUR",
+   1,
+   "Adana"
+  ],
+  "TUR-3017": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-3018": [
+   "TUR",
+   1,
+   "Adana"
+  ],
+  "TUR-3019": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-3020": [
+   "TUR",
+   1,
+   "Adana"
+  ],
+  "TUR-3021": [
+   "TUR",
+   1,
+   "Konya"
+  ],
+  "TUR-3026": [
+   "TUR",
+   1,
+   "Samsun"
+  ],
+  "TUR-3031": [
+   "TUR",
+   1,
+   "Trabzon"
+  ],
+  "TUR-3032": [
+   "TUR",
+   1,
+   "Trabzon"
+  ],
+  "TUR-3040": [
+   "TUR",
+   1,
+   "Erzurum"
+  ],
+  "TUR-3041": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-3042": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-3043": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-3044": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-3045": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-3047": [
+   "TUR",
+   1,
+   "Diyarbakir"
+  ],
+  "TUR-3048": [
+   "TUR",
+   1,
+   "Erzurum"
+  ],
+  "TUR-4839": [
+   "TUR",
+   1,
+   "Erzurum"
+  ],
+  "TUR-4840": [
+   "TUR",
+   1,
+   "Erzurum"
+  ],
+  "TUR-4841": [
+   "TUR",
+   1,
+   "Adana"
+  ],
+  "TUR-4842": [
+   "TUR",
+   1,
+   "Adana"
+  ],
+  "TUR-5518": [
+   "TUR",
+   1,
+   "Bursa"
+  ],
+  "TUR-5519": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-5520": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "TUR-5521": [
+   "TUR",
+   1,
+   "Ankara"
+  ],
+  "VAT+00?": [
+   "ITA",
+   1,
+   "Rom"
+  ]
+ },
+ "newSeeds": [
+  {
+   "tag": "ITA",
+   "region": "ITA",
+   "name": "Fiume",
+   "lon": 14.44,
+   "lat": 45.33,
+   "vp": 3,
+   "terr": "u"
+  },
+  {
+   "tag": "ITA",
+   "region": "ITA",
+   "name": "Zara",
+   "lon": 15.23,
+   "lat": 44.12,
+   "vp": 2,
+   "terr": "u"
+  },
+  {
+   "tag": "ITA",
+   "region": "ITA",
+   "name": "Pola",
+   "lon": 13.85,
+   "lat": 44.87,
+   "vp": 2,
+   "terr": "p"
+  },
+  {
+   "tag": "ITA",
+   "region": "ITA",
+   "name": "Görz",
+   "lon": 13.62,
+   "lat": 45.94,
+   "vp": 2,
+   "terr": "h"
+  },
+  {
+   "tag": "YUG",
+   "region": "BAL",
+   "name": "Banja Luka",
+   "lon": 17.19,
+   "lat": 44.77,
+   "vp": 2,
+   "terr": "p"
+  },
+  {
+   "tag": "FRA",
+   "region": "MEA",
+   "name": "Alexandrette",
+   "lon": 36.17,
+   "lat": 36.59,
+   "vp": 2,
+   "terr": "p"
+  }
+ ],
+ "notes": "Korrekturen: Italien inkl. San Marino und Vatikan (ITA); Istrien (Pola-Keim neu), Primorsko-Goranska inkl. Cres/Lošinj (Fiume-Keim neu), Zadar-Kreis (Zara-Keim neu), Görz-Gebiet und slowenisches Küstenland (Görz/Triest), Postojna, Pivka, Ilirska Bistrica (ITA); Dodekanes = Einheit Notio Aigaio (ITA, Kernland 0, Rhodos); Hatay (FRA, Kernland 0, Alexandrette-Keim neu); Zypern und Malta (ENG, Kernland 0); Süddobrudscha Dobrich und Silistra (ROM, Konstanza); Vrbas-Bosnien mit Banja Luka (YUG, Keim neu); Serbien, Montenegro, Kosovo und Mazedonien nach Banschaften; Österreich nach Bundesländern. Unsicherheiten: Lastovo nicht abtrennbar (Dubrovnik-Neretva bleibt YUG). Notio Aigaio enthält die Kykladen, die mit dem Rhodos-Keim als ITA gehen müssen. Zadar-Kreis inkl. Umland statt nur Stadt. Međimurje zu Save/Zagreb; Kosovo zu Vardar/Skopje; Westbosnien zu Vrbas; Idrija und Cerkno zu Görz; Bloke, Cerknica, Loška dolina bei YUG; Suceava und Maramureș zu Czernowitz (Bukowina); Thessalien zu Saloniki (nächster Keim)."
+}

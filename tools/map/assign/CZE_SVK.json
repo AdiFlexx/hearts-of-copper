@@ -1,0 +1,847 @@
+{
+  "group": "CZE_SVK",
+  "units": {
+    "CZE19": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE20": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE21": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE22": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE23": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE24": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE25": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE26": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE27": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE28": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE29": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE30": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE31": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE32": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE35": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE36": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE37": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE38": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE39": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE40": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE41": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE42": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE43": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE44": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE45": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE46": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE47": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE48": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE49": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE50": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE52": [
+      "CZE",
+      1,
+      "Prag"
+    ],
+    "CZE1": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE2": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE3": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE4": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE5": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE6": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE7": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE8": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE9": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE10": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE11": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE12": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE13": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE14": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE15": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE16": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE17": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE18": [
+      "CZE",
+      1,
+      "Sudetenland"
+    ],
+    "CZE33": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE51": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE53": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE54": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE55": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE56": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE57": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE58": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE59": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE60": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE61": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE62": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE65": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE66": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE67": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE68": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE69": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE70": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE72": [
+      "CZE",
+      1,
+      "Brünn"
+    ],
+    "CZE0": [
+      "CZE",
+      1,
+      "Troppau"
+    ],
+    "CZE34": [
+      "CZE",
+      1,
+      "Troppau"
+    ],
+    "CZE71": [
+      "CZE",
+      1,
+      "Troppau"
+    ],
+    "CZE73": [
+      "CZE",
+      1,
+      "Troppau"
+    ],
+    "CZE74": [
+      "CZE",
+      1,
+      "Troppau"
+    ],
+    "CZE75": [
+      "CZE",
+      1,
+      "Troppau"
+    ],
+    "CZE76": [
+      "CZE",
+      1,
+      "Troppau"
+    ],
+    "CZE63": [
+      "CZE",
+      1,
+      "Znaim"
+    ],
+    "CZE64": [
+      "CZE",
+      1,
+      "Znaim"
+    ],
+    "SVK5": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK9": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK15": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK17": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK21": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK25": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK26": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK27": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK32": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK34": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK37": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK38": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK39": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK44": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK49": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK50": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK54": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK57": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK60": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK62": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK63": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK66": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK68": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK72": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK73": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK76": [
+      "CZE",
+      1,
+      "Pressburg"
+    ],
+    "SVK3": [
+      "CZE",
+      1,
+      "Neuhäusel"
+    ],
+    "SVK23": [
+      "CZE",
+      1,
+      "Neuhäusel"
+    ],
+    "SVK40": [
+      "CZE",
+      1,
+      "Neuhäusel"
+    ],
+    "SVK48": [
+      "CZE",
+      1,
+      "Neuhäusel"
+    ],
+    "SVK58": [
+      "CZE",
+      1,
+      "Neuhäusel"
+    ],
+    "SVK4": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK13": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK18": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK22": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK28": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK33": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK43": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK45": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK46": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK47": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK52": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK55": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK56": [
+      "CZE",
+      1,
+      "Losonz"
+    ],
+    "SVK0": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK2": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK7": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK8": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK11": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK16": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK20": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK24": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK29": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK30": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK31": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK35": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK36": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK41": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK42": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK51": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK53": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK59": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK61": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK64": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK65": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK67": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK70": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK78": [
+      "CZE",
+      1,
+      "Kaschau"
+    ],
+    "SVK1": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "SVK6": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "SVK10": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "SVK12": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "SVK14": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "SVK19": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "SVK69": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "SVK71": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "SVK74": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "SVK75": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "SVK77": [
+      "CZE",
+      1,
+      "Sillein"
+    ],
+    "UKR-293": [
+      "CZE",
+      1,
+      "Uschhorod"
+    ]
+  },
+  "newSeeds": [
+    {
+      "tag": "CZE",
+      "region": "CEU",
+      "name": "Troppau",
+      "lon": 17.89,
+      "lat": 49.89,
+      "vp": 3,
+      "terr": "h"
+    },
+    {
+      "tag": "CZE",
+      "region": "CEU",
+      "name": "Znaim",
+      "lon": 16.05,
+      "lat": 48.86,
+      "vp": 2,
+      "terr": "h"
+    },
+    {
+      "tag": "CZE",
+      "region": "CEU",
+      "name": "Neuhäusel",
+      "lon": 18.16,
+      "lat": 47.99,
+      "vp": 2,
+      "terr": "p"
+    },
+    {
+      "tag": "CZE",
+      "region": "CEU",
+      "name": "Losonz",
+      "lon": 19.66,
+      "lat": 48.33,
+      "vp": 2,
+      "terr": "h"
+    },
+    {
+      "tag": "CZE",
+      "region": "CEU",
+      "name": "Uschhorod",
+      "lon": 22.3,
+      "lat": 48.62,
+      "vp": 2,
+      "terr": "h"
+    },
+    {
+      "tag": "CZE",
+      "region": "CEU",
+      "name": "Sillein",
+      "lon": 18.74,
+      "lat": 49.22,
+      "vp": 2,
+      "terr": "h"
+    }
+  ],
+  "notes": "CZE+SVK (Bereich: CZE.tsv, SVK.tsv, Zakarpattia UKR-293). Alle Einheiten CZE, Kernland 1. Bestehende Keime bleiben: Prag, Sudetenland, Brünn, Pressburg, Kaschau. SUDETEN-PROVINZEN (Stand Okt. 1938): Sudetenland (Nord-, Nordwestböhmen, Egerland Cheb/Sokolov/Karlsbad, Böhmerwald-West Tachov/Domažlice), Troppau (Sudetenschlesien: Troppau, Jägerndorf/Bruntál, Freiwaldau/Jeseník, Hultschiner Ländchen/Hlučín, Nordmähren Nový Jičín; ferner Ostrava/Karviná/Frýdek-Místek), Znaim (Südmähren: Znaim/Znojmo, Nikolsburg/Břeclav). ERSTER WIENER SCHIEDSSPRUCH (Nov. 1938, Südslowakei an Ungarn): Neuhäusel (Galanta, Dunajská Streda, Komárno, Nové Zámky, Levice), Losonz (Lučenec, Rimavská Sobota, Revúca, Veľký Krtíš, Banskobystrický Raum), Kaschau (Košice, Košice-Umgebung, Rožňava). NEUE KEIME (6): Troppau, Znaim, Neuhäusel, Losonz, Uschhorod (Karpatenukraine, nur UKR-293), Sillein (Žilina-Raum Nordslowakei, ergänzt die Pressburg-Provinz). UNSICHERHEITEN: Böhmerwald-Süd (Klatovy, Prachatice, Český Krumlov, Kaplice) bei Prag belassen (1938 nur teils abgetreten, keine Zusammenhangsbrücke zum Sudetenland). Hodonín bei Brünn. Šaľa bei Pressburg (Vienna-Lage unklar). Zaolzie (Karviná, Frýdek-Místek, Ostrava) ist Troppau zugeordnet, ging aber Oktober 1938 an Polen, nicht ans Reich. Nový Jičín (Neutitschein) Nordmähren: Zuordnung Troppau unsicher. Brünn-Ostmähren und Vysočina nach geografischer Nähe. Sudetenland umfasst Louny und Litoměřice (Munich-Zone laut Abgrenzung), Pardubice/Chrudim bei Prag."
+}

@@ -1,0 +1,742 @@
+{
+ "group": "EAST_POL",
+ "units": {
+  "BLR1": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR5": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR77": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR78": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR79": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR80": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR81": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR82": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR83": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR84": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR85": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR86": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR87": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR88": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR89": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR90": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR91": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR92": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR93": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR94": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR95": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR96": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR97": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR98": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR99": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR100": [
+   "POL",
+   1,
+   "Wilna"
+  ],
+  "BLR101": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR102": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR103": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR104": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR105": [
+   "POL",
+   1,
+   "Nowogródek"
+  ],
+  "BLR106": [
+   "SOV",
+   1,
+   "Witebsk"
+  ],
+  "BLR107": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR108": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR110": [
+   "POL",
+   1,
+   "Nowogródek"
+  ],
+  "BLR111": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR112": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR113": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR114": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR115": [
+   "POL",
+   1,
+   "Nowogródek"
+  ],
+  "BLR116": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "BLR117": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "UKR52": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR53": [
+   "SOV",
+   1,
+   "Winniza"
+  ],
+  "UKR54": [
+   "SOV",
+   1,
+   "Winniza"
+  ],
+  "UKR55": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR56": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR57": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR58": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR59": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR60": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR61": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR62": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR63": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR64": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR65": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR66": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR67": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR68": [
+   "SOV",
+   1,
+   "Odessa"
+  ],
+  "UKR69": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR70": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR71": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR72": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR73": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR74": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR75": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR76": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR77": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR-285": [
+   "SOV",
+   1,
+   "Tschernigow"
+  ],
+  "BLR-2339": [
+   "SOV",
+   1,
+   "Gomel"
+  ],
+  "UKR-318": [
+   "POL",
+   1,
+   "Luzk"
+  ],
+  "BLR-2338": [
+   "POL",
+   1,
+   ""
+  ],
+  "UKR-286": [
+   "POL",
+   1,
+   "Luzk"
+  ],
+  "UKR-324": [
+   "SOV",
+   1,
+   "Schytomyr"
+  ],
+  "UKR-321": [
+   "SOV",
+   1,
+   "Kiew"
+  ],
+  "BLR-2344": [
+   "POL",
+   1,
+   ""
+  ],
+  "MDA-1613": [
+   "ROM",
+   1,
+   "Czernowitz"
+  ],
+  "MDA-1615": [
+   "ROM",
+   1,
+   "Czernowitz"
+  ],
+  "MDA-1617": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1621": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1620": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1623": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1642": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1639": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1641": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "MDA-1631": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "MDA-1624": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR-288": [
+   "ROM",
+   1,
+   "Czernowitz"
+  ],
+  "UKR-289": [
+   "POL",
+   1,
+   "Stanislau"
+  ],
+  "MDA-1616": [
+   "ROM",
+   1,
+   "Czernowitz"
+  ],
+  "UKR-323": [
+   "SOV",
+   1,
+   "Winniza"
+  ],
+  "MDA-1614": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1653": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1652": [
+   "SOV",
+   1,
+   "Tiraspol"
+  ],
+  "MDA-1645": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1628": [
+   "SOV",
+   1,
+   "Tiraspol"
+  ],
+  "MDA-1637": [
+   "SOV",
+   1,
+   "Tiraspol"
+  ],
+  "MDA-1650": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "MDA-1651": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "MDA-1649": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "MDA-1633": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "MDA-1630": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "MDA-1625": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "MDA-1626": [
+   "ROM",
+   1,
+   "Akkerman"
+  ],
+  "UKR-291": [
+   "POL",
+   1,
+   "Lemberg"
+  ],
+  "BLR-2340": [
+   "SOV",
+   1,
+   "Gomel"
+  ],
+  "UKR-325": [
+   "SOV",
+   1,
+   "Poltawa"
+  ],
+  "UKR-328": [
+   "SOV",
+   1,
+   "Charkow"
+  ],
+  "UKR-329": [
+   "SOV",
+   1,
+   "Stalino"
+  ],
+  "UKR-327": [
+   "SOV",
+   1,
+   "Stalino"
+  ],
+  "UKR-4827": [
+   "SOV",
+   1,
+   "Cherson"
+  ],
+  "UKR-331": [
+   "SOV",
+   1,
+   "Saporischschja"
+  ],
+  "UKR-284": [
+   "SOV",
+   1,
+   "Cherson"
+  ],
+  "UKR-330": [
+   "SOV",
+   1,
+   "Poltawa"
+  ],
+  "UKR-290": [
+   "SOV",
+   1,
+   "Winniza"
+  ],
+  "UKR-292": [
+   "POL",
+   1,
+   "Tarnopol"
+  ],
+  "UKR-326": [
+   "SOV",
+   1,
+   "Dnjepropetrowsk"
+  ],
+  "UKR-319": [
+   "SOV",
+   1,
+   "Kiew"
+  ],
+  "UKR-320": [
+   "SOV",
+   1,
+   "Cherson"
+  ],
+  "MDA-1634": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1647": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1629": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1643": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1638": [
+   "SOV",
+   1,
+   "Tiraspol"
+  ],
+  "MDA-1627": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1648": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1646": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1635": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1644": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1640": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1632": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1619": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1622": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "MDA-1618": [
+   "ROM",
+   1,
+   "Kischinau"
+  ],
+  "BLR-4825": [
+   "SOV",
+   1,
+   "Minsk"
+  ],
+  "UKR-4826": [
+   "SOV",
+   1,
+   "Kiew"
+  ]
+ },
+ "newSeeds": [
+  {
+   "tag": "POL",
+   "region": "EEU",
+   "name": "Tarnopol",
+   "lon": 25.59,
+   "lat": 49.55,
+   "vp": 3,
+   "terr": "p"
+  },
+  {
+   "tag": "POL",
+   "region": "EEU",
+   "name": "Stanislau",
+   "lon": 24.71,
+   "lat": 48.92,
+   "vp": 2,
+   "terr": "h"
+  },
+  {
+   "tag": "POL",
+   "region": "EEU",
+   "name": "Pinsk",
+   "lon": 26.1,
+   "lat": 52.12,
+   "vp": 2,
+   "terr": "s"
+  },
+  {
+   "tag": "POL",
+   "region": "EEU",
+   "name": "Nowogródek",
+   "lon": 25.83,
+   "lat": 53.6,
+   "vp": 2,
+   "terr": "f"
+  },
+  {
+   "tag": "ROM",
+   "region": "BAL",
+   "name": "Akkerman",
+   "lon": 30.34,
+   "lat": 46.19,
+   "vp": 2,
+   "terr": "p"
+  },
+  {
+   "tag": "SOV",
+   "region": "UKR",
+   "name": "Tiraspol",
+   "lon": 29.64,
+   "lat": 46.84,
+   "vp": 2,
+   "terr": "u"
+  }
+ ],
+ "notes": "Besitzer 1936 nach Riga-Grenze. Wilna-Woiwodschaft (POL) und Nowogródek (neuer Keim) als Ostteile Weissrusslands; Brest/Grodno (BY-BR, BY-HR) bewusst ohne Provinzname, damit die Keime Brest-Litowsk, Pinsk, Grodno, Nowogródek automatisch teilen. Odessa: Stadt Odessa fehlt als eigene Einheit (UA-51 ausgenommen), Keim Odessa daher der Rajon Ovidiopol zugeordnet (naechster Schwerpunkt); unsicher. Bessarabien: Akkerman (neu) fuer Breitengrad unter 46.8 N (Bilhorod-Dnistrowskyj, Reni, Izmail, Bolhrad, Kilija, Tatarbunary, Artsyz, Tarutyne, Sarata, Bender, Cahul ...), Kischinau fuer Mittelmoldau, Czernowitz fuer den Norden (Briceni, Edinet, Ocnita, Donduseni; Hotin-Kreis, unsicher). Transnistrien (Stinga Nistrului, Transnistria, Grigoriopol, Camenca) als SOV, Keim Tiraspol (neu). Unsicher: Tiraspol liegt nahe der Grenze der Einheit Bender (MD-BD, ROM nach Vorgabe); die Geometrie ist mir nicht bekannt. Unsicher (Lage zur Riga-Linie aus Erinnerung, Websuche ohne Ergebnis): Verkhnyadzvinsk POL; Rasony, Kapyl, Slutsk, Lyuban, Uzda, Dzyarzhynsk SOV; Kletsk POL (Nowogródek). Sewastopol und die Krim (UA-43, UA-40) haben admin Russia und liegen nicht in dieser Gruppe; Keim Sewastopol nicht zugeordnet. Rivne (UA-56) ohne eigenen Keim, dem Keim Luzk zugeordnet. Zuordnung der Keime zu Einheiten per Naehe der Zentroide, Polygone liegen nicht vor, daher Pruefung durch Engine empfohlen."
+}

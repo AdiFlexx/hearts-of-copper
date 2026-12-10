@@ -1,0 +1,2947 @@
+{
+ "group": "EAST_ASIA",
+ "units": {
+  "CHN2": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN4": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN5": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN8": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN14": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN16": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN21": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN22": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN24": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN25": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN27": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN34": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN44": [
+   "MAN",
+   1,
+   "Hailar"
+  ],
+  "CHN74": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN77": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN102": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN114": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN124": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN132": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN142": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN143": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN152": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN154": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN155": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN169": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN170": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN173": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN174": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN183": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN187": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN189": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN190": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN201": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN202": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN206": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN214": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN217": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN218": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN221": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN223": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN226": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN228": [
+   "MAN",
+   1,
+   "Tongliao"
+  ],
+  "CHN229": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN230": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN233": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN234": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN236": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN238": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN239": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN240": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN241": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN242": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN245": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN246": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN248": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN251": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN252": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN254": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN256": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN257": [
+   "MAN",
+   1,
+   "Mukden"
+  ],
+  "CHN259": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN260": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN261": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN263": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN264": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN265": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN266": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN267": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN269": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN271": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN274": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN276": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN277": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN280": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN283": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN285": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN286": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN287": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN288": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN289": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN290": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN291": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN292": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN293": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN294": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN295": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN296": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN297": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN298": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN299": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN300": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN301": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN302": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN303": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN304": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN305": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN306": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN307": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN308": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN309": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN310": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN311": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN312": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN313": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN314": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN315": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN316": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN317": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN318": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN319": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN320": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN321": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN322": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN323": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN324": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN325": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN326": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN327": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN328": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN329": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN330": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN333": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN334": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN335": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN337": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN338": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN339": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN340": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN341": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN342": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN343": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN344": [
+   "CHI",
+   1,
+   "Peking"
+  ],
+  "CHN345": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN346": [
+   "CHI",
+   1,
+   "Hohhot"
+  ],
+  "CHN347": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN348": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN349": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN350": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN351": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN352": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN353": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN354": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN355": [
+   "CHI",
+   1,
+   "Peking"
+  ],
+  "CHN356": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN357": [
+   "MAN",
+   1,
+   "Chengde"
+  ],
+  "CHN358": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN359": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN360": [
+   "CHI",
+   1,
+   "Peking"
+  ],
+  "CHN361": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN362": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN364": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN365": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN367": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN368": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN370": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN371": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN372": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN374": [
+   "CHI",
+   1,
+   "Hohhot"
+  ],
+  "CHN375": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN376": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN377": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN380": [
+   "CHI",
+   1,
+   "Hohhot"
+  ],
+  "CHN381": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN382": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN383": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN384": [
+   "CHI",
+   1,
+   "Peking"
+  ],
+  "CHN385": [
+   "CHI",
+   1,
+   "Peking"
+  ],
+  "CHN386": [
+   "JAP",
+   0,
+   "Port Arthur"
+  ],
+  "CHN388": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN390": [
+   "CHI",
+   1,
+   "Peking"
+  ],
+  "CHN391": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN392": [
+   "CHI",
+   1,
+   "Kalgan"
+  ],
+  "CHN393": [
+   "CHI",
+   1,
+   "Tientsin"
+  ],
+  "CHN394": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN395": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN399": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN401": [
+   "CHI",
+   1,
+   "Peking"
+  ],
+  "CHN402": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN403": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN406": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN408": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN409": [
+   "CHI",
+   1,
+   "Hohhot"
+  ],
+  "CHN410": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN411": [
+   "MAN",
+   1,
+   ""
+  ],
+  "CHN412": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN413": [
+   "CHI",
+   1,
+   "Peking"
+  ],
+  "CHN414": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN415": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN417": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN419": [
+   "CHI",
+   1,
+   "Tientsin"
+  ],
+  "CHN420": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN422": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN424": [
+   "CHI",
+   1,
+   "Peking"
+  ],
+  "CHN426": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN427": [
+   "JAP",
+   0,
+   "Port Arthur"
+  ],
+  "CHN428": [
+   "JAP",
+   0,
+   "Port Arthur"
+  ],
+  "CHN429": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN430": [
+   "CHI",
+   1,
+   "Tientsin"
+  ],
+  "CHN432": [
+   "JAP",
+   0,
+   "Port Arthur"
+  ],
+  "CHN434": [
+   "CHI",
+   1,
+   "Tientsin"
+  ],
+  "CHN435": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN436": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN437": [
+   "JAP",
+   0,
+   "Port Arthur"
+  ],
+  "CHN438": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN439": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN444": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN446": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN447": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN448": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN449": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN450": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN453": [
+   "CHI",
+   1,
+   "Tientsin"
+  ],
+  "CHN454": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN457": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN458": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN463": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN464": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN468": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN469": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN471": [
+   "CHI",
+   1,
+   "Tientsin"
+  ],
+  "CHN472": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN474": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN475": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN476": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN477": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN480": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN484": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN487": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN488": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN489": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN490": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN491": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN494": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN495": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN497": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN498": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN500": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN501": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN502": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN503": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN505": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN507": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN508": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN509": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN511": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN517": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN518": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN519": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN520": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN522": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN524": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN525": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN527": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN528": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN531": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN537": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN538": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN539": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN540": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN541": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN542": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN543": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN546": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN548": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN549": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN550": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN551": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN553": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN554": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN555": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN556": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN558": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN565": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN567": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN577": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN578": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN582": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN584": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN587": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN592": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN593": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN597": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN598": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN599": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN602": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN605": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN614": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN615": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN616": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN618": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN623": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN624": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN627": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN628": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN631": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN637": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN643": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN644": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN647": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN649": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN653": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN658": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN659": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN661": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN662": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN666": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN667": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN670": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN677": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN680": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN685": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN687": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN691": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN693": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN695": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN698": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN699": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN700": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN703": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN707": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN708": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN713": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN719": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN728": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN733": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN734": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN735": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN736": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN747": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN748": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN749": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN754": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN756": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN766": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN774": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN782": [
+   "PRC",
+   1,
+   "Yan'an"
+  ],
+  "CHN783": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN815": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN819": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN845": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN846": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN875": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN885": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN893": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN894": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN895": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN902": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN906": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN910": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN915": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN928": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN929": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN933": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN946": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN952": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN954": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN959": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN960": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN969": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN971": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN980": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN982": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN983": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN984": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN986": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN987": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1001": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1006": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1009": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1010": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1013": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1017": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1023": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1025": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1027": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1028": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1029": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1030": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1041": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1043": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1048": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1050": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1053": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1056": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1065": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1066": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1084": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1088": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1089": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1091": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1103": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1106": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1109": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1110": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1113": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1114": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1117": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1119": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1143": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1145": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1154": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1156": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1161": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1164": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1169": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1170": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1197": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1200": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1205": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1228": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1238": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN1272": [
+   "CHI",
+   1,
+   "Xi'an"
+  ],
+  "CHN2378": [
+   "CHI",
+   1,
+   ""
+  ],
+  "CHN-1756": [
+   "SIK",
+   1,
+   ""
+  ],
+  "CHN-1662": [
+   "TIB",
+   1,
+   "Lhasa"
+  ],
+  "KOR-2496": [
+   "JAP",
+   0,
+   ""
+  ],
+  "PRK-3308": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-2498": [
+   "JAP",
+   0,
+   ""
+  ],
+  "PRK-3303": [
+   "JAP",
+   0,
+   ""
+  ],
+  "MNG-3332": [
+   "MON",
+   1,
+   "Tschoibalsan"
+  ],
+  "MNG-3208": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3320": [
+   "MON",
+   1,
+   "Chowd"
+  ],
+  "MNG-3333": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3297": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3319": [
+   "MON",
+   1,
+   ""
+  ],
+  "CHN-1150": [
+   "CHI",
+   1,
+   "Lanzhou"
+  ],
+  "MNG-3317": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3298": [
+   "MON",
+   1,
+   ""
+  ],
+  "CHN-1810": [
+   "CHI",
+   1,
+   "Kunming"
+  ],
+  "MNG-3321": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3323": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3322": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3326": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3318": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3315": [
+   "MON",
+   1,
+   ""
+  ],
+  "CHN-1839": [
+   "MAN",
+   1,
+   "Harbin"
+  ],
+  "CHN-1828": [
+   "MAN",
+   1,
+   "Hsinking"
+  ],
+  "PRK-3307": [
+   "JAP",
+   0,
+   "Seishin"
+  ],
+  "PRK-5495": [
+   "JAP",
+   0,
+   ""
+  ],
+  "PRK-3314": [
+   "JAP",
+   0,
+   ""
+  ],
+  "PRK-3310": [
+   "JAP",
+   0,
+   ""
+  ],
+  "PRK-3312": [
+   "JAP",
+   0,
+   ""
+  ],
+  "CHN-1152": [
+   "CHI",
+   1,
+   "Nanning"
+  ],
+  "HKG-5168": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "CHN-1180": [
+   "CHI",
+   1,
+   "Kanton"
+  ],
+  "CHN-1775": [
+   "CHI",
+   1,
+   "Haikou"
+  ],
+  "CHN-1178": [
+   "CHI",
+   1,
+   "Fuzhou"
+  ],
+  "TWN-1168": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1162": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1161": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1165": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1174": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1169": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1176": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1170": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1160": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1156": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1158": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1177": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1172": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1163": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1167": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1164": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "CHN-1820": [
+   "CHI",
+   1,
+   "Hangzhou"
+  ],
+  "CHN-1819": [
+   "CHI",
+   1,
+   "Schanghai"
+  ],
+  "JPN-3501": [
+   "JAP",
+   1,
+   ""
+  ],
+  "CHN-1818": [
+   "CHI",
+   1,
+   "Nanking"
+  ],
+  "JPN-1835": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1829": [
+   "JAP",
+   1,
+   "Fukuoka"
+  ],
+  "JPN-1827": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-3500": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1830": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1831": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1836": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1833": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1832": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1834": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1824": [
+   "JAP",
+   1,
+   ""
+  ],
+  "KOR-2502": [
+   "JAP",
+   0,
+   ""
+  ],
+  "JPN-1826": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1825": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1849": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1850": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1848": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1842": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1846": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1867": [
+   "JAP",
+   1,
+   "Niigata"
+  ],
+  "JPN-1868": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1862": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1863": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1865": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1866": [
+   "JAP",
+   1,
+   "Sendai"
+  ],
+  "JPN-1864": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1856": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1855": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1860": [
+   "JAP",
+   1,
+   "Tokio"
+  ],
+  "JPN-1857": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1845": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1840": [
+   "JAP",
+   1,
+   "Nagoya"
+  ],
+  "JPN-1843": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1854": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1852": [
+   "JAP",
+   1,
+   "Osaka"
+  ],
+  "JPN-1822": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1821": [
+   "JAP",
+   1,
+   "Hiroshima"
+  ],
+  "JPN-1847": [
+   "JAP",
+   1,
+   "Sapporo"
+  ],
+  "CHN-1814": [
+   "CHI",
+   1,
+   "Tsingtau"
+  ],
+  "PRK-3313": [
+   "JAP",
+   0,
+   ""
+  ],
+  "PRK-3304": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-2495": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-2499": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-2506": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-2505": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-2507": [
+   "JAP",
+   0,
+   "Fusan"
+  ],
+  "KOR-2508": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-2509": [
+   "JAP",
+   0,
+   ""
+  ],
+  "PRK-3311": [
+   "JAP",
+   0,
+   ""
+  ],
+  "RUS-2616": [
+   "JAP",
+   0,
+   "Toyohara"
+  ],
+  "JPN-3502": [
+   "JAP",
+   1,
+   "Naha"
+  ],
+  "TWN-3415": [
+   "CHI",
+   1,
+   "Fuzhou"
+  ],
+  "KOR-2510": [
+   "JAP",
+   0,
+   ""
+  ],
+  "PFA+00?": [
+   "FRA",
+   0,
+   ""
+  ],
+  "TWN-3414": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "MAC+00?": [
+   "POR",
+   0,
+   "Macau"
+  ],
+  "HKG-5170": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5156": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5153": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5154": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5155": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5165": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5169": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5163": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5162": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5161": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5158": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5157": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5159": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5164": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5166": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "HKG-5167": [
+   "ENG",
+   0,
+   "Hongkong"
+  ],
+  "TWN-1173": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1166": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "TWN-1171": [
+   "JAP",
+   0,
+   "Taihoku"
+  ],
+  "JPN-3503": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1844": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1859": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1841": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1853": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1858": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1861": [
+   "JAP",
+   1,
+   ""
+  ],
+  "JPN-1851": [
+   "JAP",
+   1,
+   ""
+  ],
+  "CHN-1809": [
+   "CHI",
+   1,
+   "Chengdu"
+  ],
+  "CHN-1154": [
+   "CHI",
+   1,
+   "Tschungking"
+  ],
+  "CHN-1153": [
+   "CHI",
+   1,
+   "Guiyang"
+  ],
+  "CHN-1808": [
+   "CHI",
+   1,
+   "Changsha"
+  ],
+  "CHN-1803": [
+   "CHI",
+   1,
+   "Yinchuan"
+  ],
+  "CHN-1151": [
+   "CHI",
+   1,
+   "Xining"
+  ],
+  "CHN-1805": [
+   "CHI",
+   1,
+   "Taiyuan"
+  ],
+  "CHN-1817": [
+   "CHI",
+   1,
+   "Nanchang"
+  ],
+  "CHN-1812": [
+   "CHI",
+   1,
+   "Zhengzhou"
+  ],
+  "CHN-1807": [
+   "CHI",
+   1,
+   "Wuhan"
+  ],
+  "CHN-1179": [
+   "CHI",
+   1,
+   "Hefei"
+  ],
+  "KOR-2497": [
+   "JAP",
+   0,
+   "Keijo"
+  ],
+  "KOR-2503": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-5129": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-2494": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-2500": [
+   "JAP",
+   0,
+   ""
+  ],
+  "KOR-2504": [
+   "JAP",
+   0,
+   ""
+  ],
+  "PRK-3305": [
+   "JAP",
+   0,
+   "Heijo"
+  ],
+  "MNG-3328": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3329": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3316": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3324": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3325": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3327": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3330": [
+   "MON",
+   1,
+   ""
+  ],
+  "MNG-3331": [
+   "MON",
+   1,
+   "Ulan Bator"
+  ],
+  "HKG-5160": [
+   "ENG",
+   0,
+   "Hongkong"
+  ]
+ },
+ "newSeeds": [
+  {
+   "tag": "JAP",
+   "region": "NCH",
+   "name": "Port Arthur",
+   "lon": 121.26,
+   "lat": 38.82,
+   "vp": 3,
+   "terr": "u"
+  },
+  {
+   "tag": "MAN",
+   "region": "NCH",
+   "name": "Chengde",
+   "lon": 117.93,
+   "lat": 40.97,
+   "vp": 2,
+   "terr": "h"
+  },
+  {
+   "tag": "CHI",
+   "region": "NCH",
+   "name": "Kalgan",
+   "lon": 114.94,
+   "lat": 40.71,
+   "vp": 2,
+   "terr": "h"
+  },
+  {
+   "tag": "MAN",
+   "region": "NCH",
+   "name": "Tongliao",
+   "lon": 122.25,
+   "lat": 43.63,
+   "vp": 2,
+   "terr": "p"
+  },
+  {
+   "tag": "CHI",
+   "region": "NCH",
+   "name": "Xi'an",
+   "lon": 108.94,
+   "lat": 34.26,
+   "vp": 5,
+   "terr": "u"
+  },
+  {
+   "tag": "POR",
+   "region": "SCH",
+   "name": "Macau",
+   "lon": 113.55,
+   "lat": 22.19,
+   "vp": 1,
+   "terr": "u"
+  }
+ ],
+ "notes": "Korrekturen: Jehol = Chengde-Praefektur (Hebei, Keim Chengde) und Chifeng-Praefektur (Innere Mongolei) als MAN; Hinggan-Bund und Zhelimu/Tongliao (Huolinguole, Naiman, Kulun, Zhalute) als MAN-Keim Tongliao; Hulunbuir als MAN/Hailar. Kwantung = Dalian (Lüshun/Port Arthur), Xinjin (Jin-Kreis) und Changhai-Inseln als JAP 0; Wafangdian bleibt MAN. Yan'an-Praefektur (ohne Luochuan, Huanglong, Huangling, Yichuan) plus Dingbian und Jingbian = PRC; das uebrige Shaanxi = CHI/Xi'an (neuer Keim). Zhangjiakou (Kalgan) und Xilingol = CHI/Kalgan (neuer Keim); Hohhot und Ulanqab/Baotou/Ordos/Alxa per Auto-Zuordnung. Peking und Tianjin explizit. Taiwan JAP 0 (Taihoku), Penghu JAP 0, Kinmen CHI 1 (Fuzhou). Karafuto und Kurilen (RU-SAK, RUS-2616) als JAP 0, Keim Toyohara. Japan, Korea, Nordkorea nach Hauptstadt-Keimen, Rest Auto. Hongkong ENG 0 (Keim Hongkong), Macau POR 0 (neuer Keim). Unsicherheiten: Xinjiang und Tibet als Kernland 1 angenommen; Paracel-Inseln als FRA 0 ohne Keimzuordnung; Kwantung-Zugehoerigkeit von Xinjin und Changhai unsicher; Keime Urumtschi/Kaschgar bekommen CN-XJ per Auto-Zuordnung; Yulin-Nord (Shenmu, Fugu, Jia, Hengshan, Mizhi, Suide, Wubao, Zizhou, Yulin) bleibt CHI und geht nach Xi'an; CUTS.XINGAN in seeds.js (CN-NM-Polygon mit Besitzer MAN) kann Xilingol-Teile ueberschreiben, im Build pruefen."
+}

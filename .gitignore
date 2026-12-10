@@ -1,0 +1,7 @@
+# lokale Einstellungen und Arbeitsdateien
+.claude/
+tools/map/assign/AUFGABE.md
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

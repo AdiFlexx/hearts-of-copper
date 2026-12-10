@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#12151a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Hearts of Copper – Großstrategie 1936 bis 1950 im Browser.">
+<title>Hearts of Copper</title>
+<meta name="claude:search" content="Ein Großstrategie-Spiel im Browser über die Jahre 1936 bis 1950, ähnlich einem Grand-Strategy-Kriegsspiel. Man führt einen Staat auf einer Weltkarte mit über 600 Provinzen, baut Industrie, forscht, schließt Bündnisse und befehligt Heer, Luftwaffe und Marine in Echtzeit mit Pause. Dunkle Karten-Oberfläche mit Kupferakzenten, Orchestermusik, für Maus und Touch.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=22">
+</head>
+<body>
+<div id="app">
+  <canvas id="map" aria-label="Weltkarte"></canvas>
+  <div id="vignette"></div>
+
+  <header id="top">
+    <button id="flagbtn" data-a="open" data-p="pol" title="Politik"><span id="flagimg"></span><span id="cname"></span></button>
+    <div id="chips"></div>
+    <div id="clock">
+      <button id="bpause" data-a="pause" title="Pause (Leertaste)"></button>
+      <button id="bslow" data-a="slower" title="Langsamer (−)"></button>
+      <div id="dateBox" data-a="pause"><div id="date"></div><div id="speedPips"></div></div>
+      <button id="bfast" data-a="faster" title="Schneller (+)"></button>
+    </div>
+  </header>
+
+  <nav id="menu"></nav>
+  <div id="alerts"></div>
+  <div id="ticker"></div>
+
+  <section id="panel" class="hidden">
+    <div id="phead"><span id="pico"></span><h2 id="ptitle"></h2><button id="pclose" data-a="close" title="Schließen (Esc)"></button></div>
+    <div id="ptabs"></div>
+    <div id="pbody"></div>
+  </section>
+
+  <div id="prov" class="hidden"></div>
+  <div id="sel" class="hidden"></div>
+  <div id="pick" class="hidden"></div>
+  <div id="planbar" class="hidden"></div>
+  <div id="armybar" class="hidden"></div>
+  <div id="tools"></div>
+  <div id="toasts"></div>
+  <div id="modal" class="hidden"></div>
+  <div id="coach" class="hidden"></div>
+  <div id="start"></div>
+</div>
+
+<script src="js/core/util.js?v=22"></script>
+<script src="js/data/map.js?v=22"></script>
+<script src="js/data/defs.js?v=22"></script>
+<script src="js/data/countries.js?v=22"></script>
+<script src="js/data/tech.js?v=22"></script>
+<script src="js/core/world.js?v=22"></script>
+<script src="js/core/diplo.js?v=22"></script>
+<script src="js/core/eco.js?v=22"></script>
+<script src="js/core/mil.js?v=22"></script>
+<script src="js/core/navair.js?v=22"></script>
+<script src="js/core/pol.js?v=22"></script>
+<script src="js/data/focus.js?v=22"></script>
+<script src="js/data/events.js?v=22"></script>
+<script src="js/core/ai.js?v=22"></script>
+<script src="js/core/sim.js?v=22"></script>
+<script src="js/ui/audio.js?v=22"></script>
+<script src="js/ui/ui.js?v=22"></script>
+<script src="js/ui/mapview.js?v=22"></script>
+<script src="js/ui/plan.js?v=22"></script>
+<script src="js/ui/panels1.js?v=22"></script>
+<script src="js/ui/panels2.js?v=22"></script>
+<script src="js/main.js?v=22"></script>
+</body>
+</html>

@@ -1,0 +1,1312 @@
+{
+  "group": "SOVIET",
+  "units": {
+    "ARM-1553": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "ARM-1554": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "ARM-1555": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "ARM-1670": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "ARM-1671": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "ARM-1672": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "ARM-1673": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "ARM-1674": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "ARM-1675": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "ARM-1732": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "ARM-1733": [
+      "SOV",
+      1,
+      "Eriwan"
+    ],
+    "AZE-1676": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1677": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1678": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1679": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1680": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1681": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1682": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1683": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1684": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1685": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1686": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1687": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1688": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1689": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1690": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1691": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1692": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1693": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1694": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1695": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1696": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1697": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1698": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1699": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1700": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1701": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1702": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1703": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1704": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1705": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1706": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1707": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1708": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1709": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1710": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1711": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1712": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1713": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1714": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1715": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1716": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1717": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1718": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1719": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1720": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1721": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1722": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1723": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1724": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1725": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1726": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1727": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1728": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1729": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1730": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-1731": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1734": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1735": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1736": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1737": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1738": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1739": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-1740": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-2415": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-2418": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-2419": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-2420": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-2421": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-2422": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-2423": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-4838": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-5561": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-5562": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-5563": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-5564": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-5565": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "AZE-5566": [
+      "SOV",
+      1,
+      "Baku"
+    ],
+    "AZE-5567": [
+      "SOV",
+      1,
+      "Gandscha"
+    ],
+    "BLR-2339": [
+      "SOV",
+      1,
+      "Gomel"
+    ],
+    "BLR-2340": [
+      "SOV",
+      1,
+      "Gomel"
+    ],
+    "BLR-4825": [
+      "SOV",
+      1,
+      "Minsk"
+    ],
+    "GEO-3015": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3027": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3028": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3029": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3030": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3033": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3034": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3035": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3036": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3037": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3038": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "GEO-3039": [
+      "SOV",
+      1,
+      "Tiflis"
+    ],
+    "KAB+00?": [
+      "SOV",
+      1,
+      "Kysyl-Orda"
+    ],
+    "KAZ-3195": [
+      "SOV",
+      1,
+      "Aktjubinsk"
+    ],
+    "KAZ-3196": [
+      "SOV",
+      1,
+      "Petropawlowsk"
+    ],
+    "KAZ-3197": [
+      "SOV",
+      1,
+      "Kysyl-Orda"
+    ],
+    "KAZ-3198": [
+      "SOV",
+      1,
+      "Gurjew"
+    ],
+    "KAZ-3201": [
+      "SOV",
+      1,
+      "Gurjew"
+    ],
+    "KAZ-3202": [
+      "SOV",
+      1,
+      "Petropawlowsk"
+    ],
+    "KAZ-3203": [
+      "SOV",
+      1,
+      "Karaganda"
+    ],
+    "KAZ-3204": [
+      "SOV",
+      1,
+      "Petropawlowsk"
+    ],
+    "KAZ-3205": [
+      "SOV",
+      1,
+      "Semipalatinsk"
+    ],
+    "KAZ-3206": [
+      "SOV",
+      1,
+      "Semipalatinsk"
+    ],
+    "KAZ-3207": [
+      "SOV",
+      1,
+      "Alma-Ata"
+    ],
+    "KAZ-3236": [
+      "SOV",
+      1,
+      "Gurjew"
+    ],
+    "KAZ-3251": [
+      "SOV",
+      1,
+      "Taschkent"
+    ],
+    "KAZ-3252": [
+      "SOV",
+      1,
+      "Alma-Ata"
+    ],
+    "KAZ-4829": [
+      "SOV",
+      1,
+      "Alma-Ata"
+    ],
+    "KAZ-4830": [
+      "SOV",
+      1,
+      "Petropawlowsk"
+    ],
+    "KGZ-1115": [
+      "SOV",
+      1,
+      "Frunse"
+    ],
+    "KGZ-1116": [
+      "SOV",
+      1,
+      "Frunse"
+    ],
+    "KGZ-1117": [
+      "SOV",
+      1,
+      "Frunse"
+    ],
+    "KGZ-1118": [
+      "SOV",
+      1,
+      "Frunse"
+    ],
+    "KGZ-1119": [
+      "SOV",
+      1,
+      "Osch"
+    ],
+    "KGZ-1120": [
+      "SOV",
+      1,
+      "Osch"
+    ],
+    "KGZ-1121": [
+      "SOV",
+      1,
+      "Frunse"
+    ],
+    "KGZ-1122": [
+      "SOV",
+      1,
+      "Osch"
+    ],
+    "RUS+99?": [
+      "SOV",
+      1,
+      "Tjumen"
+    ],
+    "RUS-2167": [
+      "SOV",
+      1,
+      "Nowosibirsk"
+    ],
+    "RUS-2279": [
+      "SOV",
+      1,
+      "Krasnodar"
+    ],
+    "RUS-2280": [
+      "SOV",
+      1,
+      "Stawropol"
+    ],
+    "RUS-2303": [
+      "SOV",
+      1,
+      "Grosny"
+    ],
+    "RUS-2304": [
+      "SOV",
+      1,
+      "Stawropol"
+    ],
+    "RUS-2305": [
+      "SOV",
+      1,
+      "Grosny"
+    ],
+    "RUS-2306": [
+      "SOV",
+      1,
+      "Stawropol"
+    ],
+    "RUS-2321": [
+      "SOV",
+      1,
+      "Magadan"
+    ],
+    "RUS-2334": [
+      "SOV",
+      1,
+      "Nowgorod"
+    ],
+    "RUS-2337": [
+      "SOV",
+      1,
+      "Leningrad"
+    ],
+    "RUS-2342": [
+      "SOV",
+      1,
+      "Brjansk"
+    ],
+    "RUS-2343": [
+      "SOV",
+      1,
+      "Smolensk"
+    ],
+    "RUS-2354": [
+      "SOV",
+      1,
+      "Archangelsk"
+    ],
+    "RUS-2355": [
+      "SOV",
+      1,
+      "Jaroslawl"
+    ],
+    "RUS-2356": [
+      "SOV",
+      1,
+      "Jaroslawl"
+    ],
+    "RUS-2357": [
+      "SOV",
+      1,
+      "Gorki"
+    ],
+    "RUS-2358": [
+      "SOV",
+      1,
+      "Kalinin"
+    ],
+    "RUS-2359": [
+      "SOV",
+      1,
+      "Wologda"
+    ],
+    "RUS-2360": [
+      "SOV",
+      1,
+      "Jaroslawl"
+    ],
+    "RUS-2361": [
+      "SOV",
+      1,
+      "Brjansk"
+    ],
+    "RUS-2362": [
+      "SOV",
+      1,
+      "Kursk"
+    ],
+    "RUS-2363": [
+      "SOV",
+      1,
+      "Woronesch"
+    ],
+    "RUS-2364": [
+      "SOV",
+      1,
+      "Moskau"
+    ],
+    "RUS-2365": [
+      "SOV",
+      1,
+      "Moskau"
+    ],
+    "RUS-2366": [
+      "SOV",
+      1,
+      "Orjol"
+    ],
+    "RUS-2367": [
+      "SOV",
+      1,
+      "Rostow"
+    ],
+    "RUS-2368": [
+      "SOV",
+      1,
+      "Tula"
+    ],
+    "RUS-2369": [
+      "SOV",
+      1,
+      "Stalingrad"
+    ],
+    "RUS-2370": [
+      "SOV",
+      1,
+      "Kursk"
+    ],
+    "RUS-2371": [
+      "SOV",
+      1,
+      "Krasnodar"
+    ],
+    "RUS-2372": [
+      "SOV",
+      1,
+      "Pensa"
+    ],
+    "RUS-2373": [
+      "SOV",
+      1,
+      "Pensa"
+    ],
+    "RUS-2374": [
+      "SOV",
+      1,
+      "Rjasan"
+    ],
+    "RUS-2375": [
+      "SOV",
+      1,
+      "Tambow"
+    ],
+    "RUS-2376": [
+      "SOV",
+      1,
+      "Jaroslawl"
+    ],
+    "RUS-2377": [
+      "SOV",
+      1,
+      "Woronesch"
+    ],
+    "RUS-2378": [
+      "SOV",
+      1,
+      "Ufa"
+    ],
+    "RUS-2379": [
+      "SOV",
+      1,
+      "Tscheljabinsk"
+    ],
+    "RUS-2380": [
+      "SOV",
+      1,
+      "Tscheljabinsk"
+    ],
+    "RUS-2381": [
+      "SOV",
+      1,
+      "Archangelsk"
+    ],
+    "RUS-2382": [
+      "SOV",
+      1,
+      "Tjumen"
+    ],
+    "RUS-2383": [
+      "SOV",
+      1,
+      "Syktywkar"
+    ],
+    "RUS-2384": [
+      "SOV",
+      1,
+      "Kirow"
+    ],
+    "RUS-2385": [
+      "SOV",
+      1,
+      "Kasan"
+    ],
+    "RUS-2386": [
+      "SOV",
+      1,
+      "Swerdlowsk"
+    ],
+    "RUS-2387": [
+      "SOV",
+      1,
+      "Molotow"
+    ],
+    "RUS-2388": [
+      "SOV",
+      1,
+      "Astrachan"
+    ],
+    "RUS-2389": [
+      "SOV",
+      1,
+      "Kasan"
+    ],
+    "RUS-2390": [
+      "SOV",
+      1,
+      "Elista"
+    ],
+    "RUS-2391": [
+      "SOV",
+      1,
+      "Tschkalow"
+    ],
+    "RUS-2392": [
+      "SOV",
+      1,
+      "Kuibyschew"
+    ],
+    "RUS-2393": [
+      "SOV",
+      1,
+      "Saratow"
+    ],
+    "RUS-2394": [
+      "SOV",
+      1,
+      "Kasan"
+    ],
+    "RUS-2395": [
+      "SOV",
+      1,
+      "Kuibyschew"
+    ],
+    "RUS-2396": [
+      "SOV",
+      1,
+      "Tjumen"
+    ],
+    "RUS-2397": [
+      "SOV",
+      1,
+      "Omsk"
+    ],
+    "RUS-2398": [
+      "SOV",
+      1,
+      "Tjumen"
+    ],
+    "RUS-2399": [
+      "SOV",
+      1,
+      "Barnaul"
+    ],
+    "RUS-2400": [
+      "SOV",
+      1,
+      "Barnaul"
+    ],
+    "RUS-2401": [
+      "SOV",
+      1,
+      "Stalinsk"
+    ],
+    "RUS-2402": [
+      "SOV",
+      1,
+      "Krasnojarsk"
+    ],
+    "RUS-2403": [
+      "SOV",
+      1,
+      "Nowosibirsk"
+    ],
+    "RUS-2416": [
+      "SOV",
+      1,
+      "Grosny"
+    ],
+    "RUS-2417": [
+      "SOV",
+      1,
+      "Machatschkala"
+    ],
+    "RUS-2602": [
+      "SOV",
+      1,
+      "Irkutsk"
+    ],
+    "RUS-2603": [
+      "SOV",
+      1,
+      ""
+    ],
+    "RUS-2605": [
+      "SOV",
+      0,
+      "Krasnojarsk"
+    ],
+    "RUS-2606": [
+      "SOV",
+      1,
+      "Ulan-Ude"
+    ],
+    "RUS-2609": [
+      "SOV",
+      1,
+      "Blagoweschtschensk"
+    ],
+    "RUS-2610": [
+      "SOV",
+      1,
+      "Tschita"
+    ],
+    "RUS-2611": [
+      "SOV",
+      1,
+      "Wladiwostok"
+    ],
+    "RUS-2612": [
+      "SOV",
+      1,
+      "Jakutsk"
+    ],
+    "RUS-2613": [
+      "SOV",
+      1,
+      "Chabarowsk"
+    ],
+    "RUS-2614": [
+      "SOV",
+      1,
+      "Chabarowsk"
+    ],
+    "RUS-2615": [
+      "SOV",
+      1,
+      "Magadan"
+    ],
+    "RUS-283": [
+      "SOV",
+      1,
+      "Sewastopol"
+    ],
+    "RUS-3200": [
+      "SOV",
+      1,
+      "Molotow"
+    ],
+    "RUS-3468": [
+      "SOV",
+      1,
+      "Petropawlowsk-Kamtschatski"
+    ],
+    "RUS-5482": [
+      "SOV",
+      1,
+      "Sewastopol"
+    ],
+    "TJK-366": [
+      "SOV",
+      1,
+      "Chorog"
+    ],
+    "TJK-367": [
+      "SOV",
+      1,
+      "Stalinabad"
+    ],
+    "TJK-368": [
+      "SOV",
+      1,
+      "Stalinabad"
+    ],
+    "TJK-369": [
+      "SOV",
+      1,
+      "Stalinabad"
+    ],
+    "TJK-5491": [
+      "SOV",
+      1,
+      "Stalinabad"
+    ],
+    "TKM-351": [
+      "SOV",
+      1,
+      "Krasnowodsk"
+    ],
+    "TKM-352": [
+      "SOV",
+      1,
+      "Aschchabad"
+    ],
+    "TKM-353": [
+      "SOV",
+      1,
+      "Taschauz"
+    ],
+    "TKM-359": [
+      "SOV",
+      1,
+      "Tschardschou"
+    ],
+    "TKM-360": [
+      "SOV",
+      1,
+      "Tschardschou"
+    ],
+    "UKR-284": [
+      "SOV",
+      1,
+      "Cherson"
+    ],
+    "UKR-285": [
+      "SOV",
+      1,
+      "Tschernigow"
+    ],
+    "UKR-290": [
+      "SOV",
+      1,
+      "Winniza"
+    ],
+    "UKR-319": [
+      "SOV",
+      1,
+      "Kiew"
+    ],
+    "UKR-320": [
+      "SOV",
+      1,
+      "Cherson"
+    ],
+    "UKR-321": [
+      "SOV",
+      1,
+      "Kiew"
+    ],
+    "UKR-323": [
+      "SOV",
+      1,
+      "Winniza"
+    ],
+    "UKR-324": [
+      "SOV",
+      1,
+      "Schytomyr"
+    ],
+    "UKR-325": [
+      "SOV",
+      1,
+      "Poltawa"
+    ],
+    "UKR-326": [
+      "SOV",
+      1,
+      "Dnjepropetrowsk"
+    ],
+    "UKR-327": [
+      "SOV",
+      1,
+      "Stalino"
+    ],
+    "UKR-328": [
+      "SOV",
+      1,
+      "Charkow"
+    ],
+    "UKR-329": [
+      "SOV",
+      1,
+      "Stalino"
+    ],
+    "UKR-330": [
+      "SOV",
+      1,
+      "Poltawa"
+    ],
+    "UKR-331": [
+      "SOV",
+      1,
+      "Saporischschja"
+    ],
+    "UKR-4826": [
+      "SOV",
+      1,
+      "Kiew"
+    ],
+    "UKR-4827": [
+      "SOV",
+      1,
+      "Cherson"
+    ],
+    "UZB-354": [
+      "SOV",
+      1,
+      "Samarkand"
+    ],
+    "UZB-355": [
+      "SOV",
+      1,
+      "Taschauz"
+    ],
+    "UZB-356": [
+      "SOV",
+      1,
+      "Kysyl-Orda"
+    ],
+    "UZB-357": [
+      "SOV",
+      1,
+      "Samarkand"
+    ],
+    "UZB-358": [
+      "SOV",
+      1,
+      "Samarkand"
+    ],
+    "UZB-361": [
+      "SOV",
+      1,
+      "Samarkand"
+    ],
+    "UZB-362": [
+      "SOV",
+      1,
+      "Samarkand"
+    ],
+    "UZB-363": [
+      "SOV",
+      1,
+      "Taschkent"
+    ],
+    "UZB-364": [
+      "SOV",
+      1,
+      "Taschkent"
+    ],
+    "UZB-365": [
+      "SOV",
+      1,
+      "Taschkent"
+    ],
+    "UZB-370": [
+      "SOV",
+      1,
+      "Samarkand"
+    ],
+    "UZB-371": [
+      "SOV",
+      1,
+      "Taschkent"
+    ],
+    "UZB-372": [
+      "SOV",
+      1,
+      "Taschkent"
+    ],
+    "UZB-4828": [
+      "SOV",
+      1,
+      "Taschkent"
+    ]
+  },
+  "newSeeds": [
+    {
+      "tag": "SOV",
+      "region": "CAS",
+      "name": "Osch",
+      "lon": 72.8,
+      "lat": 40.53,
+      "vp": 1,
+      "terr": "h"
+    },
+    {
+      "tag": "SOV",
+      "region": "CAS",
+      "name": "Chorog",
+      "lon": 71.55,
+      "lat": 37.49,
+      "vp": 1,
+      "terr": "m"
+    },
+    {
+      "tag": "SOV",
+      "region": "CAS",
+      "name": "Krasnowodsk",
+      "lon": 53.02,
+      "lat": 40.02,
+      "vp": 1,
+      "terr": "d"
+    },
+    {
+      "tag": "SOV",
+      "region": "CAS",
+      "name": "Tschardschou",
+      "lon": 63.57,
+      "lat": 39.09,
+      "vp": 2,
+      "terr": "d"
+    },
+    {
+      "tag": "SOV",
+      "region": "CAS",
+      "name": "Taschauz",
+      "lon": 59.97,
+      "lat": 41.84,
+      "vp": 1,
+      "terr": "d"
+    },
+    {
+      "tag": "SOV",
+      "region": "SRU",
+      "name": "Gandscha",
+      "lon": 46.36,
+      "lat": 40.68,
+      "vp": 2,
+      "terr": "h"
+    }
+  ],
+  "notes": "Grobe Einheiten: Keime Murmansk, Petrosawodsk, Pskow (Karelien/Pskow/Murmansk) und Alexandrowsk (Sachalin) liegen in ausgenommenen Einheiten und bekommen hier keine Einheit; Witebsk (BY-VI) und Odessa (UA-51) ebenso. Leningrad-Keim liegt in St. Petersburg (RUS-2337), Leningrader Oblast ist ausgenommen. Krasnojarsk-Einheit mit Norilsk und Krasnojarsk-Keim: Provinz '' (automatische Teilung). Tuwa (RUS-2605) Kernland 0, Provinz Krasnojarsk. Georgien komplett an Tiflis (kein eigener Keim fuer Westgeorgien; Unsicherheit bei Grenzen). Armenien komplett an Eriwan. Aserbaidschan: Gandscha fuer Ganja-Gazakh, Schaki-Zaqatala, Karabach und Nachitschewan (Exklave, nur Besitzer relevant), Baku fuer Abscheron, Aran, Daghlig Schirwan, Guba-Chatschmas, Lankaran. Neue Keime: Gandscha (1936 Kirowabad), Osch, Chorog (GBAO), Krasnowodsk (Balkan), Tschardschou (Chardschou/Mary), Taschauz (Taschauz/Choresm). Chorog-Gebiet und Osch-Gebiet getrennt, Tadschikistan sonst an Stalinabad. Kasachstan: Ural-Westen an Gurjew/Aktjubinsk; Suedkasachstan (KAZ-3251) an Taschkent (Naehe, Unsicherheit). Karakalpakien an Kysyl-Orda (keine eigene Keim). Kirgisistan: Frunse fuer Nord, Osch fuer Batken/Dschalal-Abad/Osch. Unsicher: Kirowohrad an Cherson, Mogiljow an Gomel, Kaluga an Brjansk, Ufa/Orenburg/Kurgan-Zuordnung, Kostroma an Jaroslawl, Chakassien an Krasnojarsk, Altai (Gorno-Altai) an Barnaul."
+}

@@ -1,0 +1,3438 @@
+{
+ "group": "WEST",
+ "units": {
+  "FRA-2000": [
+   "FRA",
+   0,
+   "Cayenne"
+  ],
+  "NOR-900": [
+   "NOR",
+   1,
+   "Narvik"
+  ],
+  "SWE-190": [
+   "SWE",
+   1,
+   "Kiruna"
+  ],
+  "NOR-75": [
+   "NOR",
+   1,
+   "Narvik"
+  ],
+  "SWE-192": [
+   "SWE",
+   1,
+   "Sundsvall"
+  ],
+  "SWE-189": [
+   "SWE",
+   1,
+   "Sundsvall"
+  ],
+  "NOR-925": [
+   "NOR",
+   1,
+   "Trondheim"
+  ],
+  "NOR-911": [
+   "NOR",
+   1,
+   "Trondheim"
+  ],
+  "NOR-919": [
+   "NOR",
+   1,
+   "Oslo"
+  ],
+  "SWE-181": [
+   "SWE",
+   1,
+   "Sundsvall"
+  ],
+  "SWE-188": [
+   "SWE",
+   1,
+   "Göteborg"
+  ],
+  "NOR-917": [
+   "NOR",
+   1,
+   "Oslo"
+  ],
+  "NOR-924": [
+   "NOR",
+   1,
+   "Oslo"
+  ],
+  "SWE-3428": [
+   "SWE",
+   1,
+   "Göteborg"
+  ],
+  "NOR-1062": [
+   "NOR",
+   1,
+   "Narvik"
+  ],
+  "LUX-906": [
+   "LUX",
+   1,
+   "Luxemburg"
+  ],
+  "LUX-907": [
+   "LUX",
+   1,
+   "Luxemburg"
+  ],
+  "FRA-5330": [
+   "FRA",
+   1,
+   "Lille"
+  ],
+  "BEL-3479": [
+   "BEL",
+   1,
+   "Brüssel"
+  ],
+  "BEL-2": [
+   "BEL",
+   1,
+   "Brüssel"
+  ],
+  "FRA-5268": [
+   "FRA",
+   1,
+   "Reims"
+  ],
+  "BEL-3476": [
+   "BEL",
+   1,
+   "Lüttich"
+  ],
+  "FRA-5263": [
+   "FRA",
+   1,
+   "Reims"
+  ],
+  "BEL-3477": [
+   "BEL",
+   1,
+   "Eupen-Malmedy"
+  ],
+  "FRA-5326": [
+   "FRA",
+   1,
+   "Metz"
+  ],
+  "FRA-5325": [
+   "FRA",
+   1,
+   "Nancy"
+  ],
+  "BEL-3481": [
+   "BEL",
+   1,
+   ""
+  ],
+  "LUX-908": [
+   "LUX",
+   1,
+   "Luxemburg"
+  ],
+  "FRA-5328": [
+   "FRA",
+   1,
+   "Metz"
+  ],
+  "ESP-5815": [
+   "SPA",
+   1,
+   "Tetuan"
+  ],
+  "DNK-3417": [
+   "DEN",
+   1,
+   ""
+  ],
+  "IRL-729": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "GBR-2083": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2135": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2136": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "IRL-730": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "IRL-79": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-3412": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "GBR-2089": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2085": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2086": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "IRL-712": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "CHE-165": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "CHE-168": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-170": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "NLD-897": [
+   "HOL",
+   1,
+   "Groningen"
+  ],
+  "NLD-894": [
+   "HOL",
+   1,
+   "Groningen"
+  ],
+  "NLD-899": [
+   "HOL",
+   1,
+   "Groningen"
+  ],
+  "NLD-896": [
+   "HOL",
+   1,
+   "Amsterdam"
+  ],
+  "NLD-898": [
+   "HOL",
+   1,
+   "Rotterdam"
+  ],
+  "LIE-4893": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "LIE-4896": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "LIE-4892": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "LIE-4894": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "LIE-4901": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "LIE-4902": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "LIE-4900": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "LIE-4899": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "LIE-4898": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "FRA-5266": [
+   "FRA",
+   1,
+   "Nizza"
+  ],
+  "FRA-5265": [
+   "FRA",
+   1,
+   "Nizza"
+  ],
+  "FRA-5304": [
+   "FRA",
+   1,
+   "Grenoble"
+  ],
+  "FRA-5341": [
+   "FRA",
+   1,
+   "Grenoble"
+  ],
+  "FRA-5302": [
+   "FRA",
+   1,
+   "Grenoble"
+  ],
+  "ESP-5835": [
+   "SPA",
+   1,
+   "Tetuan"
+  ],
+  "MCO+00?": [
+   "FRA",
+   0,
+   "Nizza"
+  ],
+  "FRA-5336": [
+   "FRA",
+   1,
+   "Bordeaux"
+  ],
+  "ESP-5837": [
+   "SPA",
+   1,
+   "Bilbao"
+  ],
+  "ESP-5823": [
+   "SPA",
+   1,
+   "Bilbao"
+  ],
+  "ESP-5825": [
+   "SPA",
+   1,
+   "Saragossa"
+  ],
+  "FRA-5298": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "ESP-5831": [
+   "SPA",
+   1,
+   "Barcelona"
+  ],
+  "FRA-5305": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "FRA-5269": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "AND-4878": [
+   "FRA",
+   0,
+   "Toulouse"
+  ],
+  "AND-4879": [
+   "FRA",
+   0,
+   "Toulouse"
+  ],
+  "FRA-5337": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "AND-4880": [
+   "FRA",
+   0,
+   "Toulouse"
+  ],
+  "AND-4877": [
+   "FRA",
+   0,
+   "Toulouse"
+  ],
+  "ESP-5820": [
+   "SPA",
+   1,
+   "Barcelona"
+  ],
+  "AND-4882": [
+   "FRA",
+   0,
+   "Toulouse"
+  ],
+  "AND-4881": [
+   "FRA",
+   0,
+   "Toulouse"
+  ],
+  "NLD-903": [
+   "HOL",
+   1,
+   "Rotterdam"
+  ],
+  "BEL-3478": [
+   "BEL",
+   1,
+   "Brüssel"
+  ],
+  "NLD-3483": [
+   "HOL",
+   1,
+   "Rotterdam"
+  ],
+  "BEL-3480": [
+   "BEL",
+   1,
+   "Antwerpen"
+  ],
+  "BEL-3": [
+   "BEL",
+   1,
+   "Lüttich"
+  ],
+  "CHE-171": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-174": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-176": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-162": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-3425": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "CHE-3423": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "FRA-5273": [
+   "FRA",
+   1,
+   "Straßburg"
+  ],
+  "FRA-5296": [
+   "FRA",
+   1,
+   "Straßburg"
+  ],
+  "CHE-167": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "LIE-4895": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "LIE-4897": [
+   "SWI",
+   0,
+   "Zürich"
+  ],
+  "CHE-3426": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "CHE-160": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "FRA-5348": [
+   "FRA",
+   1,
+   "Straßburg"
+  ],
+  "FRA-5287": [
+   "FRA",
+   1,
+   "Dijon"
+  ],
+  "CHE-159": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "FRA-5262": [
+   "FRA",
+   1,
+   "Lyon"
+  ],
+  "CHE-3422": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "FRA-5312": [
+   "FRA",
+   1,
+   "Dijon"
+  ],
+  "CHE-161": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "ESP-5807": [
+   "SPA",
+   1,
+   "Badajoz"
+  ],
+  "PRT-744": [
+   "POR",
+   1,
+   "Lissabon"
+  ],
+  "PRT-747": [
+   "POR",
+   1,
+   "Lissabon"
+  ],
+  "GIB+00?": [
+   "ENG",
+   0,
+   "Gibraltar"
+  ],
+  "ESP-5812": [
+   "SPA",
+   1,
+   "Sevilla"
+  ],
+  "ESP-5838": [
+   "SPA",
+   1,
+   "La Coruña"
+  ],
+  "PRT-741": [
+   "POR",
+   1,
+   "Porto"
+  ],
+  "ESP-5811": [
+   "SPA",
+   1,
+   "Badajoz"
+  ],
+  "PRT-751": [
+   "POR",
+   1,
+   "Porto"
+  ],
+  "PRT-753": [
+   "POR",
+   1,
+   "Porto"
+  ],
+  "ESP-5841": [
+   "SPA",
+   1,
+   "Valladolid"
+  ],
+  "PRT-750": [
+   "POR",
+   1,
+   "Porto"
+  ],
+  "ESP-5852": [
+   "SPA",
+   1,
+   "Valladolid"
+  ],
+  "PRT-756": [
+   "POR",
+   1,
+   "Porto"
+  ],
+  "PRT-749": [
+   "POR",
+   1,
+   "Porto"
+  ],
+  "ESP-5840": [
+   "SPA",
+   1,
+   "La Coruña"
+  ],
+  "ESP-5824": [
+   "SPA",
+   1,
+   "Sevilla"
+  ],
+  "PRT-745": [
+   "POR",
+   1,
+   "Lissabon"
+  ],
+  "PRT-743": [
+   "POR",
+   1,
+   "Lissabon"
+  ],
+  "GBR-2126": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5707": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2127": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2779": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2111": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2775": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2132": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2039": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2026": [
+   "ENG",
+   1,
+   "Edinburgh"
+  ],
+  "GBR-2034": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2139": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2138": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "BEL-3474": [
+   "BEL",
+   1,
+   "Brüssel"
+  ],
+  "BEL-3475": [
+   "BEL",
+   1,
+   "Brüssel"
+  ],
+  "BEL-3482": [
+   "BEL",
+   1,
+   "Brüssel"
+  ],
+  "IRL-5575": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-5576": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-719": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-718": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-722": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-1444": [
+   "IRE",
+   1,
+   "Cork"
+  ],
+  "IRL-78": [
+   "IRE",
+   1,
+   "Cork"
+  ],
+  "IRL-5569": [
+   "IRE",
+   1,
+   "Cork"
+  ],
+  "IRL-725": [
+   "IRE",
+   1,
+   "Cork"
+  ],
+  "IRL-726": [
+   "IRE",
+   1,
+   "Cork"
+  ],
+  "IRL-76": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "IRL-713": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "IRL-5568": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "IRL-714": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "IRL-728": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "GBR-2102": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2100": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2773": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2095": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2096": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2097": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2082": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2098": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2137": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2099": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "IRL-715": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-5574": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "GBR-2017": [
+   "ENG",
+   1,
+   "Edinburgh"
+  ],
+  "GBR-2016": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2015": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2025": [
+   "ENG",
+   1,
+   "Edinburgh"
+  ],
+  "GBR-2023": [
+   "ENG",
+   1,
+   "Edinburgh"
+  ],
+  "GBR-2024": [
+   "ENG",
+   1,
+   "Edinburgh"
+  ],
+  "GBR-2022": [
+   "ENG",
+   1,
+   "Edinburgh"
+  ],
+  "GBR-5662": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-5663": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-5664": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2029": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2030": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2032": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2140": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2124": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2055": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2057": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2056": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2081": [
+   "ENG",
+   1,
+   "Norwich"
+  ],
+  "GBR-2319": [
+   "ENG",
+   1,
+   "Norwich"
+  ],
+  "GBR-2318": [
+   "ENG",
+   1,
+   "Norwich"
+  ],
+  "GBR-2317": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2679": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2676": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-3409": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2678": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2677": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2674": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-2748": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-2035": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-2759": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-2036": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-2051": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-2050": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-2052": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-2048": [
+   "ENG",
+   1,
+   "Plymouth"
+  ],
+  "GBR-2142": [
+   "ENG",
+   1,
+   "Plymouth"
+  ],
+  "GBR-2141": [
+   "ENG",
+   1,
+   "Plymouth"
+  ],
+  "GBR-2110": [
+   "ENG",
+   1,
+   "Plymouth"
+  ],
+  "GBR-2047": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2045": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2044": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2046": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2133": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2116": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2117": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2112": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2118": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2119": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2104": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2106": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2105": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2130": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2129": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2125": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2108": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5708": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5666": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5668": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5667": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2123": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5670": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2009": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2006": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2005": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2008": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2011": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2746": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2745": [
+   "ENG",
+   1,
+   "Inverness"
+  ],
+  "GBR-2014": [
+   "ENG",
+   1,
+   "Inverness"
+  ],
+  "GBR-2013": [
+   "ENG",
+   1,
+   "Inverness"
+  ],
+  "GBR-2012": [
+   "ENG",
+   1,
+   "Inverness"
+  ],
+  "GBR-2019": [
+   "ENG",
+   1,
+   "Edinburgh"
+  ],
+  "GBR-2020": [
+   "ENG",
+   1,
+   "Edinburgh"
+  ],
+  "GBR-2018": [
+   "ENG",
+   1,
+   "Edinburgh"
+  ],
+  "GBR-2021": [
+   "ENG",
+   1,
+   "Edinburgh"
+  ],
+  "ISL-695": [
+   "DEN",
+   0,
+   "Akureyri"
+  ],
+  "ISL-705": [
+   "DEN",
+   0,
+   "Reykjavik"
+  ],
+  "ISL-704": [
+   "DEN",
+   0,
+   "Reykjavik"
+  ],
+  "ISL-5131": [
+   "DEN",
+   0,
+   "Reykjavik"
+  ],
+  "ISL-709": [
+   "DEN",
+   0,
+   "Reykjavik"
+  ],
+  "ISL-710": [
+   "DEN",
+   0,
+   "Reykjavik"
+  ],
+  "ISL-690": [
+   "DEN",
+   0,
+   "Reykjavik"
+  ],
+  "ISL-697": [
+   "DEN",
+   0,
+   "Akureyri"
+  ],
+  "ISL-702": [
+   "DEN",
+   0,
+   "Akureyri"
+  ],
+  "SWE-191": [
+   "SWE",
+   1,
+   "Sundsvall"
+  ],
+  "SWE-178": [
+   "SWE",
+   1,
+   "Sundsvall"
+  ],
+  "SWE-195": [
+   "SWE",
+   1,
+   "Stockholm"
+  ],
+  "SWE-194": [
+   "SWE",
+   1,
+   "Stockholm"
+  ],
+  "SWE-185": [
+   "SWE",
+   1,
+   "Stockholm"
+  ],
+  "SWE-184": [
+   "SWE",
+   1,
+   "Stockholm"
+  ],
+  "SWE-180": [
+   "SWE",
+   1,
+   "Göteborg"
+  ],
+  "SWE-262": [
+   "SWE",
+   1,
+   "Malmö"
+  ],
+  "SWE-3429": [
+   "SWE",
+   1,
+   "Malmö"
+  ],
+  "SWE-187": [
+   "SWE",
+   1,
+   "Göteborg"
+  ],
+  "NOR-921": [
+   "NOR",
+   1,
+   "Oslo"
+  ],
+  "NOR-918": [
+   "NOR",
+   1,
+   "Oslo"
+  ],
+  "NOR-923": [
+   "NOR",
+   1,
+   "Oslo"
+  ],
+  "NOR-922": [
+   "NOR",
+   1,
+   "Oslo"
+  ],
+  "NOR-912": [
+   "NOR",
+   1,
+   "Oslo"
+  ],
+  "NOR-916": [
+   "NOR",
+   1,
+   "Bergen"
+  ],
+  "NOR-914": [
+   "NOR",
+   1,
+   "Bergen"
+  ],
+  "NOR-913": [
+   "NOR",
+   1,
+   "Bergen"
+  ],
+  "NOR-915": [
+   "NOR",
+   1,
+   "Bergen"
+  ],
+  "NOR-910": [
+   "NOR",
+   1,
+   "Trondheim"
+  ],
+  "FRA-5351": [
+   "FRA",
+   1,
+   "Marseille"
+  ],
+  "FRA-5274": [
+   "FRA",
+   1,
+   "Marseille"
+  ],
+  "FRA-5293": [
+   "FRA",
+   1,
+   "Marseille"
+  ],
+  "FRA-5307": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "FRA-5271": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "ESP-5809": [
+   "SPA",
+   1,
+   "Barcelona"
+  ],
+  "ESP-5846": [
+   "SPA",
+   1,
+   "Barcelona"
+  ],
+  "ESP-5814": [
+   "SPA",
+   1,
+   "Valencia"
+  ],
+  "ESP-5849": [
+   "SPA",
+   1,
+   "Valencia"
+  ],
+  "ESP-5803": [
+   "SPA",
+   1,
+   "Murcia"
+  ],
+  "ESP-5836": [
+   "SPA",
+   1,
+   "Murcia"
+  ],
+  "ESP-5804": [
+   "SPA",
+   1,
+   "Granada"
+  ],
+  "ESP-5821": [
+   "SPA",
+   1,
+   "Granada"
+  ],
+  "ESP-5834": [
+   "SPA",
+   1,
+   "Granada"
+  ],
+  "ESP-5844": [
+   "SPA",
+   1,
+   "Sevilla"
+  ],
+  "PRT-5498": [
+   "POR",
+   1,
+   "Lissabon"
+  ],
+  "PRT-746": [
+   "POR",
+   1,
+   "Lissabon"
+  ],
+  "PRT-748": [
+   "POR",
+   1,
+   "Lissabon"
+  ],
+  "PRT-740": [
+   "POR",
+   1,
+   "Lissabon"
+  ],
+  "PRT-752": [
+   "POR",
+   1,
+   "Porto"
+  ],
+  "PRT-739": [
+   "POR",
+   1,
+   "Porto"
+  ],
+  "PRT-754": [
+   "POR",
+   1,
+   "Porto"
+  ],
+  "ESP-5827": [
+   "SPA",
+   1,
+   "La Coruña"
+  ],
+  "ESP-5832": [
+   "SPA",
+   1,
+   "La Coruña"
+  ],
+  "ESP-5805": [
+   "SPA",
+   1,
+   "Oviedo"
+  ],
+  "ESP-5813": [
+   "SPA",
+   1,
+   "Bilbao"
+  ],
+  "ESP-5851": [
+   "SPA",
+   1,
+   "Bilbao"
+  ],
+  "FRA-5313": [
+   "FRA",
+   1,
+   "Bordeaux"
+  ],
+  "FRA-5295": [
+   "FRA",
+   1,
+   "Bordeaux"
+  ],
+  "FRA-5278": [
+   "FRA",
+   1,
+   "Bordeaux"
+  ],
+  "FRA-5353": [
+   "FRA",
+   1,
+   "Nantes"
+  ],
+  "FRA-5316": [
+   "FRA",
+   1,
+   "Nantes"
+  ],
+  "FRA-5327": [
+   "FRA",
+   1,
+   "Nantes"
+  ],
+  "FRA-5292": [
+   "FRA",
+   1,
+   "Brest"
+  ],
+  "FRA-5283": [
+   "FRA",
+   1,
+   "Brest"
+  ],
+  "FRA-5308": [
+   "FRA",
+   1,
+   "Nantes"
+  ],
+  "FRA-5322": [
+   "FRA",
+   1,
+   "Caen"
+  ],
+  "FRA-5275": [
+   "FRA",
+   1,
+   "Caen"
+  ],
+  "FRA-5290": [
+   "FRA",
+   1,
+   "Caen"
+  ],
+  "FRA-5343": [
+   "FRA",
+   1,
+   "Caen"
+  ],
+  "FRA-5345": [
+   "FRA",
+   1,
+   "Lille"
+  ],
+  "FRA-5334": [
+   "FRA",
+   1,
+   "Lille"
+  ],
+  "NLD-3485": [
+   "HOL",
+   1,
+   "Rotterdam"
+  ],
+  "NLD-3486": [
+   "HOL",
+   1,
+   "Amsterdam"
+  ],
+  "NLD-895": [
+   "HOL",
+   1,
+   "Groningen"
+  ],
+  "DNK-3416": [
+   "DEN",
+   1,
+   ""
+  ],
+  "DNK-3418": [
+   "DEN",
+   1,
+   ""
+  ],
+  "FRA-1442": [
+   "FRA",
+   0,
+   "Martinique"
+  ],
+  "FRA-4603": [
+   "FRA",
+   0,
+   "Martinique"
+  ],
+  "FRA-4601": [
+   "FRA",
+   0,
+   "Réunion"
+  ],
+  "FRA-4602": [
+   "FRA",
+   0,
+   "Diego Suarez"
+  ],
+  "ESP-5842": [
+   "SPA",
+   1,
+   "Las Palmas"
+  ],
+  "ESP-5829": [
+   "SPA",
+   1,
+   "Las Palmas"
+  ],
+  "PRT-736": [
+   "POR",
+   1,
+   "Lissabon"
+  ],
+  "PRT-735": [
+   "POR",
+   1,
+   "Lissabon"
+  ],
+  "ESP-5808": [
+   "SPA",
+   1,
+   "Palma"
+  ],
+  "FRA-5297": [
+   "FRA",
+   1,
+   "Ajaccio"
+  ],
+  "FRA-5281": [
+   "FRA",
+   1,
+   "Ajaccio"
+  ],
+  "GBR-2758": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-2128": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "DNK-3420": [
+   "DEN",
+   1,
+   ""
+  ],
+  "DNK-3419": [
+   "DEN",
+   1,
+   ""
+  ],
+  "GBR-2772": [
+   "ENG",
+   1,
+   "Inverness"
+  ],
+  "SWE-193": [
+   "SWE",
+   1,
+   "Stockholm"
+  ],
+  "GBR-2744": [
+   "ENG",
+   1,
+   "Inverness"
+  ],
+  "GBR-2747": [
+   "ENG",
+   1,
+   "Inverness"
+  ],
+  "ALD-4819": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "ALD-4812": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "ALD-4820": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "ALD-4822": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "ALD-4810": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "ALD-4817": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "FRO-1443": [
+   "DEN",
+   0,
+   "Thorshavn"
+  ],
+  "ALD-4824": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "ALD-4814": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "ALD-4821": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "NOR-901": [
+   "NOR",
+   1,
+   "Narvik"
+  ],
+  "BVT+00?": [
+   "NOR",
+   1,
+   "Oslo"
+  ],
+  "GBR-5988": [
+   "ENG",
+   1,
+   "Plymouth"
+  ],
+  "ALD-4818": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "ALD-4823": [
+   "FIN",
+   1,
+   "Mariehamn"
+  ],
+  "CHE-3424": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "CHE-163": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-177": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-175": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-173": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-169": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-164": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-3421": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "CHE-3427": [
+   "SWI",
+   1,
+   "Bern"
+  ],
+  "CHE-166": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "CHE-3473": [
+   "SWI",
+   1,
+   "Zürich"
+  ],
+  "SWE-186": [
+   "SWE",
+   1,
+   "Stockholm"
+  ],
+  "SWE-179": [
+   "SWE",
+   1,
+   "Göteborg"
+  ],
+  "SWE-183": [
+   "SWE",
+   1,
+   "Stockholm"
+  ],
+  "SWE-182": [
+   "SWE",
+   1,
+   "Malmö"
+  ],
+  "ESP-5853": [
+   "SPA",
+   1,
+   "Saragossa"
+  ],
+  "ESP-5828": [
+   "SPA",
+   1,
+   "Bilbao"
+  ],
+  "ESP-5801": [
+   "SPA",
+   1,
+   "Bilbao"
+  ],
+  "ESP-5802": [
+   "SPA",
+   1,
+   "Murcia"
+  ],
+  "ESP-5847": [
+   "SPA",
+   1,
+   "Saragossa"
+  ],
+  "ESP-5818": [
+   "SPA",
+   1,
+   "Madrid"
+  ],
+  "ESP-5848": [
+   "SPA",
+   1,
+   "Madrid"
+  ],
+  "ESP-5830": [
+   "SPA",
+   1,
+   "Oviedo"
+  ],
+  "ESP-5845": [
+   "SPA",
+   1,
+   "Saragossa"
+  ],
+  "ESP-5810": [
+   "SPA",
+   1,
+   "Bilbao"
+  ],
+  "ESP-5806": [
+   "SPA",
+   1,
+   "Madrid"
+  ],
+  "NOR-920": [
+   "NOR",
+   1,
+   "Oslo"
+  ],
+  "PRT-755": [
+   "POR",
+   1,
+   "Porto"
+  ],
+  "NLD-902": [
+   "HOL",
+   1,
+   "Amsterdam"
+  ],
+  "NLD-3484": [
+   "HOL",
+   1,
+   "Amsterdam"
+  ],
+  "IRL-721": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-77": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-723": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-5573": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-716": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-717": [
+   "IRE",
+   1,
+   "Dublin"
+  ],
+  "IRL-731": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "IRL-727": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "IRL-724": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "IRL-5572": [
+   "IRE",
+   1,
+   "Cork"
+  ],
+  "IRL-5571": [
+   "IRE",
+   1,
+   "Cork"
+  ],
+  "IRL-5570": [
+   "IRE",
+   1,
+   "Galway"
+  ],
+  "GBR-2113": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2115": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2131": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2134": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2114": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2007": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2002": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2004": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2003": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2001": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2010": [
+   "ENG",
+   1,
+   "Glasgow"
+  ],
+  "GBR-2093": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2084": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2091": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2088": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2087": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2092": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2090": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2101": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2094": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2103": [
+   "ENG",
+   1,
+   "Belfast"
+  ],
+  "GBR-2079": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2073": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2080": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2072": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2070": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2066": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2069": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2033": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2028": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2031": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2075": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-4809": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2077": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-5665": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-5661": [
+   "ENG",
+   1,
+   "Newcastle"
+  ],
+  "GBR-2120": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5669": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2067": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2042": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-5705": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2078": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2074": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2675": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2053": [
+   "ENG",
+   1,
+   "Norwich"
+  ],
+  "GBR-2061": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2076": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2038": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2040": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2753": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2062": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2752": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2767": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-5697": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-5698": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2762": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2764": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2749": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2064": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2071": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2760": [
+   "ENG",
+   1,
+   "Norwich"
+  ],
+  "GBR-2768": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2771": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-5689": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2065": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2769": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2766": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2754": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2770": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2068": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2765": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2060": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2054": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-5706": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2059": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5686": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5687": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2778": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2121": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2777": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2063": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2776": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2750": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2751": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-5677": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5683": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2774": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5700": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-5701": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-5702": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-5703": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-5704": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-5699": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2755": [
+   "ENG",
+   1,
+   "London"
+  ],
+  "GBR-2122": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2756": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-2043": [
+   "ENG",
+   1,
+   "Cardiff"
+  ],
+  "GBR-2757": [
+   "ENG",
+   1,
+   "Portsmouth"
+  ],
+  "GBR-5672": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5671": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-2763": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2761": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-2058": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "AND-4876": [
+   "FRA",
+   0,
+   "Toulouse"
+  ],
+  "FRA-5294": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "FRA-5303": [
+   "FRA",
+   1,
+   "Limoges"
+  ],
+  "FRA-5280": [
+   "FRA",
+   1,
+   "Limoges"
+  ],
+  "FRA-5347": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "FRA-5346": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "FRA-5311": [
+   "FRA",
+   1,
+   "Grenoble"
+  ],
+  "FRA-5288": [
+   "FRA",
+   1,
+   "Grenoble"
+  ],
+  "FRA-5272": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "FRA-5318": [
+   "FRA",
+   1,
+   "Toulouse"
+  ],
+  "FRA-5310": [
+   "FRA",
+   1,
+   "Orléans"
+  ],
+  "FRA-5309": [
+   "FRA",
+   1,
+   "Limoges"
+  ],
+  "FRA-5314": [
+   "FRA",
+   1,
+   "Orléans"
+  ],
+  "FRA-5284": [
+   "FRA",
+   1,
+   "Limoges"
+  ],
+  "FRA-5324": [
+   "FRA",
+   1,
+   "Caen"
+  ],
+  "FRA-5340": [
+   "FRA",
+   1,
+   "Orléans"
+  ],
+  "FRA-5352": [
+   "FRA",
+   1,
+   "Marseille"
+  ],
+  "FRA-5300": [
+   "FRA",
+   1,
+   "Dijon"
+  ],
+  "FRA-5323": [
+   "FRA",
+   1,
+   "Reims"
+  ],
+  "FRA-5286": [
+   "FRA",
+   1,
+   "Limoges"
+  ],
+  "FRA-5338": [
+   "FRA",
+   1,
+   "Lyon"
+  ],
+  "FRA-5355": [
+   "FRA",
+   1,
+   "Nancy"
+  ],
+  "FRA-5267": [
+   "FRA",
+   1,
+   "Grenoble"
+  ],
+  "FRA-5315": [
+   "FRA",
+   1,
+   "Lyon"
+  ],
+  "FRA-5335": [
+   "FRA",
+   1,
+   "Vichy"
+  ],
+  "FRA-5264": [
+   "FRA",
+   1,
+   "Vichy"
+  ],
+  "FRA-5317": [
+   "FRA",
+   1,
+   "Orléans"
+  ],
+  "FRA-5321": [
+   "FRA",
+   1,
+   "Nantes"
+  ],
+  "FRA-5270": [
+   "FRA",
+   1,
+   "Reims"
+  ],
+  "FRA-5333": [
+   "FRA",
+   1,
+   "Paris"
+  ],
+  "FRA-5306": [
+   "FRA",
+   1,
+   "Paris"
+  ],
+  "FRA-5344": [
+   "FRA",
+   1,
+   "Paris"
+  ],
+  "FRA-5349": [
+   "FRA",
+   1,
+   "Paris"
+  ],
+  "FRA-5357": [
+   "FRA",
+   1,
+   "Paris"
+  ],
+  "FRA-5277": [
+   "FRA",
+   1,
+   "Limoges"
+  ],
+  "FRA-5279": [
+   "FRA",
+   1,
+   "Orléans"
+  ],
+  "FRA-5291": [
+   "FRA",
+   1,
+   "Orléans"
+  ],
+  "FRA-5299": [
+   "FRA",
+   1,
+   "Lyon"
+  ],
+  "FRA-5276": [
+   "FRA",
+   1,
+   "Vichy"
+  ],
+  "FRA-5319": [
+   "FRA",
+   1,
+   "Bordeaux"
+  ],
+  "FRA-5320": [
+   "FRA",
+   1,
+   "Lyon"
+  ],
+  "FRA-5329": [
+   "FRA",
+   1,
+   "Vichy"
+  ],
+  "FRA-5282": [
+   "FRA",
+   1,
+   "Dijon"
+  ],
+  "FRA-5331": [
+   "FRA",
+   1,
+   "Paris"
+  ],
+  "FRA-5332": [
+   "FRA",
+   1,
+   "Caen"
+  ],
+  "FRA-5301": [
+   "FRA",
+   1,
+   "Dijon"
+  ],
+  "FRA-5339": [
+   "FRA",
+   1,
+   "Dijon"
+  ],
+  "FRA-5285": [
+   "FRA",
+   1,
+   "Nantes"
+  ],
+  "FRA-5354": [
+   "FRA",
+   1,
+   "Limoges"
+  ],
+  "FRA-5356": [
+   "FRA",
+   1,
+   "Orléans"
+  ],
+  "FRA-5289": [
+   "FRA",
+   1,
+   "Paris"
+  ],
+  "FRA-5342": [
+   "FRA",
+   1,
+   "Paris"
+  ],
+  "FRA-5350": [
+   "FRA",
+   1,
+   "Paris"
+  ],
+  "GBR-5674": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5673": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5675": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5688": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5676": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5678": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5685": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5684": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5681": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5680": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5682": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5679": [
+   "ENG",
+   1,
+   "Manchester"
+  ],
+  "GBR-5695": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-5696": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-5690": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-5691": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-5692": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-5694": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "GBR-5693": [
+   "ENG",
+   1,
+   "Birmingham"
+  ],
+  "ESP-5839": [
+   "SPA",
+   1,
+   "Valladolid"
+  ],
+  "ESP-5816": [
+   "SPA",
+   1,
+   "Madrid"
+  ],
+  "ESP-5817": [
+   "SPA",
+   1,
+   "Sevilla"
+  ],
+  "ESP-5822": [
+   "SPA",
+   1,
+   "Madrid"
+  ],
+  "ESP-5826": [
+   "SPA",
+   1,
+   "Granada"
+  ],
+  "ESP-5833": [
+   "SPA",
+   1,
+   "Madrid"
+  ],
+  "ESP-5843": [
+   "SPA",
+   1,
+   "Valladolid"
+  ],
+  "ESP-5850": [
+   "SPA",
+   1,
+   "Valladolid"
+  ],
+  "DNK0": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK1": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK2": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK3": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK4": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK5": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK6": [
+   "DEN",
+   1,
+   "Nordschleswig"
+  ],
+  "DNK7": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK8": [
+   "DEN",
+   1,
+   "Nordschleswig"
+  ],
+  "DNK9": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK10": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK11": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK12": [
+   "DEN",
+   1,
+   "Nordschleswig"
+  ],
+  "DNK13": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK14": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK15": [
+   "DEN",
+   1,
+   "Nordschleswig"
+  ],
+  "DNK16": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK17": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK18": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK19": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK20": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK21": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK22": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK23": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK24": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK25": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK26": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK27": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK28": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK29": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK30": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK31": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK32": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK33": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK34": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK35": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK36": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK37": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK38": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK39": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK40": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK41": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK42": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK43": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK44": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK45": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK46": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK47": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK48": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK49": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK50": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK51": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK52": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK53": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK54": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK55": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK56": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK57": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK58": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK59": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK60": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK61": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK62": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK63": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK64": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK65": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK66": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK67": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK68": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK69": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK70": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ],
+  "DNK71": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK72": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK73": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK74": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK75": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK76": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK77": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK78": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK79": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK80": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK81": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK82": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK83": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK84": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK85": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK86": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK87": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK88": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK89": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK90": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK91": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK92": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK93": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK94": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK95": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK96": [
+   "DEN",
+   1,
+   "Aarhus"
+  ],
+  "DNK97": [
+   "DEN",
+   1,
+   "Kopenhagen"
+  ]
+ },
+ "newSeeds": [
+  {
+   "tag": "DEN",
+   "region": "NAT",
+   "name": "Thorshavn",
+   "lon": -6.77,
+   "lat": 62.01,
+   "vp": 1,
+   "terr": "h"
+  },
+  {
+   "tag": "DEN",
+   "region": "NAT",
+   "name": "Akureyri",
+   "lon": -18.09,
+   "lat": 65.68,
+   "vp": 1,
+   "terr": "h"
+  },
+  {
+   "tag": "FIN",
+   "region": "SCA",
+   "name": "Mariehamn",
+   "lon": 19.95,
+   "lat": 60.1,
+   "vp": 1,
+   "terr": "p"
+  },
+  {
+   "tag": "FRA",
+   "region": "CAM",
+   "name": "Martinique",
+   "lon": -61.07,
+   "lat": 14.6,
+   "vp": 1,
+   "terr": "j"
+  },
+  {
+   "tag": "FRA",
+   "region": "EAF",
+   "name": "Réunion",
+   "lon": 55.45,
+   "lat": -20.88,
+   "vp": 1,
+   "terr": "h"
+  }
+ ],
+ "notes": "Korrekturen: Gibraltar ENG (Kernland 0, Provinz Gibraltar). Andorra FRA Kernland 0 (Kondominat, Provinz Toulouse; Unsicherheit ob FRA oder SPA). Monaco FRA Kernland 0 (Protektorat, Nizza). Liechtenstein SWI Kernland 0 (Zollunion, Zürich). Färöer: Besitzer fehlte ('-'), jetzt DEN 0, Provinz Thorshavn. Island DEN 0, Provinzen Reykjavik (Südwest/West/Süd) und Akureyri (Nord/Ost, neu). Åland FIN 1, Provinz Mariehamn (neu). Überseedépartements Guadeloupe, Martinique, Guyane, Réunion, Mayotte FRA Kernland 0; Martinique und Réunion neue Keime, Mayotte zu Diego Suarez (Madagaskar, historisch). Elsass-Lothringen: Moselle -> Metz; Bas-Rhin, Haut-Rhin und Belfort -> Straßburg; Meurthe-et-Moselle -> Nancy. Spanien: Kanaren -> Las Palmas, Ceuta/Melilla -> Tetuan (Kernland 1). Dänemark: Sønderborg, Aabenraa, Haderslev, Tønder -> Nordschleswig; Seeland, Lolland-Falster, Møn, Bornholm und Fünen -> Kopenhagen; Jütland (inkl. Esbjerg, Fanø, Vejle, Kolding) -> Aarhus. Die 5 groben DEN-Einheiten aus NE.tsv haben Provinz ''. Unsicher: Fünen zu Kopenhagen (Insel-Zuordnung), Liège mit Eupen-Malmedy als ''. Provinzen grob nach nächstem Keim (Schwerpunkt der Einheit); keine Amtsgrenzen von 1936 gegen Karten geprüft, keine WebSearch-Prüfung durchgeführt. Nicht in meinem Bereich: Grönland/Godthaab, Isle of Man, Jersey, Guernsey, Caribbean Netherlands."
+}

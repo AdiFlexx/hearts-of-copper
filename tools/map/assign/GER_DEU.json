@@ -1,0 +1,2202 @@
+{
+ "group": "GER_DEU",
+ "units": {
+  "DEU0": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU1": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU10": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU100": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU101": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU102": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU103": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU104": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU105": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU106": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU107": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU108": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU109": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU11": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU110": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU111": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU112": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU113": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU114": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU115": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU116": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU117": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU118": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU119": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU12": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU120": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU121": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU122": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU123": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU124": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU125": [
+   "GER",
+   1,
+   "Würzburg"
+  ],
+  "DEU126": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU127": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU128": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU129": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU13": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU130": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU131": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU132": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU133": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU134": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU135": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU136": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU137": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU138": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU139": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU14": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU140": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU141": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU142": [
+   "GER",
+   1,
+   "Cottbus"
+  ],
+  "DEU143": [
+   "GER",
+   1,
+   "Landsberg"
+  ],
+  "DEU144": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU145": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU146": [
+   "GER",
+   1,
+   "Cottbus"
+  ],
+  "DEU147": [
+   "GER",
+   1,
+   "Cottbus"
+  ],
+  "DEU148": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU149": [
+   "GER",
+   1,
+   "Landsberg"
+  ],
+  "DEU15": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU150": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU151": [
+   "GER",
+   1,
+   "Cottbus"
+  ],
+  "DEU152": [
+   "GER",
+   1,
+   "Landsberg"
+  ],
+  "DEU153": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU154": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU155": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU156": [
+   "GER",
+   1,
+   "Cottbus"
+  ],
+  "DEU157": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU158": [
+   "GER",
+   1,
+   "Berlin"
+  ],
+  "DEU159": [
+   "GER",
+   1,
+   "Bremen"
+  ],
+  "DEU16": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU160": [
+   "GER",
+   1,
+   "Bremen"
+  ],
+  "DEU161": [
+   "GER",
+   1,
+   "Hamburg"
+  ],
+  "DEU162": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU163": [
+   "GER",
+   1,
+   "Frankfurt"
+  ],
+  "DEU164": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU165": [
+   "GER",
+   1,
+   "Frankfurt"
+  ],
+  "DEU166": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU167": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU168": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU169": [
+   "GER",
+   1,
+   "Frankfurt"
+  ],
+  "DEU17": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU170": [
+   "GER",
+   1,
+   "Kassel"
+  ],
+  "DEU171": [
+   "GER",
+   1,
+   "Frankfurt"
+  ],
+  "DEU172": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU173": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU174": [
+   "GER",
+   1,
+   "Frankfurt"
+  ],
+  "DEU175": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU176": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU177": [
+   "GER",
+   1,
+   "Frankfurt"
+  ],
+  "DEU178": [
+   "GER",
+   1,
+   "Frankfurt"
+  ],
+  "DEU179": [
+   "GER",
+   1,
+   "Kassel"
+  ],
+  "DEU18": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU180": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU181": [
+   "GER",
+   1,
+   "Kassel"
+  ],
+  "DEU182": [
+   "GER",
+   1,
+   "Kassel"
+  ],
+  "DEU183": [
+   "GER",
+   1,
+   "Kassel"
+  ],
+  "DEU184": [
+   "GER",
+   1,
+   "Kassel"
+  ],
+  "DEU185": [
+   "GER",
+   1,
+   "Kassel"
+  ],
+  "DEU186": [
+   "GER",
+   1,
+   "Kassel"
+  ],
+  "DEU187": [
+   "GER",
+   1,
+   "Kassel"
+  ],
+  "DEU188": [
+   "GER",
+   1,
+   "Rostock"
+  ],
+  "DEU189": [
+   "GER",
+   1,
+   "Rostock"
+  ],
+  "DEU19": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU190": [
+   "GER",
+   1,
+   "Rostock"
+  ],
+  "DEU191": [
+   "GER",
+   1,
+   "Rostock"
+  ],
+  "DEU192": [
+   "GER",
+   1,
+   "Stettin"
+  ],
+  "DEU193": [
+   "GER",
+   1,
+   "Rostock"
+  ],
+  "DEU194": [
+   "GER",
+   1,
+   "Stettin"
+  ],
+  "DEU195": [
+   "GER",
+   1,
+   "Rostock"
+  ],
+  "DEU196": [
+   "GER",
+   1,
+   "Braunschweig"
+  ],
+  "DEU197": [
+   "GER",
+   1,
+   "Braunschweig"
+  ],
+  "DEU198": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU199": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU2": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU20": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU200": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU201": [
+   "GER",
+   1,
+   "Braunschweig"
+  ],
+  "DEU202": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU203": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU204": [
+   "GER",
+   1,
+   "Braunschweig"
+  ],
+  "DEU205": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU206": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU207": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU208": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU209": [
+   "GER",
+   1,
+   "Braunschweig"
+  ],
+  "DEU21": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU210": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU211": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU212": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU213": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU214": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU215": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU216": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU217": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU218": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU219": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU22": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU220": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU221": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU222": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU223": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU224": [
+   "GER",
+   1,
+   "Oldenburg"
+  ],
+  "DEU225": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU226": [
+   "GER",
+   1,
+   "Oldenburg"
+  ],
+  "DEU227": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU228": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU229": [
+   "GER",
+   1,
+   "Oldenburg"
+  ],
+  "DEU23": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU230": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU231": [
+   "GER",
+   1,
+   "Oldenburg"
+  ],
+  "DEU232": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU233": [
+   "GER",
+   1,
+   "Oldenburg"
+  ],
+  "DEU234": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU235": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU236": [
+   "GER",
+   1,
+   "Oldenburg"
+  ],
+  "DEU237": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU238": [
+   "GER",
+   1,
+   "Oldenburg"
+  ],
+  "DEU239": [
+   "GER",
+   1,
+   "Oldenburg"
+  ],
+  "DEU24": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU240": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU241": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU242": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU243": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU244": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU245": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU246": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU247": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU248": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU249": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU25": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU250": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU251": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU252": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU253": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU254": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU255": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU256": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU257": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU258": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU259": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU26": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU260": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU261": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU262": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU263": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU264": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU265": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU266": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU267": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU268": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU269": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU27": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU270": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU271": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU272": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU273": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU274": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU275": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU276": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU277": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU278": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU279": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU28": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU280": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU281": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU282": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU283": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU284": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU285": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU286": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU287": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU288": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU289": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU29": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU290": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU291": [
+   "GER",
+   1,
+   "Köln"
+  ],
+  "DEU292": [
+   "GER",
+   1,
+   "Münster"
+  ],
+  "DEU293": [
+   "GER",
+   1,
+   "Ruhrgebiet"
+  ],
+  "DEU294": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU295": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU296": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU297": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU298": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU299": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU3": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU30": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU300": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU301": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU302": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU303": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU304": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU305": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU306": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU307": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU308": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU309": [
+   "GER",
+   1,
+   "Koblenz"
+  ],
+  "DEU31": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU310": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU311": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU312": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU313": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU314": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU315": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU316": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU317": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU318": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU319": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU32": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU320": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU321": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU322": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU323": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU324": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU325": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU326": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU327": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU328": [
+   "GER",
+   1,
+   "Darmstadt"
+  ],
+  "DEU329": [
+   "GER",
+   1,
+   "Pfalz"
+  ],
+  "DEU33": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU330": [
+   "GER",
+   1,
+   "Saarbrücken"
+  ],
+  "DEU331": [
+   "GER",
+   1,
+   "Saarbrücken"
+  ],
+  "DEU332": [
+   "GER",
+   1,
+   "Saarbrücken"
+  ],
+  "DEU333": [
+   "GER",
+   1,
+   "Saarbrücken"
+  ],
+  "DEU334": [
+   "GER",
+   1,
+   "Saarbrücken"
+  ],
+  "DEU335": [
+   "GER",
+   1,
+   "Saarbrücken"
+  ],
+  "DEU336": [
+   "GER",
+   1,
+   "Dresden"
+  ],
+  "DEU337": [
+   "GER",
+   1,
+   "Dresden"
+  ],
+  "DEU338": [
+   "GER",
+   1,
+   "Dresden"
+  ],
+  "DEU339": [
+   "GER",
+   1,
+   "Dresden"
+  ],
+  "DEU34": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU340": [
+   "GER",
+   1,
+   "Dresden"
+  ],
+  "DEU341": [
+   "GER",
+   1,
+   "Leipzig"
+  ],
+  "DEU342": [
+   "GER",
+   1,
+   "Leipzig"
+  ],
+  "DEU343": [
+   "GER",
+   1,
+   "Leipzig"
+  ],
+  "DEU344": [
+   "GER",
+   1,
+   "Leipzig"
+  ],
+  "DEU345": [
+   "GER",
+   1,
+   "Leipzig"
+  ],
+  "DEU346": [
+   "GER",
+   1,
+   "Leipzig"
+  ],
+  "DEU347": [
+   "GER",
+   1,
+   "Leipzig"
+  ],
+  "DEU348": [
+   "GER",
+   1,
+   "Leipzig"
+  ],
+  "DEU349": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU35": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU350": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU351": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU352": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU353": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU354": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU355": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU356": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU357": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU358": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU359": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU36": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU360": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU361": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU362": [
+   "GER",
+   1,
+   "Magdeburg"
+  ],
+  "DEU363": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU364": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU365": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU366": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU367": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU368": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU369": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU37": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU370": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU371": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU372": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU373": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU374": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU375": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU376": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU377": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU378": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU379": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU38": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU380": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU381": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU382": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU383": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU384": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU385": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU386": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU387": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU388": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU389": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU39": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU390": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU391": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU392": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU393": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU394": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU395": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU396": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU397": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU398": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU399": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU4": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU40": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU400": [
+   "GER",
+   1,
+   "Erfurt"
+  ],
+  "DEU401": [
+   "GER",
+   1,
+   "Karlsruhe"
+  ],
+  "DEU402": [
+   "GER",
+   1,
+   "Bremen"
+  ],
+  "DEU403": [
+   "GER",
+   1,
+   "Bremen"
+  ],
+  "DEU404": [
+   "GER",
+   1,
+   "Hamburg"
+  ],
+  "DEU405": [
+   "GER",
+   1,
+   "Rostock"
+  ],
+  "DEU406": [
+   "GER",
+   1,
+   "Rostock"
+  ],
+  "DEU407": [
+   "GER",
+   1,
+   "Stettin"
+  ],
+  "DEU408": [
+   "GER",
+   1,
+   "Rostock"
+  ],
+  "DEU409": [
+   "GER",
+   1,
+   "Stettin"
+  ],
+  "DEU41": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU410": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU411": [
+   "GER",
+   1,
+   "Hannover"
+  ],
+  "DEU412": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU413": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU414": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU415": [
+   "GER",
+   1,
+   "Oldenburg"
+  ],
+  "DEU416": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU417": [
+   "GER",
+   1,
+   "Osnabrück"
+  ],
+  "DEU418": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU419": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU42": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU420": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU421": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU422": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU423": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU424": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU425": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU426": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU427": [
+   "GER",
+   1,
+   "Kiel"
+  ],
+  "DEU43": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU44": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU45": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU46": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU47": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU48": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU49": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU5": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU50": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU51": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU52": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU53": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU54": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU55": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU56": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU57": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU58": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU59": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU6": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU60": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU61": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU62": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU63": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU64": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU65": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU66": [
+   "GER",
+   1,
+   "München"
+  ],
+  "DEU67": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU68": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU69": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU7": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU70": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU71": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU72": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU73": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU74": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU75": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU76": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU77": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU78": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU79": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU8": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU80": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU81": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU82": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU83": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU84": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU85": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU86": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU87": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU88": [
+   "GER",
+   1,
+   "Regensburg"
+  ],
+  "DEU89": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU9": [
+   "GER",
+   1,
+   "Stuttgart"
+  ],
+  "DEU90": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU91": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU92": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU93": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU94": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU95": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU96": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU97": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU98": [
+   "GER",
+   1,
+   "Nürnberg"
+  ],
+  "DEU99": [
+   "GER",
+   1,
+   "Nürnberg"
+  ]
+ },
+ "newSeeds": [
+  {
+   "tag": "GER",
+   "region": "CEU",
+   "name": "Oldenburg",
+   "lon": 8.21,
+   "lat": 53.14,
+   "vp": 3,
+   "terr": "p"
+  },
+  {
+   "tag": "GER",
+   "region": "CEU",
+   "name": "Braunschweig",
+   "lon": 10.52,
+   "lat": 52.27,
+   "vp": 4,
+   "terr": "u"
+  },
+  {
+   "tag": "GER",
+   "region": "CEU",
+   "name": "Osnabrück",
+   "lon": 8.05,
+   "lat": 52.28,
+   "vp": 3,
+   "terr": "p"
+  },
+  {
+   "tag": "GER",
+   "region": "CEU",
+   "name": "Darmstadt",
+   "lon": 8.65,
+   "lat": 49.87,
+   "vp": 4,
+   "terr": "h"
+  },
+  {
+   "tag": "GER",
+   "region": "CEU",
+   "name": "Würzburg",
+   "lon": 9.93,
+   "lat": 49.79,
+   "vp": 3,
+   "terr": "h"
+  },
+  {
+   "tag": "GER",
+   "region": "CEU",
+   "name": "Pfalz",
+   "lon": 7.77,
+   "lat": 49.44,
+   "vp": 3,
+   "terr": "h"
+  }
+ ],
+ "notes": "Alle 428 DEU-Einheiten (inkl. Dubletten DEU401-427, 402-404 etc.) zugeordnet, Besitzer GER, Kernland 1. Neue Keime: Oldenburg (Land Oldenburg inkl. Jeverland, Delmenhorst, Vechta, Cloppenburg), Braunschweig (Land Braunschweig), Osnabrück (Prov. Hannover RB Osnabrück/Aurich: Emsland, Bentheim, Ostfriesland, Wilhelmshaven), Darmstadt (Hessen-Darmstadt inkl. Rheinhessen, Oberhessen), Würzburg (Unterfranken), Pfalz (bayerische Pfalz, Kaiserslautern). Korrekturen gegenüber Nächster-Keim-Logik: Hamburg nur Stadt (Altona/Wandsbek/Harburg bleiben Preußen -> Kiel/Hannover); Birkenfeld (oldenburgische Exklave) zu Koblenz; Lippe (Land) zu Münster; Schwaben zu München (Bayern zusammengefasst); Mecklenburg (Schwerin/Strelitz) zu Rostock; Anhalt (Dessau) zu Magdeburg (Provinz Sachsen); Thüringen komplett zu Erfurt; Pommern-Kreise Vorpommern-Greifswald/-Rügen zu Stettin; Mittelsachsen/Chemnitz zu Leipzig; Lübeck (Stadt) und Ostholstein zu Kiel; Main-Kinzig und Marburg-Biedenkopf zu Kassel (RB Kassel), Lahn-Dill und Limburg zu Frankfurt; Tuttlingen/Rottweil/Sigmaringen/Calw zu Stuttgart. Unsicherheiten: Stettin, Landsberg, Köslin, Breslau, Liegnitz, Oppeln, Königsberg, Insterburg, Allenstein, Elbing liegen heute nicht in DEU, ihre Hauptstadt-Einheit existiert daher nicht (Stettin nur über Vorpommern-Greifswald vertreten). Die Keime Köslin, Breslau, Liegnitz, Oppeln, Königsberg, Insterburg, Allenstein, Elbing haben in DEU keine Einheit. Hauptstadt-Einheit im Pfalz-Keim (Kaiserslautern) und allen übrigen neuen Keimen liegt im TSV. München mit 37 Einheiten (Oberbayern + Schwaben) ist sehr groß; Augsburg als eigener Keim wäre sinnvoll, war aber über das Keimlimit (6) nicht möglich. Kiel (25, inkl. Lübeck/Ostholstein/Hamburg-Umland) und Hannover (25) sind ebenfalls groß."
+}
