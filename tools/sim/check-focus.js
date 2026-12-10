@@ -57,4 +57,19 @@ module.exports = function (H, bad, root) {
   }
   for (const s of D.TECHSTART) for (const id of s) if (!D.TECH[id]) bad.push('Starttechnologie fehlt: ' + id);
   for (const t in D.TECHEXTRA) for (const id of D.TECHEXTRA[t]) if (!D.TECH[id]) bad.push('Zusatztechnologie fehlt: ' + id);
+
+  // ---------------- Symbole ----------------
+  // Jeder Fokus, jede Technologie, jede Ausrüstung, jedes Bataillon und jede Schiffsklasse braucht ein vorhandenes Symbol
+  const icSrc = ui.match(/const IC = \{([\s\S]*?)\n\s*\};/);
+  const baseIc = new Set(icSrc ? [...icSrc[1].matchAll(/^\s*'?([\w-]+)'?:/gm)].map((x) => x[1]) : []);
+  const keepUI = H.UI; H.UI = { ico: () => '' };
+  (0, eval)(fs.readFileSync(path.join(root, 'js/ui/icons.js'), 'utf8'));
+  const UIx = H.UI; H.UI = keepUI;
+  const known = (n) => baseIc.has(n) || !!(UIx.ICX && UIx.ICX[n]);
+  for (const k in D.FOCUS) for (const f of D.FOCUS[k]) { const ic = UIx.focusIco(f); if (!known(ic)) bad.push('Fokus ' + k + '.' + f.id + ': unbekanntes Symbol ' + ic); delete f._ic; }
+  for (const id of D.TECHK) { const ic = UIx.techIco(D.TECH[id]); if (!known(ic) || ic === 'tech') bad.push('Technologie ' + id + ': kein eigenes Symbol (' + ic + ')'); }
+  for (const k of D.EQK) if (!known(UIx.EQIC[k])) bad.push('Ausrüstung ' + k + ': kein Symbol');
+  for (const k of D.BNK) if (!known(UIx.BNIC[k])) bad.push('Bataillon ' + k + ': kein Symbol');
+  for (const k of D.SHIPK) if (!known(UIx.SHIPIC[k])) bad.push('Schiff ' + k + ': kein Symbol');
+  for (const k of D.BLDK) if (!known(UIx.BLDIC[k])) bad.push('Gebäude ' + k + ': kein Symbol');
 };

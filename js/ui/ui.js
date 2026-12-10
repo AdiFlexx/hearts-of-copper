@@ -340,7 +340,7 @@
       else {
         const n = H.N.count(f);
         html = '<div class="hd">' + ico('navy') + '<span>' + esc(f.n) + '</span><span class="dim sm">' + (H.N.inPort(f) ? 'im Hafen ' + esc(H.M.P[f.base].name) : esc(H.M.SZ[f.z].name) + (f.path.length ? ' → ' + esc(H.M.SZ[f.path[f.path.length - 1]].name) : '')) + '</span><button class="x" data-a="desel">' + ico('x') + '</button></div>' +
-          '<div class="row wrap sm" style="margin:5px 0">' + D.SHIPK.filter((k) => n[k]).map((k) => '<span class="tag">' + n[k] + ' ' + D.SHIP[k].n + '</span>').join('') + '</div>' +
+          '<div class="row wrap sm" style="margin:5px 0">' + D.SHIPK.filter((k) => n[k]).map((k) => '<span class="tag">' + UI.ico(UI.SHIPIC ? UI.SHIPIC[k] : 'navy') + n[k] + ' ' + D.SHIP[k].n + '</span>').join('') + '</div>' +
           '<div class="row wrap"><div class="seg">' + [['port', 'Hafen'], ['patrol', 'Patrouille'], ['raid', 'Handelskrieg']].map((m) => '<button data-a="fmis" data-f="' + f.id + '" data-m="' + m[0] + '" class="' + (f.mis === m[0] ? 'on' : '') + '">' + m[1] + '</button>').join('') + '</div><span class="hint">' + (touch ? 'Seezone antippen' : 'Rechtsklick auf eine Seezone') + ' = verlegen</span></div>';
       }
     }

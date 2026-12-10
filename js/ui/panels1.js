@@ -74,8 +74,9 @@
   UI.act.autoall = (d) => { const c = UI.me(); for (const a of AUTO) c.auto[a[0]] = d.v === '1'; for (const f of H.G.F) if (f.o === c.tag) f.auto = d.v === '1'; };
 
   // ============================ FORSCHUNG ============================
-  // Baumansicht wie in HoI4: Reiter je Abteilung, Jahre als Zeilen, Linien je Waffengattung
-  const LW = 150, NW = 134, RH = 60, NH = 44, YW = 44, LH = 26;
+  // Vollbild wie in HoI4: Reiter je Abteilung, Jahre als Zeilen, Linien je Waffengattung, jedes Feld mit Symbol
+  const LW = 172, NW = 156, RH = 64, NH = 48, YW = 46, LH = 26;
+  const CATIC = { inf: 'w_inf', sup: 't_supply', pz: 'w_tank', art: 'w_art', ldoc: 't_blitz', nav: 's_bb', ndoc: 'port', air: 'w_fighter', adoc: 't_airsup', ele: 't_radar', ind: 'prod' };
   const laneX = (l) => YW + l * LW;
   const techState = (c, t) => {
     if (c.tech[t.id]) return 'done';
@@ -122,7 +123,7 @@
     for (const t of list) {
       const [x, y] = pos(t), st = techState(c, t), run = c.research.find((r) => r.id === t.id);
       h += '<div class="tnode ' + st + (t.ex ? ' exg' : '') + (UI.tpick === t.id ? ' pick' : '') + '" data-a="tpick" data-id="' + t.id + '" style="left:' + x + 'px;top:' + y + 'px">' +
-        '<b>' + esc(t.n) + '</b>' + (st === 'done' ? ico('check') : '') + (run ? '<i style="width:' + Math.round(100 * Math.min(1, run.p / H.E.techCost(c, t))) + '%"></i>' : '') + '</div>';
+        '<span class="tic">' + ico(UI.techIco(t)) + '</span><b>' + esc(t.n) + '</b>' + (st === 'done' ? '<span class="tok">' + ico('check') + '</span>' : '') + (run ? '<i style="width:' + Math.round(100 * Math.min(1, run.p / H.E.techCost(c, t))) + '%"></i>' : '') + '</div>';
     }
     return h + '</div></div>';
   }
@@ -134,36 +135,35 @@
     if (st === 'done') btn = '<span class="tag good">' + ico('check') + 'erforscht</span>';
     else if (run) btn = '<button class="btn" data-a="rcancel" data-id="' + t.id + '">' + ico('x') + 'Abbrechen</button>';
     else btn = '<button class="btn pri" data-a="research" data-id="' + t.id + '" ' + (st.indexOf('av') < 0 || full ? 'disabled' : '') + '>Erforschen</button>';
-    return '<div class="card sel tcard"><div class="row"><div class="g"><div class="t">' + esc(t.n) + ' <span class="dim sm">' + t.y + ' · ' + esc(D.TECHLANE[t.cat][t.l]) + '</span>' + (t.ex ? ' <span class="tag warn">' + esc(D.TECHEX[t.ex] || 'Weg') + ': nur ein Weg</span>' : '') + '</div>' +
+    return '<div class="card sel tcard"><div class="row top"><span class="bigic sq ' + st + '">' + ico(UI.techIco(t)) + '</span><div class="g"><div class="t">' + esc(t.n) + '</div><div class="sm dim">' + t.y + ' · ' + esc(D.TECHCAT[t.cat]) + ' · ' + esc(D.TECHLANE[t.cat][t.l]) + '</div>' + (t.ex ? '<span class="tag warn">' + esc(D.TECHEX[t.ex] || 'Weg') + ': nur ein Weg</span>' : '') + '</div></div>' +
       '<div class="d">' + esc(t.d) + '</div>' +
       (st !== 'done' ? '<div class="sm dim">' + ico('clock') + ' ' + Math.ceil((cost - (run ? run.p : 0)) / spd) + ' Tage' + (early ? ' <span class="warn">· der Zeit voraus: +' + Math.round((cost / t.cost - 1) * 100) + ' % Aufwand</span>' : '') + '</div>' : '') +
       (why ? '<div class="sm warn">' + esc(why) + '</div>' : '') + (st.indexOf('av') >= 0 && full ? '<div class="sm warn">Alle Forschungsplätze sind belegt.</div>' : '') +
-      '</div>' + btn + '</div>' + (run ? bar(run.p / cost) : '') + '</div>';
+      '<div class="row" style="margin-top:6px"><span class="g"></span>' + btn + '</div>' + (run ? bar(run.p / cost) : '') + '</div>';
   }
   P.tech = {
     t: 'Forschung', i: 'tech', wide: 1,
-    tabs: (c) => Object.keys(D.TECHCAT).map((k) => [k, D.TECHCAT[k] + (c.research.some((r) => D.TECH[r.id].cat === k) ? ' <i class="tdot"></i>' : '')]),
+    tabs: (c) => Object.keys(D.TECHCAT).map((k) => [k, ico(CATIC[k] || 'tech') + D.TECHCAT[k] + (c.research.some((r) => D.TECH[r.id].cat === k) ? ' <i class="tdot"></i>' : '')]),
     r(c, tab) {
       const m = H.E.mods(c); const spd = (1 + (m.research || 0)) * (0.9 + 0.2 * c.stab);
       const full = c.research.length >= c.rs;
-      let h = '<div class="card tslots"><div class="row"><b class="g">Forschungsplätze ' + c.research.length + '/' + c.rs + '</b><span class="dim sm">Tempo ' + U.sgnPct(spd - 1) + '</span></div><div class="tsl">';
+      let side = '<div class="card tslots"><div class="row"><b class="g">Forschungsplätze ' + c.research.length + '/' + c.rs + '</b><span class="dim sm">Tempo ' + U.sgnPct(spd - 1) + '</span></div><div class="tsl">';
       for (let i = 0; i < c.rs; i++) {
         const r = c.research[i];
-        if (r) { const t = D.TECH[r.id], cost = H.E.techCost(c, t); h += '<div class="tslot" data-a="tgo" data-id="' + r.id + '"><div class="row sm"><b class="g">' + esc(t.n) + '</b><span class="dim">' + Math.max(1, Math.ceil((cost - r.p) / spd)) + ' T.</span></div>' + bar(r.p / cost) + '<span class="dim sm">' + esc(D.TECHCAT[t.cat]) + '</span></div>'; }
-        else h += '<div class="tslot free"><span class="dim sm">Frei – Technologie im Baum wählen</span></div>';
+        if (r) { const t = D.TECH[r.id], cost = H.E.techCost(c, t); side += '<div class="tslot" data-a="tgo" data-id="' + r.id + '"><div class="row sm">' + ico(UI.techIco(t)) + '<b class="g">' + esc(t.n) + '</b><span class="dim">' + Math.max(1, Math.ceil((cost - r.p) / spd)) + ' T.</span></div>' + bar(r.p / cost) + '<span class="dim sm">' + esc(D.TECHCAT[t.cat]) + '</span></div>'; }
+        else side += '<div class="tslot free"><span class="dim sm">Frei – Technologie im Baum wählen</span></div>';
       }
-      h += '</div></div>';
-      h += techTree(c, tab);
+      side += '</div></div>';
       let s = UI.tpick && D.TECH[UI.tpick];
-      if (!s || s.cat !== tab) { const list = D.TECHK.map((id) => D.TECH[id]).filter((t) => t.cat === tab); s = list.find((t) => c.research.some((r) => r.id === t.id)) || list.filter((t) => techState(c, t) === 'av').sort((a, b) => a.y - b.y)[0] || null; }
-      h += s ? techCard(c, s, spd, full) : '<p class="dim sm c">In diesem Reiter ist alles erforscht oder gesperrt.</p>';
-      h += '<p class="dim sm tlegend"><i class="lg done"></i>erforscht <i class="lg av"></i>verfügbar <i class="lg run"></i>in Arbeit <i class="lg early"></i>der Zeit voraus <i class="lg xl"></i>anderer Weg gewählt</p>';
-      return h;
+      if (!s || s.cat !== tab) { const list = D.TECHK.map((id) => D.TECH[id]).filter((t) => t.cat === tab); s = list.find((t) => c.research.some((r) => r.id === t.id)) || list.filter((t) => techState(c, t).indexOf('av') === 0).sort((a, b) => a.y - b.y)[0] || null; }
+      side += s ? techCard(c, s, spd, full) : '<p class="dim sm c">In diesem Reiter ist alles erforscht oder gesperrt.</p>';
+      side += '<p class="dim sm tlegend"><i class="lg done"></i>erforscht <i class="lg av"></i>verfügbar <i class="lg run"></i>in Arbeit <i class="lg early"></i>der Zeit voraus <i class="lg xl"></i>anderer Weg gewählt</p>';
+      return '<div class="tview"><div class="tmain">' + techTree(c, tab) + '</div><aside class="tside">' + side + '</aside></div>';
     },
     after(c, tab) {
       const el = document.getElementById('ftree'); if (!el) return;
       const list = D.TECHK.map((id) => D.TECH[id]).filter((t) => t.cat === tab);
-      const f = list.find((t) => t.id === UI.tpick) || list.find((t) => techState(c, t) === 'run') || list.filter((t) => techState(c, t) === 'av').sort((a, b) => a.y - b.y)[0];
+      const f = list.find((t) => t.id === UI.tpick) || list.find((t) => techState(c, t) === 'run') || list.filter((t) => techState(c, t).indexOf('av') === 0).sort((a, b) => a.y - b.y)[0];
       if (f) { el.scrollTop = Math.max(0, 8 + D.techRow(f) * RH - el.clientHeight / 2 + LH); el.scrollLeft = Math.max(0, laneX(f.l) - el.clientWidth / 2 + LW / 2); }
     },
   };
@@ -178,15 +178,16 @@
   UI.act.rcancel = (d) => H.E.cancelResearch(UI.me(), d.id);
 
   // ============================ FOKUS ============================
-  const FX = 160, FY = 76, FW = 148, FH = 54, FT = 30;
+  // Vollbild wie in HoI4: großes Symbol je Fokus, Name darunter
+  const FX = 172, FY = 104, FW = 156, FH = 84, FT = 30;
   const fpos = (n) => [8 + n.x * FX, FT + 8 + n.y * FY];
   P.focus = {
     t: 'Nationaler Fokus', i: 'focus', wide: 1,
     r(c) {
       const tree = H.Po.tree(c), f = c.focus;
-      let h = '';
-      if (f.cur) { const d = H.Po.focusDef(c, f.cur); h += '<div class="card sel"><div class="row"><b class="g">' + esc(d.n) + '</b><span class="dim sm">noch ' + Math.max(1, d.days - f.p) + ' Tage</span></div>' + bar(f.p / d.days) + '<div class="d">' + esc(d.d || '') + '</div></div>'; }
-      else h += '<div class="card"><b class="warn">Kein Fokus gewählt.</b> <span class="dim sm">Tippen Sie auf ein kupferfarbenes Feld.</span></div>';
+      let side = '';
+      if (f.cur) { const d = H.Po.focusDef(c, f.cur); side += '<div class="card sel"><div class="row top"><span class="bigic cur">' + ico(UI.focusIco(d)) + '</span><div class="g"><div class="sm dim">Aktueller Fokus</div><b>' + esc(d.n) + '</b><div class="sm dim">noch ' + Math.max(1, d.days - f.p) + ' Tage</div></div></div>' + bar(f.p / d.days) + '<div class="d">' + esc(d.d || '') + '</div></div>'; }
+      else side += '<div class="card"><b class="warn">Kein Fokus gewählt.</b> <span class="dim sm">Tippen Sie auf ein kupferfarbenes Feld.</span></div>';
       let mx = 0, my = 0; for (const n of tree) { if (n.x > mx) mx = n.x; if (n.y > my) my = n.y; }
       const w = (mx + 1) * FX + 16, hh = FT + (my + 1) * FY + 16;
       let svg = '<svg width="' + w + '" height="' + hh + '">';
@@ -207,22 +208,22 @@
       for (const n of tree) {
         const why = H.Po.focusAvail(c, n); const cls = f.done[n.id] ? 'done' : f.cur === n.id ? 'cur' : !why ? 'av' : n.ex && n.ex.some((e) => f.done[e] || f.cur === e) ? 'xl' : 'lock';
         const p = fpos(n);
-        nodes += '<div class="fnode ' + cls + (n.alt ? ' alt' : '') + (UI.fpick === n.id ? ' pick' : '') + '" data-a="fpick" data-id="' + n.id + '" style="left:' + p[0] + 'px;top:' + p[1] + 'px">' + esc(n.n) + (f.cur === n.id ? '<i style="width:' + Math.round(100 * f.p / n.days) + '%"></i>' : '') + '</div>';
+        nodes += '<div class="fnode ' + cls + (n.alt ? ' alt' : '') + (UI.fpick === n.id ? ' pick' : '') + '" data-a="fpick" data-id="' + n.id + '" style="left:' + p[0] + 'px;top:' + p[1] + 'px"><span class="fic">' + ico(UI.focusIco(n)) + '</span><b>' + esc(n.n) + '</b>' + (f.cur === n.id ? '<i style="width:' + Math.round(100 * f.p / n.days) + '%"></i>' : '') + '</div>';
       }
-      h += '<div id="ftree" data-k="focus:' + H.Po.treeId(c) + '" style="--fw:' + w + 'px;--fh:' + hh + 'px">' + svg + nodes + '</div>';
-      h += '<p class="dim sm tlegend"><i class="lg done"></i>abgeschlossen <i class="lg av"></i>verfügbar <i class="lg xl"></i>ausgeschlossen <i class="lg alt"></i>alternative Geschichte</p>';
+      const treeH = '<div id="ftree" data-k="focus:' + H.Po.treeId(c) + '" style="--fw:' + w + 'px;--fh:' + hh + 'px">' + svg + nodes + '</div>';
       const s = UI.fpick && H.Po.focusDef(c, UI.fpick);
       if (s) {
         const why = H.Po.focusAvail(c, s), done = f.done[s.id], cur = f.cur === s.id;
         const nm = (id) => { const q = H.Po.focusDef(c, id); return q ? q.n : id; };
-        h += '<div class="card sel"><div class="row"><div class="g"><div class="t" style="font:600 16px var(--serif)">' + esc(s.n) + (s.alt ? ' <span class="tag alt">Alternative Geschichte</span>' : '') + '</div><div class="d">' + esc(s.d || '') + '</div><div class="sm dim" style="margin-top:3px">' + ico('clock') + ' ' + s.days + ' Tage' +
+        side += '<div class="card sel"><div class="row top"><span class="bigic ' + (done ? 'done' : cur ? 'cur' : why ? 'lock' : 'av') + '">' + ico(UI.focusIco(s)) + '</span><div class="g"><div class="t" style="font:600 16px var(--serif)">' + esc(s.n) + '</div>' + (s.alt ? '<span class="tag alt">Alternative Geschichte</span>' : '') + '</div></div><div class="d">' + esc(s.d || '') + '</div><div class="sm dim" style="margin-top:3px">' + ico('clock') + ' ' + s.days + ' Tage' +
           (s.req ? ' · braucht: ' + s.req.map((e) => esc(nm(e))).join(', ') : '') + (s.any ? ' · braucht eines von: ' + s.any.map((e) => esc(nm(e))).join(', ') : '') +
           (s.ex ? ' · <span class="warn">schließt aus: ' + s.ex.map((e) => esc(nm(e))).join(', ') + '</span>' : '') + '</div>' +
           (s.alt ? '<div class="sm dim">Im historischen Modus wählt die KI diesen Weg nie – er gehört Ihnen.</div>' : '') +
-          (why && !done ? '<div class="sm warn">' + esc(why) + '</div>' : '') + '</div>' +
-          (done ? '<span class="tag good">' + ico('check') + 'fertig</span>' : cur ? '<span class="tag cop">läuft</span>' : '<button class="btn pri" data-a="fstart" data-id="' + s.id + '" ' + (why ? 'disabled' : '') + '>' + (f.cur ? 'Wechseln' : 'Beginnen') + '</button>') + '</div></div>';
-      } else h += '<p class="dim sm c">Tippen Sie auf ein Feld, um Wirkung und Voraussetzungen zu sehen.</p>';
-      return h;
+          (why && !done ? '<div class="sm warn">' + esc(why) + '</div>' : '') +
+          '<div class="row" style="margin-top:6px"><span class="g"></span>' + (done ? '<span class="tag good">' + ico('check') + 'fertig</span>' : cur ? '<span class="tag cop">läuft</span>' : '<button class="btn pri" data-a="fstart" data-id="' + s.id + '" ' + (why ? 'disabled' : '') + '>' + (f.cur ? 'Wechseln' : 'Beginnen') + '</button>') + '</div></div>';
+      } else side += '<p class="dim sm c">Tippen Sie auf ein Feld, um Wirkung und Voraussetzungen zu sehen.</p>';
+      side += '<p class="dim sm tlegend"><i class="lg done"></i>abgeschlossen <i class="lg av"></i>verfügbar <i class="lg xl"></i>ausgeschlossen <i class="lg alt"></i>alternative Geschichte</p>';
+      return '<div class="tview"><div class="tmain">' + treeH + '</div><aside class="tside">' + side + '</aside></div>';
     },
     after(c) { const el = document.getElementById('ftree'); if (!el) return; const cur = c.focus.cur && H.Po.focusDef(c, c.focus.cur); const first = cur || H.Po.tree(c).find((n) => !H.Po.focusAvail(c, n)); if (first) { const p = fpos(first); el.scrollLeft = Math.max(0, p[0] - el.clientWidth / 2 + FW / 2); el.scrollTop = Math.max(0, p[1] - el.clientHeight / 2 + FH / 2); } },
   };
