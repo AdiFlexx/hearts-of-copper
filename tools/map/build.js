@@ -12,7 +12,7 @@ const CV = require('./cover.js');
 const [, , TOPO, OUT, DBG, SPLIT] = process.argv;
 const W = 16384;
 const LAT_N = 78, LAT_S = -56;
-const MIN_ISLAND = 1000; // km²
+const MIN_ISLAND = 900; // km² (Hiiumaa: 989)
 const RAD = Math.PI / 180;
 const mill = (lat) => 1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * lat * RAD));
 const M_TOP = mill(LAT_N), M_BOT = mill(LAT_S);
@@ -29,6 +29,14 @@ const hav = (lon1, lat1, lon2, lat2) => {
   return 6371 * 2 * Math.asin(Math.min(1, Math.sqrt(a)));
 };
 const warn = (...a) => console.log('WARN', ...a);
+// Zusätzliche Orte (Städteliste für fine.js): kleine Inseln mit einer Stadt bleiben erhalten
+const EXTRA_PTS = [];
+if (process.env.CITYDIR && fs.existsSync(process.env.CITYDIR)) {
+  for (const f of fs.readdirSync(process.env.CITYDIR).filter((x) => x.endsWith('.tsv'))) {
+    for (const line of fs.readFileSync(path.join(process.env.CITYDIR, f), 'utf8').replace(/\r/g, '').split('\n').slice(1)) { const c = line.split('\t'); const lon = +c[1], lat = +c[2]; if (isFinite(lon) && isFinite(lat) && c[1]) EXTRA_PTS.push({ lon, lat }); }
+  }
+  console.log('Zusätzliche Orte für die Inselprüfung:', EXTRA_PTS.length);
+}
 
 // ---------- Topologie laden ----------
 const topo = JSON.parse(fs.readFileSync(TOPO, 'utf8'));
@@ -121,7 +129,7 @@ for (const g of layer.geometries) {
     if (minLat > LAT_N + 0.5) continue;
     if (detached && ar < MIN_ISLAND) {
       let near = false;
-      for (const s of S.SEEDS) {
+      for (const s of S.SEEDS.concat(EXTRA_PTS)) {
         if (Math.abs(s.lon - outer[0][0]) > 3 || Math.abs(s.lat - outer[0][1]) > 3) continue;
         if (pip(outer, s.lon, s.lat)) { near = true; break; }
         for (const q of outer) if (Math.abs(q[0] - s.lon) < 0.25 && Math.abs(q[1] - s.lat) < 0.25) { near = true; break; }

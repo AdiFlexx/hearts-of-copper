@@ -1,0 +1,242 @@
+name	lon	lat	size	country
+Mexico City	-99.13	19.43	3	Mexico
+Guadalajara	-103.35	20.67	2	Mexico
+Monterrey	-100.32	25.67	2	Mexico
+Puebla	-98.20	19.04	2	Mexico
+Veracruz	-96.13	19.18	2	Mexico
+Tampico	-97.86	22.22	2	Mexico
+Mérida	-89.62	20.97	2	Mexico
+Chihuahua	-106.09	28.63	2	Mexico
+Torreón	-103.44	25.54	2	Mexico
+San Luis Potosí	-100.98	22.15	2	Mexico
+Morelia	-101.19	19.70	1	Mexico
+Oaxaca	-96.73	17.07	1	Mexico
+Tijuana	-117.02	32.51	1	Mexico
+Mexicali	-115.47	32.66	1	Mexico
+Hermosillo	-110.96	29.07	1	Mexico
+Culiacán	-107.39	24.80	2	Mexico
+Mazatlán	-106.42	23.25	1	Mexico
+Durango	-104.67	24.02	1	Mexico
+Querétaro	-100.39	20.59	1	Mexico
+Acapulco	-99.90	16.85	1	Mexico
+Villahermosa	-92.93	17.99	1	Mexico
+Campeche	-90.53	19.85	1	Mexico
+Ciudad Juárez	-106.49	31.74	1	Mexico
+Saltillo	-101.00	25.42	1	Mexico
+La Paz	-110.31	24.14	1	Mexico
+Chetumal	-88.30	18.50	1	Mexico
+Tuxtla Gutiérrez	-93.12	16.75	1	Mexico
+Guatemala City	-90.51	14.63	2	Guatemala
+Quetzaltenango	-91.52	14.84	1	Guatemala
+Puerto Barrios	-88.59	15.73	1	Guatemala
+Flores	-89.89	16.93	1	Guatemala
+Belize City	-88.19	17.50	1	Belize
+San Salvador	-89.22	13.69	2	El Salvador
+Santa Ana	-89.56	13.99	1	El Salvador
+San Miguel	-88.18	13.48	1	El Salvador
+Tegucigalpa	-87.21	14.07	2	Honduras
+San Pedro Sula	-88.03	15.50	1	Honduras
+La Ceiba	-86.80	15.76	1	Honduras
+Choluteca	-87.19	13.30	1	Honduras
+Trujillo	-86.00	15.92	1	Honduras
+Managua	-86.25	12.13	2	Nicaragua
+León	-86.88	12.44	1	Nicaragua
+Granada	-85.96	11.93	1	Nicaragua
+Bluefields	-83.76	12.01	1	Nicaragua
+Puerto Cabezas	-83.39	14.04	1	Nicaragua
+San José	-84.09	9.93	2	Costa Rica
+Cartago	-83.92	9.86	1	Costa Rica
+Limón	-83.03	9.99	1	Costa Rica
+Puntarenas	-84.83	9.98	1	Costa Rica
+Panama City	-79.52	8.98	2	Panama
+Colón	-79.90	9.36	2	Panama
+David	-82.43	8.43	1	Panama
+Bocas del Toro	-82.24	9.34	1	Panama
+Havana	-82.37	23.11	3	Cuba
+Santiago de Cuba	-75.82	20.02	2	Cuba
+Matanzas	-81.58	23.04	1	Cuba
+Camagüey	-77.92	21.38	2	Cuba
+Holguín	-76.26	20.89	1	Cuba
+Santa Clara	-79.97	22.41	1	Cuba
+Cienfuegos	-80.45	22.15	1	Cuba
+Guantánamo	-75.21	20.14	1	Cuba
+Port-au-Prince	-72.34	18.54	2	Haiti
+Cap-Haïtien	-72.20	19.76	1	Haiti
+Les Cayes	-73.75	18.20	1	Haiti
+Santo Domingo	-69.93	18.47	2	Dominican Republic
+Santiago de los Caballeros	-70.70	19.45	1	Dominican Republic
+San Pedro de Macorís	-69.30	18.46	1	Dominican Republic
+San Juan	-66.11	18.47	2	Puerto Rico
+Ponce	-66.61	18.01	2	Puerto Rico
+Mayagüez	-67.14	18.20	1	Puerto Rico
+Kingston	-76.79	17.97	2	Jamaica
+Montego Bay	-77.92	18.47	1	Jamaica
+Port of Spain	-61.52	10.65	2	Trinidad and Tobago
+San Fernando	-61.46	10.28	1	Trinidad and Tobago
+Bridgetown	-59.61	13.10	1	Barbados
+Pointe-à-Pitre	-61.53	16.24	1	Guadeloupe
+Fort-de-France	-61.06	14.60	1	Martinique
+Roseau	-61.39	15.30	1	Dominica
+St. John's	-61.85	17.12	1	Antigua and Barbuda
+Castries	-60.99	14.01	1	Saint Lucia
+St. George's	-61.75	12.06	1	Grenada
+Kingstown	-61.14	13.16	1	Saint Vincent and the Grenadines
+Willemstad	-68.93	12.11	1	Curaçao
+Caracas	-66.90	10.49	2	Venezuela
+Maracaibo	-71.63	10.65	2	Venezuela
+Valencia	-68.00	10.16	2	Venezuela
+Barquisimeto	-69.33	10.07	1	Venezuela
+Ciudad Bolívar	-63.55	8.12	1	Venezuela
+Maturín	-63.18	9.75	1	Venezuela
+San Cristóbal	-72.23	7.77	1	Venezuela
+Puerto Ayacucho	-67.60	5.66	1	Venezuela
+Bogotá	-74.07	4.71	3	Colombia
+Medellín	-75.56	6.24	2	Colombia
+Cali	-76.52	3.45	2	Colombia
+Barranquilla	-74.80	10.96	2	Colombia
+Cartagena	-75.51	10.39	2	Colombia
+Bucaramanga	-73.12	7.13	2	Colombia
+Cúcuta	-72.50	7.89	1	Colombia
+Manizales	-75.52	5.07	1	Colombia
+Pasto	-77.28	1.21	1	Colombia
+Santa Marta	-74.21	11.24	1	Colombia
+Popayán	-76.61	2.44	1	Colombia
+Villavicencio	-73.62	4.14	1	Colombia
+Florencia	-75.61	1.61	1	Colombia
+Leticia	-69.94	-4.21	1	Colombia
+Quibdó	-76.66	5.69	1	Colombia
+Buenaventura	-77.03	3.88	1	Colombia
+Quito	-78.47	-0.18	2	Ecuador
+Guayaquil	-79.90	-2.17	2	Ecuador
+Cuenca	-78.99	-2.90	1	Ecuador
+Ambato	-78.62	-1.24	1	Ecuador
+Loja	-79.20	-3.99	1	Ecuador
+Portoviejo	-80.45	-1.05	1	Ecuador
+Esmeraldas	-79.65	0.97	1	Ecuador
+Ibarra	-78.12	0.35	1	Ecuador
+Puerto Baquerizo Moreno	-89.62	-0.90	1	Ecuador
+Lima	-77.03	-12.05	3	Peru
+Arequipa	-71.54	-16.41	2	Peru
+Trujillo	-79.03	-8.11	1	Peru
+Callao	-77.15	-12.06	2	Peru
+Cusco	-71.97	-13.52	1	Peru
+Chiclayo	-79.84	-6.77	1	Peru
+Piura	-80.63	-5.19	1	Peru
+Iquitos	-73.25	-3.75	1	Peru
+Yurimaguas	-76.10	-5.90	1	Peru
+Huancayo	-75.21	-12.07	1	Peru
+Puno	-70.02	-15.84	1	Peru
+Ayacucho	-74.22	-13.16	1	Peru
+Tacna	-70.25	-18.01	1	Peru
+Pucallpa	-74.55	-8.38	1	Peru
+Puerto Maldonado	-69.19	-12.59	1	Peru
+La Paz	-68.15	-16.50	2	Bolivia
+Sucre	-65.26	-19.04	1	Bolivia
+Cochabamba	-66.16	-17.39	1	Bolivia
+Oruro	-67.11	-17.97	1	Bolivia
+Santa Cruz de la Sierra	-63.18	-17.80	1	Bolivia
+Tarija	-64.73	-21.53	1	Bolivia
+Trinidad	-64.90	-14.83	1	Bolivia
+Cobija	-68.77	-11.03	1	Bolivia
+Riberalta	-66.07	-11.00	1	Bolivia
+Asunción	-57.64	-25.26	2	Paraguay
+Encarnación	-55.87	-27.33	1	Paraguay
+Villarrica	-56.45	-25.75	1	Paraguay
+Concepción	-57.44	-23.41	1	Paraguay
+Montevideo	-56.19	-34.90	3	Uruguay
+Salto	-57.96	-31.38	1	Uruguay
+Paysandú	-58.08	-32.32	1	Uruguay
+Rivera	-55.55	-30.90	1	Uruguay
+Maldonado	-54.96	-34.91	1	Uruguay
+Buenos Aires	-58.38	-34.60	3	Argentina
+Córdoba	-64.18	-31.42	3	Argentina
+Rosario	-60.65	-32.95	3	Argentina
+Mendoza	-68.84	-32.89	2	Argentina
+La Plata	-57.95	-34.92	2	Argentina
+Tucumán	-65.21	-26.82	2	Argentina
+Mar del Plata	-57.55	-38.00	2	Argentina
+Bahía Blanca	-62.27	-38.72	2	Argentina
+Santa Fe	-60.70	-31.63	2	Argentina
+Salta	-65.41	-24.79	2	Argentina
+Corrientes	-58.83	-27.47	2	Argentina
+Posadas	-55.90	-27.37	1	Argentina
+Santiago del Estero	-64.26	-27.78	2	Argentina
+San Juan	-68.54	-31.54	2	Argentina
+Neuquén	-68.06	-38.95	1	Argentina
+Comodoro Rivadavia	-67.50	-45.86	1	Argentina
+Puerto Madryn	-65.04	-42.77	1	Argentina
+Puerto Deseado	-65.89	-47.75	1	Argentina
+Río Gallegos	-69.22	-51.62	1	Argentina
+Ushuaia	-68.30	-54.81	1	Argentina
+Viedma	-63.02	-40.81	1	Argentina
+Bariloche	-71.31	-41.13	1	Argentina
+Formosa	-58.18	-26.18	1	Argentina
+Santiago	-70.65	-33.45	3	Chile
+Valparaíso	-71.62	-33.05	2	Chile
+Concepción	-73.05	-36.83	2	Chile
+Antofagasta	-70.40	-23.65	2	Chile
+Valdivia	-73.25	-39.81	1	Chile
+Temuco	-72.59	-38.74	1	Chile
+Talca	-71.66	-35.43	1	Chile
+Iquique	-70.14	-20.21	1	Chile
+Arica	-70.31	-18.48	1	Chile
+La Serena	-71.25	-29.91	1	Chile
+Copiapó	-70.33	-27.37	1	Chile
+Calama	-68.92	-22.46	1	Chile
+Puerto Montt	-72.94	-41.47	1	Chile
+Coyhaique	-72.07	-45.57	1	Chile
+Puerto Aysén	-72.70	-45.40	1	Chile
+Puerto Natales	-72.50	-51.73	1	Chile
+Punta Arenas	-70.92	-53.16	1	Chile
+Rio de Janeiro	-43.17	-22.91	3	Brazil
+São Paulo	-46.63	-23.55	3	Brazil
+Salvador	-38.51	-12.97	3	Brazil
+Recife	-34.88	-8.05	3	Brazil
+Porto Alegre	-51.23	-30.03	3	Brazil
+Belo Horizonte	-43.94	-19.92	2	Brazil
+Fortaleza	-38.54	-3.73	2	Brazil
+Belém	-48.50	-1.46	2	Brazil
+Curitiba	-49.27	-25.43	2	Brazil
+Manaus	-60.02	-3.12	2	Brazil
+Santos	-46.33	-23.96	2	Brazil
+Florianópolis	-48.55	-27.60	2	Brazil
+Vitória	-40.31	-20.32	1	Brazil
+Goiânia	-49.25	-16.68	1	Brazil
+Cuiabá	-56.10	-15.60	1	Brazil
+Campo Grande	-54.65	-20.44	1	Brazil
+Teresina	-42.80	-5.09	1	Brazil
+São Luís	-44.30	-2.53	2	Brazil
+Natal	-35.21	-5.79	2	Brazil
+João Pessoa	-34.86	-7.12	2	Brazil
+Maceió	-35.73	-9.67	1	Brazil
+Aracaju	-37.07	-10.91	1	Brazil
+Pelotas	-52.34	-31.77	2	Brazil
+Juiz de Fora	-43.35	-21.76	2	Brazil
+Campinas	-47.06	-22.91	2	Brazil
+Porto Velho	-63.90	-8.76	1	Brazil
+Rio Branco	-67.81	-9.97	1	Brazil
+Cruzeiro do Sul	-72.67	-7.63	1	Brazil
+Tarauacá	-70.77	-8.16	1	Brazil
+Guajará-Mirim	-65.34	-10.78	1	Brazil
+Boa Vista	-60.67	2.82	1	Brazil
+Tabatinga	-69.94	-4.25	1	Brazil
+Parintins	-56.74	-2.63	1	Brazil
+Santarém	-54.71	-2.44	1	Brazil
+Altamira	-52.21	-3.20	1	Brazil
+Marabá	-49.12	-5.37	1	Brazil
+Macapá	-51.07	0.03	1	Brazil
+Imperatriz	-47.49	-5.52	1	Brazil
+Ilhéus	-39.05	-14.79	1	Brazil
+Juazeiro	-40.50	-9.42	1	Brazil
+Uberlândia	-48.28	-18.92	1	Brazil
+Londrina	-51.16	-23.31	1	Brazil
+Blumenau	-49.07	-26.92	1	Brazil
+Joinville	-48.85	-26.30	1	Brazil
+Rio Grande	-52.10	-32.03	1	Brazil
+Corumbá	-57.65	-19.01	1	Brazil
+Georgetown	-58.16	6.80	2	Guyana
+New Amsterdam	-57.52	6.25	1	Guyana
+Paramaribo	-55.17	5.85	2	Suriname
+Nieuw-Nickerie	-56.98	5.96	1	Suriname
+Cayenne	-52.33	4.94	1	French Guiana
+Saint-Laurent-du-Maroni	-54.03	5.49	1	French Guiana

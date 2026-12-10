@@ -1,0 +1,129 @@
+name	lon	lat	size	country
+London	-0.13	51.51	3	United Kingdom
+Birmingham	-1.90	52.48	3	United Kingdom
+Manchester	-2.24	53.48	3	United Kingdom
+Liverpool	-2.99	53.41	3	United Kingdom
+Leeds	-1.55	53.80	3	United Kingdom
+Sheffield	-1.47	53.38	3	United Kingdom
+Bristol	-2.59	51.45	3	United Kingdom
+Newcastle upon Tyne	-1.61	54.98	3	United Kingdom
+Hull	-0.34	53.74	3	United Kingdom
+Bradford	-1.75	53.80	3	United Kingdom
+Nottingham	-1.15	52.95	3	United Kingdom
+Stoke-on-Trent	-2.18	53.00	3	United Kingdom
+Edinburgh	-3.19	55.95	3	United Kingdom
+Glasgow	-4.25	55.86	3	United Kingdom
+Belfast	-5.93	54.60	3	United Kingdom
+Dublin	-6.26	53.35	3	Ireland
+Leicester	-1.13	52.64	2	United Kingdom
+Coventry	-1.51	52.41	2	United Kingdom
+Sunderland	-1.38	54.91	2	United Kingdom
+Plymouth	-4.14	50.37	2	United Kingdom
+Portsmouth	-1.09	50.80	2	United Kingdom
+Southampton	-1.40	50.90	2	United Kingdom
+Derby	-1.48	52.92	2	United Kingdom
+Norwich	1.30	52.63	2	United Kingdom
+Brighton	-0.14	50.83	2	United Kingdom
+Wolverhampton	-2.13	52.59	2	United Kingdom
+Bolton	-2.43	53.58	2	United Kingdom
+Middlesbrough	-1.23	54.57	2	United Kingdom
+York	-1.08	53.96	2	United Kingdom
+Preston	-2.70	53.76	2	United Kingdom
+Blackburn	-2.48	53.75	2	United Kingdom
+Reading	-0.97	51.45	2	United Kingdom
+Oxford	-1.26	51.75	2	United Kingdom
+Cambridge	0.12	52.21	2	United Kingdom
+Northampton	-0.90	52.24	2	United Kingdom
+Huddersfield	-1.78	53.65	2	United Kingdom
+Blackpool	-3.05	53.81	2	United Kingdom
+Exeter	-3.53	50.72	2	United Kingdom
+Bournemouth	-1.88	50.72	2	United Kingdom
+Ipswich	1.16	52.06	2	United Kingdom
+Cardiff	-3.18	51.48	2	United Kingdom
+Swansea	-3.94	51.62	2	United Kingdom
+Newport	-2.99	51.59	2	United Kingdom
+Dundee	-2.97	56.46	2	United Kingdom
+Aberdeen	-2.10	57.15	2	United Kingdom
+Cork	-8.47	51.90	2	Ireland
+Lincoln	-0.54	53.23	1	United Kingdom
+Peterborough	-0.24	52.57	1	United Kingdom
+Bedford	-0.47	52.14	1	United Kingdom
+Colchester	0.90	51.89	1	United Kingdom
+Canterbury	1.08	51.28	1	United Kingdom
+Dover	1.31	51.13	1	United Kingdom
+Hastings	0.58	50.85	1	United Kingdom
+Winchester	-1.31	51.06	1	United Kingdom
+Salisbury	-1.80	51.07	1	United Kingdom
+Swindon	-1.78	51.56	1	United Kingdom
+Bath	-2.36	51.38	1	United Kingdom
+Gloucester	-2.24	51.86	1	United Kingdom
+Hereford	-2.72	52.06	1	United Kingdom
+Shrewsbury	-2.75	52.71	1	United Kingdom
+Chester	-2.89	53.19	1	United Kingdom
+Scarborough	-0.40	54.28	1	United Kingdom
+Durham	-1.57	54.78	1	United Kingdom
+Carlisle	-2.93	54.89	1	United Kingdom
+Lancaster	-2.80	54.05	1	United Kingdom
+Great Yarmouth	1.73	52.61	1	United Kingdom
+Truro	-5.05	50.26	1	United Kingdom
+Penzance	-5.54	50.12	1	United Kingdom
+Taunton	-3.10	51.02	1	United Kingdom
+Barrow-in-Furness	-3.23	54.11	1	United Kingdom
+Doncaster	-1.13	53.52	1	United Kingdom
+Inverness	-4.22	57.48	1	United Kingdom
+Perth	-3.43	56.40	1	United Kingdom
+Stirling	-3.94	56.12	1	United Kingdom
+Kilmarnock	-4.50	55.61	1	United Kingdom
+Ayr	-4.63	55.46	1	United Kingdom
+Dumfries	-3.61	55.07	1	United Kingdom
+Dunfermline	-3.45	56.07	1	United Kingdom
+Elgin	-3.32	57.65	1	United Kingdom
+Wick	-3.09	58.44	1	United Kingdom
+Thurso	-3.53	58.59	1	United Kingdom
+Kirkwall	-2.96	58.98	1	United Kingdom
+Lerwick	-1.15	60.16	1	United Kingdom
+Stornoway	-6.39	58.21	1	United Kingdom
+Oban	-5.47	56.42	1	United Kingdom
+Fort William	-5.11	56.82	1	United Kingdom
+Portree	-6.12	57.41	1	United Kingdom
+Ullapool	-5.16	57.90	1	United Kingdom
+Galashiels	-2.80	55.62	1	United Kingdom
+Hawick	-2.79	55.42	1	United Kingdom
+Campbeltown	-5.60	55.42	1	United Kingdom
+Montrose	-2.47	56.71	1	United Kingdom
+Peterhead	-1.79	57.50	1	United Kingdom
+Wrexham	-2.99	53.05	1	United Kingdom
+Bangor	-4.13	53.23	1	United Kingdom
+Aberystwyth	-4.08	52.41	1	United Kingdom
+Carmarthen	-4.31	51.86	1	United Kingdom
+Haverfordwest	-4.97	51.80	1	United Kingdom
+Brecon	-3.38	51.95	1	United Kingdom
+Holyhead	-4.63	53.31	1	United Kingdom
+Llanelli	-4.16	51.68	1	United Kingdom
+Londonderry	-7.31	54.99	1	United Kingdom
+Coleraine	-6.67	55.13	1	United Kingdom
+Enniskillen	-7.64	54.34	1	United Kingdom
+Ballymena	-6.28	54.86	1	United Kingdom
+Newry	-6.34	54.18	1	United Kingdom
+Armagh	-6.65	54.35	1	United Kingdom
+Omagh	-7.30	54.60	1	United Kingdom
+Limerick	-8.62	52.67	1	Ireland
+Galway	-9.05	53.27	1	Ireland
+Waterford	-7.11	52.26	1	Ireland
+Drogheda	-6.35	53.72	1	Ireland
+Dundalk	-6.40	54.00	1	Ireland
+Sligo	-8.57	54.27	1	Ireland
+Athlone	-7.94	53.42	1	Ireland
+Kilkenny	-7.25	52.65	1	Ireland
+Wexford	-6.46	52.34	1	Ireland
+Tralee	-9.70	52.27	1	Ireland
+Killarney	-9.51	52.06	1	Ireland
+Letterkenny	-7.73	54.95	1	Ireland
+Clonmel	-7.70	52.35	1	Ireland
+Castlebar	-9.30	53.86	1	Ireland
+Cavan	-7.36	53.99	1	Ireland
+Douglas	-4.48	54.15	1	Isle of Man
+Ramsey	-4.32	54.32	1	Isle of Man
+Castletown	-4.65	54.07	1	Isle of Man
+St Helier	-2.11	49.18	1	Jersey
+St Peter Port	-2.53	49.46	1	Guernsey

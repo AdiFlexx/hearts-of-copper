@@ -1,0 +1,317 @@
+name	lon	lat	size	country
+Peking	116.40	39.90	3	China
+Tientsin	117.20	39.13	3	China
+Tangschan	118.18	39.63	2	China
+Paoting	115.46	38.85	2	China
+Schihkiatschwang	114.51	38.04	2	China
+Tsangtschou	116.84	38.31	1	China
+Tschengte	117.93	40.97	1	China
+Kalgan	114.88	40.81	2	China
+Schanhaikwan	119.75	40.00	1	China
+Suanhua	115.10	40.61	1	China
+Tolun	116.47	42.19	1	China
+Silinhot	116.05	43.94	1	China
+Tsinan	117.02	36.67	3	China
+Tsingtau	120.38	36.07	3	China
+Weihsien	119.10	36.71	2	China
+Yentai	121.39	37.46	2	China
+Weihaiwei	122.12	37.51	2	China
+Tengtschou	120.75	37.81	1	China
+Tsingtschou	118.48	36.69	1	China
+Taian	117.13	36.20	1	China
+Tsining	116.57	35.41	2	China
+Tsaotschou	115.48	35.24	1	China
+Hsuchowfu	117.18	34.26	2	China
+Lienyungkang	119.17	34.60	2	China
+Linyi	118.35	35.10	1	China
+Pengpu	117.39	32.92	2	China
+Huaian	119.02	33.61	2	China
+Yangtschou	119.42	32.39	2	China
+Tschinkiang	119.45	32.19	2	China
+Nanking	118.78	32.06	3	China
+Schanghai	121.47	31.23	3	China
+Sutschou	120.62	31.30	2	China
+Wusih	120.30	31.57	2	China
+Tschangtschou	119.97	31.78	2	China
+Kiangyin	120.28	31.91	1	China
+Nantung	120.86	32.02	2	China
+Hangtschou	120.15	30.27	2	China
+Huetschou	120.09	30.87	1	China
+Tschiahsing	120.75	30.75	1	China
+Schaohsing	120.58	30.00	2	China
+Ningpo	121.55	29.87	2	China
+Taitschou	121.42	28.66	1	China
+Wenschou	120.67	28.00	2	China
+Kinhwa	119.65	29.10	1	China
+Tunki	118.29	29.72	1	China
+Hofei	117.28	31.86	2	China
+Wuhu	118.38	31.35	2	China
+Anking	117.05	30.53	2	China
+Schowhsien	116.78	32.56	1	China
+Kiukiang	115.99	29.71	2	China
+Nantschang	115.89	28.68	2	China
+Tschingteschen	117.18	29.30	1	China
+Kanschou	114.93	25.85	1	China
+Futschou	119.30	26.07	2	China
+Amoy	118.08	24.48	2	China
+Tschuanschou	118.59	24.87	2	China
+Schaowu	117.47	27.33	1	China
+Swatow	116.68	23.37	2	China
+Tschaotschou	116.63	23.66	1	China
+Meihsien	116.12	24.29	1	China
+Kanton	113.27	23.13	3	China
+Hongkong	114.17	22.28	3	Hong Kong
+Kaulun	114.17	22.32	2	Hong Kong
+Macau	113.54	22.20	2	Macau
+Wutschou	111.30	23.48	2	China
+Tschankiang	110.36	21.27	1	China
+Pakhoi	109.12	21.48	1	China
+Kiungtschou	110.33	20.03	2	China
+Yahsien	109.51	18.25	1	China
+Liutschou	109.40	24.32	1	China
+Kueilin	110.29	25.27	2	China
+Nanning	108.37	22.82	2	China
+Tschangscha	112.94	28.23	2	China
+Siangtan	112.90	27.85	1	China
+Hengyang	112.57	26.89	2	China
+Tschangte	111.69	29.03	1	China
+Tschenschou	113.03	25.78	1	China
+Yotschou	113.13	29.37	2	China
+Wutschang	114.31	30.55	2	China
+Hankau	114.30	30.58	3	China
+Hwangtschou	114.87	30.45	1	China
+Ichang	111.31	30.69	2	China
+Schasi	112.25	30.32	2	China
+Siangyang	112.14	32.04	2	China
+Laohokow	111.46	32.37	1	China
+Kaifeng	114.35	34.80	2	China
+Tschengtschou	113.65	34.76	2	China
+Loyang	112.45	34.62	2	China
+Hsinsiang	113.87	35.30	1	China
+Anyang	114.39	36.10	1	China
+Nanyang	112.53	32.99	1	China
+Sinyang	114.07	32.13	1	China
+Tschoukiakou	114.65	33.63	1	China
+Schangkiu	115.64	34.44	1	China
+Puyang	115.02	35.70	1	China
+Taiyuan	112.55	37.87	2	China
+Tatung	113.30	40.09	2	China
+Tschangtschi	113.11	36.20	1	China
+Linfen	111.52	36.09	1	China
+Yuntschöng	111.00	35.03	1	China
+Fenyang	111.78	37.27	1	China
+Kweisui	111.67	40.82	2	China
+Paotou	110.00	40.66	1	China
+Wuyuan	108.20	40.68	1	China
+Sian	108.95	34.27	3	China
+Paoki	107.15	34.36	1	China
+Hanchung	107.02	33.07	1	China
+Tienschui	105.72	34.58	1	China
+Pingliang	106.68	35.54	1	China
+Yenan	109.49	36.59	1	China
+Yulin	109.73	38.28	1	China
+Weinan	109.50	34.50	1	China
+Tschingyang	107.64	35.73	1	China
+Lantschou	103.83	36.06	2	China
+Sining	101.78	36.62	2	China
+Liangtschou	102.63	37.93	1	China
+Tschangye	100.45	38.93	1	China
+Suhtschou	98.50	39.74	1	China
+Tunhuang	94.66	40.14	1	China
+Ningsia	106.27	38.47	2	China
+Golmud	94.90	36.40	1	China
+Yuschu	96.97	33.00	1	China
+Tatsienlu	101.96	30.05	1	China
+Bathang	99.10	30.00	1	China
+Litang	100.27	29.97	1	China
+Derge	98.11	31.80	1	China
+Tschamdo	97.17	31.15	1	China
+Yaan	103.00	29.98	1	China
+Kiating	103.76	29.56	1	China
+Suifu	104.64	28.77	1	China
+Luchow	105.44	28.87	1	China
+Tzeliutsing	104.78	29.35	2	China
+Kwangyuan	105.84	32.43	1	China
+Wanhsien	108.37	30.80	2	China
+Fowchow	107.39	29.70	1	China
+Tschungking	106.55	29.56	3	China
+Tschengtu	104.07	30.67	3	China
+Kweiyang	106.71	26.58	2	China
+Tsunyi	106.93	27.70	1	China
+Anschun	105.95	26.25	1	China
+Kunming	102.71	25.04	2	China
+Tali	100.23	25.70	1	China
+Mengtze	103.38	23.37	1	China
+Szemao	100.98	22.78	1	China
+Lhasa	91.13	29.65	2	China
+Schigatse	88.88	29.27	1	China
+Gyantse	90.08	28.93	1	China
+Nagtschu	92.05	31.48	1	China
+Tsetang	91.77	29.25	1	China
+Gartok	80.10	32.50	1	China
+Urumtschi	87.62	43.83	2	China
+Kaschgar	75.99	39.47	2	China
+Yarkand	77.27	38.42	1	China
+Khotan	79.93	37.11	1	China
+Yutian	81.68	37.12	1	China
+Tschertschen	85.55	38.14	1	China
+Ruoqiang	88.17	39.02	1	China
+Aksu	80.26	41.17	1	China
+Kutscha	82.96	41.72	1	China
+Bachu	78.55	39.78	1	China
+Karaschahr	86.52	42.03	1	China
+Turfan	89.19	42.95	1	China
+Barkul	93.04	43.60	1	China
+Hami	93.51	42.82	1	China
+Kuldscha	81.32	43.92	1	China
+Tschugutschak	82.97	46.75	1	China
+Altai	88.09	47.87	1	China
+Hsinking	125.32	43.88	3	China
+Mukden	123.43	41.80	3	China
+Charbin	126.53	45.80	3	China
+Dairen	121.62	38.92	3	China
+Port Arthur	121.26	38.80	2	China
+Antung	124.39	40.13	2	China
+Yingkou	122.23	40.67	2	China
+Anschan	122.99	41.11	2	China
+Fuschun	123.92	41.88	2	China
+Penchihu	123.77	41.30	2	China
+Tschinschou	121.13	41.10	2	China
+Liaoyang	123.17	41.27	2	China
+Tiehling	123.73	42.30	1	China
+Tsitsihar	123.92	47.35	2	China
+Kirin	126.55	43.84	2	China
+Mutanchiang	129.62	44.58	2	China
+Tschiamusze	130.32	46.80	2	China
+Hailar	119.74	49.21	1	China
+Heiho	127.50	50.25	1	China
+Hunchun	130.36	42.87	1	China
+Suifenhe	131.00	44.31	1	China
+Taonan	122.79	45.35	1	China
+Hegang	130.28	47.35	1	China
+Tunghua	125.73	41.72	1	China
+Tungliao	122.27	43.62	1	China
+Ulanhot	122.05	46.08	1	China
+Ulan Bator	106.91	47.92	2	Mongolia
+Darkhan	106.27	49.49	1	Mongolia
+Bajan Tumen	114.53	48.07	1	Mongolia
+Ulangom	92.07	49.98	1	Mongolia
+Chowd	91.64	48.01	1	Mongolia
+Uliastai	97.85	47.74	1	Mongolia
+Murun	100.17	49.64	1	Mongolia
+Bulgan	103.56	48.81	1	Mongolia
+Sainschand	110.15	44.89	1	Mongolia
+Dalandsadgad	104.42	43.57	1	Mongolia
+Ölgii	89.96	48.96	1	Mongolia
+Sühbaatar	106.20	50.25	1	Mongolia
+Toyohara	142.73	46.96	2	Russia
+Maoka	142.05	47.04	1	Russia
+Otomari	142.80	46.63	1	Russia
+Shikotan	146.75	43.82	1	Russia
+Tokio	139.69	35.69	3	Japan
+Yokohama	139.64	35.44	3	Japan
+Osaka	135.50	34.69	3	Japan
+Kioto	135.77	35.01	3	Japan
+Kobe	135.18	34.69	3	Japan
+Nagoya	136.91	35.18	3	Japan
+Nagasaki	129.87	32.74	2	Japan
+Hiroschima	132.46	34.40	2	Japan
+Fukuoka	130.40	33.59	2	Japan
+Sendai	140.87	38.27	2	Japan
+Sapporo	141.35	43.06	2	Japan
+Niigata	139.02	37.92	2	Japan
+Kanasawa	136.63	36.56	2	Japan
+Shizuoka	138.38	34.98	2	Japan
+Hamamatsu	137.73	34.71	2	Japan
+Okayama	133.93	34.66	2	Japan
+Kagoshima	130.56	31.60	2	Japan
+Kumamoto	130.74	32.80	2	Japan
+Kokura	130.88	33.88	2	Japan
+Himeji	134.69	34.83	2	Japan
+Kure	132.56	34.25	2	Japan
+Sasebo	129.72	33.16	2	Japan
+Utsunomiya	139.87	36.56	1	Japan
+Mito	140.45	36.37	1	Japan
+Maebaschi	139.06	36.39	1	Japan
+Takasaki	139.00	36.32	1	Japan
+Kofu	138.57	35.66	1	Japan
+Nagano	138.18	36.65	1	Japan
+Matsumoto	137.98	36.24	1	Japan
+Toyama	137.21	36.70	2	Japan
+Fukui	136.22	36.06	1	Japan
+Gifu	136.76	35.42	2	Japan
+Tsu	136.51	34.73	1	Japan
+Yokkaichi	136.62	34.96	1	Japan
+Tsuruga	136.06	35.65	1	Japan
+Nara	135.83	34.69	1	Japan
+Wakayama	135.17	34.23	2	Japan
+Tottori	134.24	35.50	1	Japan
+Matsue	133.05	35.47	1	Japan
+Tokushima	134.56	34.07	1	Japan
+Takamatsu	134.04	34.34	2	Japan
+Matsuyama	132.77	33.84	2	Japan
+Kotschi	133.53	33.56	1	Japan
+Yamaguchi	131.47	34.19	1	Japan
+Shimonoseki	130.94	33.96	2	Japan
+Moji	130.97	33.94	1	Japan
+Ube	131.25	33.95	1	Japan
+Saga	130.30	33.25	1	Japan
+Oita	131.61	33.24	2	Japan
+Miyasaki	131.42	31.91	1	Japan
+Naha	127.68	26.21	1	Japan
+Hakodate	140.73	41.77	2	Japan
+Aomori	140.74	40.82	1	Japan
+Hirosaki	140.47	40.60	1	Japan
+Akita	140.10	39.72	2	Japan
+Yamagata	140.36	38.24	1	Japan
+Fukushima	140.47	37.75	1	Japan
+Morioka	141.15	39.70	1	Japan
+Yokosuka	139.67	35.28	2	Japan
+Kawasaki	139.70	35.53	2	Japan
+Asahikawa	142.36	43.77	1	Japan
+Otaru	141.00	43.19	2	Japan
+Muroran	140.97	42.32	2	Japan
+Kuschiro	144.38	42.98	1	Japan
+Obihiro	143.20	42.92	1	Japan
+Nemuro	145.58	43.33	1	Japan
+Abaschiri	144.28	44.02	1	Japan
+Wakkanai	141.67	45.42	1	Japan
+Keijo	126.98	37.57	3	South Korea
+Fusan	129.08	35.18	3	South Korea
+Taikyu	128.60	35.87	2	South Korea
+Taiden	127.38	36.35	1	South Korea
+Kwangju	126.85	35.16	2	South Korea
+Jinsen	126.63	37.45	2	South Korea
+Mokpo	126.39	34.79	2	South Korea
+Masan	128.58	35.20	2	South Korea
+Chunchon	127.73	37.88	1	South Korea
+Wonju	127.95	37.34	1	South Korea
+Kunsan	126.71	35.97	2	South Korea
+Yosu	127.74	34.74	1	South Korea
+Andong	128.73	36.57	1	South Korea
+Chinju	128.08	35.18	1	South Korea
+Suwon	126.99	37.26	1	South Korea
+Kangnung	128.90	37.75	1	South Korea
+Ulsan	129.31	35.54	1	South Korea
+Heijo	125.75	39.03	3	North Korea
+Shinuiju	124.40	40.10	2	North Korea
+Wonsan	127.44	39.15	2	North Korea
+Hungnam	127.62	39.83	2	North Korea
+Chinnampo	125.22	38.73	2	North Korea
+Seishin	129.78	41.78	2	North Korea
+Rashin	130.40	42.25	1	North Korea
+Kaijo	126.56	37.97	1	North Korea
+Chongju	125.25	39.69	1	North Korea
+Konan	127.53	39.92	2	North Korea
+Haeju	125.70	38.04	1	North Korea
+Taihoku	121.52	25.04	3	Taiwan
+Tainan	120.20	23.00	2	Taiwan
+Takao	120.30	22.62	2	Taiwan
+Taichu	120.68	24.15	2	Taiwan
+Kiirun	121.74	25.13	2	Taiwan
+Shinchiku	120.97	24.80	1	Taiwan
+Kagi	120.43	23.48	1	Taiwan
+Karenko	121.61	23.98	1	Taiwan
+Taito	121.14	22.76	1	Taiwan
+Tamsui	121.44	25.17	1	Taiwan
+Heito	120.49	22.67	1	Taiwan

@@ -1,0 +1,182 @@
+name	lon	lat	size	country
+Khartum	32.53	15.50	2	Sudan
+Port Sudan	37.22	19.62	1	Sudan
+Kassala	36.40	15.45	1	Sudan
+El Obeid	30.22	13.18	1	Sudan
+El Fasher	25.35	13.63	1	Sudan
+Nyala	24.88	12.05	1	Sudan
+Juba	31.58	4.85	1	South Sudan
+Wau	27.99	7.70	1	South Sudan
+Malakal	31.65	9.53	1	South Sudan
+Rumbek	29.73	6.80	1	South Sudan
+Addis Abeba	38.75	9.03	2	Ethiopia
+Dire Dawa	41.87	9.59	1	Ethiopia
+Harar	42.13	9.31	1	Ethiopia
+Gondar	37.47	12.61	1	Ethiopia
+Jimma	36.83	7.67	1	Ethiopia
+Makalle	39.47	13.50	1	Ethiopia
+Asmara	38.94	15.33	2	Eritrea
+Massawa	39.45	15.61	1	Eritrea
+Djibouti	43.15	11.59	1	Djibouti
+Mogadischu	45.34	2.05	1	Somalia
+Hargeisa	44.06	9.56	1	Somalia
+Berbera	45.02	10.44	1	Somalia
+Chisimaio	42.55	-0.36	1	Somalia
+Nairobi	36.82	-1.29	2	Kenya
+Mombasa	39.66	-4.04	2	Kenya
+Kisumu	34.76	-0.10	1	Kenya
+Nakuru	36.07	-0.30	1	Kenya
+Eldoret	35.27	0.51	1	Kenya
+Kampala	32.58	0.32	1	Uganda
+Entebbe	32.46	0.06	1	Uganda
+Jinja	33.20	0.44	1	Uganda
+Gulu	32.30	2.78	1	Uganda
+Mbarara	30.65	-0.61	1	Uganda
+Dar es Salaam	39.27	-6.79	1	Tanzania
+Tanga	39.10	-5.07	1	Tanzania
+Zanzibar	39.20	-6.16	1	Tanzania
+Mwanza	32.90	-2.52	1	Tanzania
+Tabora	32.80	-5.02	1	Tanzania
+Dodoma	35.75	-6.17	1	Tanzania
+Moshi	37.34	-3.35	1	Tanzania
+Iringa	35.69	-7.77	1	Tanzania
+Lindi	39.72	-10.00	1	Tanzania
+Usumbura	29.36	-3.38	1	Burundi
+Kigali	30.06	-1.95	1	Rwanda
+Léopoldville	15.31	-4.32	2	Democratic Republic of the Congo
+Elisabethville	27.48	-11.66	2	Democratic Republic of the Congo
+Stanleyville	25.19	0.52	1	Democratic Republic of the Congo
+Costermansville	28.85	-2.51	1	Democratic Republic of the Congo
+Coquilhatville	18.26	0.05	1	Democratic Republic of the Congo
+Matadi	13.45	-5.82	1	Democratic Republic of the Congo
+Jadotville	26.73	-10.72	1	Democratic Republic of the Congo
+Luluabourg	22.42	-5.88	1	Democratic Republic of the Congo
+Albertville	29.25	-5.94	1	Democratic Republic of the Congo
+Goma	29.22	-1.68	1	Democratic Republic of the Congo
+Brazzaville	15.28	-4.27	2	Republic of the Congo
+Pointe-Noire	11.86	-4.79	1	Republic of the Congo
+Libreville	9.45	0.39	1	Gabon
+Port-Gentil	8.78	-0.72	1	Gabon
+Douala	9.70	4.05	1	Cameroon
+Yaoundé	11.52	3.85	1	Cameroon
+Garoua	13.40	9.30	1	Cameroon
+Bangui	18.56	4.36	1	Central African Republic
+Bambari	20.65	5.77	1	Central African Republic
+Berbérati	15.79	4.26	1	Central African Republic
+Fort-Lamy	15.04	12.13	1	Chad
+Fort-Archambault	18.56	9.08	1	Chad
+Abéché	20.83	13.83	1	Chad
+Niamey	2.12	13.51	1	Niger
+Zinder	8.99	13.81	1	Niger
+Agadez	7.99	16.97	1	Niger
+Bamako	-8.00	12.65	1	Mali
+Ségou	-6.27	13.44	1	Mali
+Mopti	-4.20	14.49	1	Mali
+Gao	-0.04	16.27	1	Mali
+Tombouctou	-3.01	16.77	1	Mali
+Ouagadougou	-1.52	12.37	1	Burkina Faso
+Bobo-Dioulasso	-4.29	11.18	1	Burkina Faso
+Kaédi	-13.50	16.15	1	Mauritania
+Conakry	-13.58	9.54	1	Guinea
+Kankan	-9.31	10.38	1	Guinea
+Dakar	-17.44	14.69	2	Senegal
+Saint-Louis	-16.49	16.03	1	Senegal
+Tambacounda	-13.67	13.77	1	Senegal
+Bathurst	-16.58	13.45	1	Gambia
+Bissau	-15.60	11.86	1	Guinea-Bissau
+Abidjan	-4.02	5.32	1	Ivory Coast
+Bouaké	-5.03	7.69	1	Ivory Coast
+Korhogo	-5.63	9.46	1	Ivory Coast
+Accra	-0.20	5.56	2	Ghana
+Kumasi	-1.62	6.69	1	Ghana
+Takoradi	-1.76	4.90	1	Ghana
+Tamale	-0.84	9.41	1	Ghana
+Lomé	1.22	6.14	1	Togo
+Sokodé	1.13	8.98	1	Togo
+Cotonou	2.42	6.36	1	Benin
+Porto-Novo	2.63	6.50	1	Benin
+Parakou	2.62	9.35	1	Benin
+Freetown	-13.23	8.48	2	Sierra Leone
+Bo	-11.74	7.96	1	Sierra Leone
+Kenema	-11.19	7.88	1	Sierra Leone
+Monrovia	-10.80	6.30	1	Liberia
+Harper	-7.72	4.38	1	Liberia
+Buchanan	-10.05	5.88	1	Liberia
+Lagos	3.39	6.45	2	Nigeria
+Ibadan	3.90	7.38	2	Nigeria
+Kano	8.52	12.00	2	Nigeria
+Kaduna	7.44	10.52	1	Nigeria
+Enugu	7.51	6.45	1	Nigeria
+Port Harcourt	7.02	4.82	1	Nigeria
+Maiduguri	13.16	11.85	1	Nigeria
+Sokoto	5.24	13.06	1	Nigeria
+Benin City	5.61	6.33	1	Nigeria
+Santa Isabel	8.78	3.75	1	Equatorial Guinea
+Bata	9.77	1.86	1	Equatorial Guinea
+Luanda	13.23	-8.84	2	Angola
+Benguela	13.41	-12.58	1	Angola
+Nova Lisboa	15.74	-12.80	1	Angola
+Sá da Bandeira	13.44	-14.92	1	Angola
+Malanje	16.34	-9.54	1	Angola
+Moçâmedes	12.15	-15.20	1	Angola
+Serpa Pinto	17.68	-14.66	1	Angola
+Cabinda	12.19	-5.55	1	Angola
+Lourenço Marques	32.58	-25.97	2	Mozambique
+Beira	34.85	-19.83	2	Mozambique
+Quelimane	36.89	-17.88	1	Mozambique
+Nampula	39.26	-15.12	1	Mozambique
+Porto Amélia	40.52	-12.97	1	Mozambique
+Tete	33.58	-16.16	1	Mozambique
+Vila Pery	33.48	-19.02	1	Mozambique
+Inhambane	35.38	-23.86	1	Mozambique
+Zomba	35.32	-15.39	1	Malawi
+Blantyre	35.00	-15.79	1	Malawi
+Lilongwe	33.78	-13.98	1	Malawi
+Fort Johnston	35.27	-14.47	1	Malawi
+Lusaka	28.28	-15.39	1	Zambia
+Livingstone	25.86	-17.85	1	Zambia
+Ndola	28.64	-12.96	1	Zambia
+Broken Hill	28.70	-14.43	1	Zambia
+Abercorn	31.25	-8.85	1	Zambia
+Mongu	23.15	-15.25	1	Zambia
+Salisbury	31.05	-17.83	1	Zimbabwe
+Bulawayo	28.59	-20.15	2	Zimbabwe
+Gwelo	29.81	-19.45	1	Zimbabwe
+Umtali	32.65	-18.97	1	Zimbabwe
+Fort Victoria	30.83	-20.07	1	Zimbabwe
+Francistown	27.51	-21.17	1	Botswana
+Lobatse	25.68	-25.22	1	Botswana
+Serowe	26.71	-22.39	1	Botswana
+Maun	23.42	-19.98	1	Botswana
+Windhuk	17.08	-22.56	1	Namibia
+Swakopmund	14.50	-22.68	1	Namibia
+Lüderitz	15.15	-26.65	1	Namibia
+Keetmanshoop	18.13	-26.58	1	Namibia
+Tsumeb	17.71	-19.25	1	Namibia
+Grootfontein	18.12	-19.56	1	Namibia
+Maseru	27.48	-29.31	1	Lesotho
+Mbabane	31.13	-26.31	1	Eswatini
+Kapstadt	18.42	-33.92	3	South Africa
+Johannesburg	28.05	-26.20	3	South Africa
+Pretoria	28.19	-25.75	2	South Africa
+Durban	31.02	-29.86	2	South Africa
+Port Elizabeth	25.60	-33.96	2	South Africa
+East London	27.91	-33.02	1	South Africa
+Bloemfontein	26.21	-29.12	2	South Africa
+Kimberley	24.76	-28.73	2	South Africa
+Pietermaritzburg	30.38	-29.61	2	South Africa
+King William's Town	27.37	-32.87	1	South Africa
+George	22.46	-33.96	1	South Africa
+Upington	21.25	-28.45	1	South Africa
+Vryburg	24.73	-26.95	1	South Africa
+Mafeking	25.65	-25.85	1	South Africa
+Umtata	28.78	-31.59	1	South Africa
+Port Nolloth	16.87	-29.25	1	South Africa
+Kuruman	23.43	-27.46	1	South Africa
+Queenstown	26.87	-31.90	1	South Africa
+Tananarive	47.52	-18.91	2	Madagascar
+Tamatave	49.40	-18.15	1	Madagascar
+Majunga	46.31	-15.72	1	Madagascar
+Diego-Suarez	49.29	-12.28	1	Madagascar
+Fianarantsoa	47.08	-21.45	1	Madagascar
+Tuléar	43.67	-23.35	1	Madagascar

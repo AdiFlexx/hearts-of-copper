@@ -29,6 +29,8 @@ $MS -i "$SHP" "$WORK/cells.geojson" "$WORK/cuts.geojson" "$WORK/adm2_flat.geojso
   -filter-fields target=1 name,admin,adm1_code,iso_3166_2,region -filter target=1 'admin != "Antarctica"' \
   -union target=1,2,3,4 name=u -filter target=u 'admin != null' \
   -filter-fields target=u name,admin,adm1_code,iso_3166_2,region,cell,cut,g2,g2n,g2c \
-  -simplify target=u weighted "${SIMPLIFY:-6%}" keep-shapes -o target=u format=topojson quantization=400000 "$WORK/admin1.json"
-# 5) Provinzen bauen
-node "$HERE/build.js" "$WORK/admin1.json" "$ROOT/js/data/map.js" "$WORK/dbg" "$WORK/splitinfo.json"
+  -simplify target=u weighted "${SIMPLIFY:-9%}" keep-shapes -o target=u format=topojson quantization=400000 "$WORK/admin1.json"
+# 5) historische Regionen bauen (Zwischenstand)
+CITYDIR="$HERE/cities" node "$HERE/build.js" "$WORK/admin1.json" "$WORK/states.js" "$WORK/dbg" "$WORK/splitinfo.json"
+# 6) gleichmäßige feine Provinzen aus Städten und Füllpunkten, zugeschnitten auf die Regionen
+node --max-old-space-size=6000 "$HERE/fine.js" "$WORK/states.js" "$HERE/cities" "$WORK/admin1_pip.json" "$WORK/fine" "$ROOT/js/data/map.js"

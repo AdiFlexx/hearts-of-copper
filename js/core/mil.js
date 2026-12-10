@@ -105,7 +105,8 @@
     if (a >= NP) { const hostile = H.Dp.atWar(tag, G.P[b].c); return hostile ? 72 : G.P[b].port ? 12 : 40; }
     const nb = nbOf(a, b); if (!nb) return 1e9;
     const hostile = G.P[b].c !== tag && H.Dp.atWar(tag, G.P[b].c);
-    const f = D.TERR[M.P[b].terr].mv * (0.7 + 0.075 * G.P[b].infra) * (hostile ? 0.8 : 1);
+    // Vormarsch in Feindesland ist langsamer (Sicherung, zerstörte Wege)
+    const f = D.TERR[M.P[b].terr].mv * (0.7 + 0.075 * G.P[b].infra) * (hostile ? 0.6 : 1);
     return Math.max(8, nb.km / (spd * f)) + (nb.strait ? 24 : 0);
   };
 
@@ -119,14 +120,18 @@
     if (to < NP && !Mi.canEnter(tag, to)) return null;
     pCur++;
     const heap = new U.Heap();
-    const relax = (v, d, p) => { if (pStamp[v] !== pCur || d < pDist[v]) { pStamp[v] = pCur; pDist[v] = d; pPrev[v] = p; heap.push(d, v); } };
+    // A*: Schätzung über die Luftlinie (Sehne auf der Erdkugel) bei voller Marschgeschwindigkeit
+    const X = M.XYZ, t3 = to * 3, tx = X[t3], ty = X[t3 + 1], tz = X[t3 + 2], hk = 6371 / (spd * 1.08) * 0.97;
+    const hf = (v) => { const v3 = v * 3, dx = X[v3] - tx, dy = X[v3 + 1] - ty, dz = X[v3 + 2] - tz; return Math.sqrt(dx * dx + dy * dy + dz * dz) * hk; };
+    const relax = (v, d, p) => { if (pStamp[v] !== pCur || d < pDist[v]) { pStamp[v] = pCur; pDist[v] = d; pPrev[v] = p; heap.push(d + hf(v), v); } };
     relax(from, 0, -1);
     const en = H.rt.enemy[tag];
     while (heap.size()) {
-      const d = heap.topKey(); const a = heap.pop();
-      if (d > pDist[a]) continue;
+      const f = heap.topKey(); const a = heap.pop();
+      const d = pDist[a];
+      if (f > d + hf(a) + 1e-6) continue;
       if (a === to) break;
-      if (o.max && d > o.max) break;
+      if (o.max && f > o.max) break;
       if (a < NP) {
         const nbs = M.P[a].nb;
         for (let i = 0; i < nbs.length; i++) {
@@ -181,6 +186,7 @@
   // ---------- Stündlich: Bewegung ----------
   Mi.hour = function () {
     const G = H.G, rt = H.rt, M = H.M, NP = M.NP;
+    if (rt.supQ && rt.supQ.length) Mi.refreshSupply(new Set(rt.supQ.splice(0, 3)));
     for (const id of rt.moving) {
       const u = G.U[id];
       if (!u || !u.path.length) { rt.moving.delete(id); continue; }
@@ -248,7 +254,7 @@
       const u = G.U[id]; if (!u || Mi.canEnter(u.o, pid) && !H.Dp.atWar(u.o, G.P[pid].c)) continue;
       // nächste eigene/befreundete Provinz suchen
       let found = -1; const seen = new Set([pid]); let fr = [pid];
-      for (let depth = 0; depth < 14 && found < 0 && fr.length; depth++) {
+      for (let depth = 0; depth < 40 && found < 0 && fr.length; depth++) {
         const nx = [];
         for (const a of fr) for (const n of M.P[a].nb) { if (seen.has(n.id)) continue; seen.add(n.id); const ctrl = G.P[n.id].c; if (ctrl === u.o || H.Dp.friendly(u.o, ctrl)) { found = n.id; break; } nx.push(n.id); }
         fr = nx;
@@ -302,14 +308,15 @@
       if ((G.hour - b.t0) % 6 === 0) { b.da = U.rand(0.85, 1.15); b.dd = U.rand(0.85, 1.15); }
       // Frontbreite
       const dirs = new Set(); for (const u of atk) dirs.add(u.loc);
-      const width = Math.min(200, 80 + 40 * (dirs.size - 1));
+      // kleine Provinzen haben oft viele Nachbarn: zusätzliche Richtungen bringen nur begrenzt mehr Breite
+      const width = Math.min(160, 80 + 28 * (dirs.size - 1));
       // Der Verteidiger kann in seiner Provinz weniger Kräfte entfalten als ein Angreifer, der aus mehreren Richtungen kommt
-      const widthD = Math.min(140, 80 + 15 * (dirs.size - 1));
+      const widthD = Math.min(140, 80 + 20 * (dirs.size - 1));
       const engage = (list, wd) => { list.sort((x, y) => y.org * y.str - x.org * x.str); const out = []; let w = 0; for (const u of list) { const s = Mi.stats(u); if (w >= wd) break; out.push(u); w += s.w; } return out; };
       const A = engage(atk, width), Dd = engage(def, widthD);
       const terr = D.TERR[P.terr]; const reg = P.region;
       const airA = (rt.airSup[reg] && rt.airSup[reg][b.a]) || 0;
-      const flank = 1 + Math.min(0.24, 0.08 * (dirs.size - 1));
+      const flank = 1 + Math.min(0.15, 0.06 * (dirs.size - 1));
       // Angreifer
       let aSoft = 0, aHard = 0, aAp = 0; const aMod = [];
       for (const u of A) {
@@ -380,35 +387,61 @@
 
   // ---------- Nachschub ----------
   Mi.supplyCap = function (pid) { const p = H.G.P[pid]; return (3 + 2.2 * p.infra + 2 * p.port) * D.TERR[H.M.P[pid].terr].sup; };
-  Mi.refreshSupply = function () {
+  // only: Menge von Ländern, deren Nachschub neu berechnet wird (sonst alle)
+  Mi.refreshSupply = function (only) {
     const G = H.G, M = H.M, rt = H.rt, NP = M.NP;
-    rt.sup = {}; rt.supDirty = false;
+    if (!only) { rt.sup = {}; rt.supDirty = false; rt.supQ = null; }
+    const hubs = []; for (let i = 0; i < NP; i++) if (G.P[i].hub) hubs.push(i);
     const use = new Float32Array(NP);
-    for (const id in G.U) { const u = G.U[id]; if (u.loc < NP) use[u.loc] += Mi.stats(u).sup; }
+    const landUnits = new Set();
+    for (const id in G.U) { const u = G.U[id]; if (u.loc < NP) { use[u.loc] += Mi.stats(u).sup; landUnits.add(u.o); } }
     for (const tag in G.C) {
-      const c = G.C[tag]; if (!c.on || !H.Dp.inWar(tag)) continue;
-      // Entfernung (in Etappen) zur nächsten Nachschubquelle: Hauptstadt, Häfen, verbündete Hauptstädte
-      const dist = new Float32Array(NP).fill(1e9); const heap = new U.Heap();
+      if (only && !only.has(tag)) continue;
+      const c = G.C[tag]; if (!c.on || !H.Dp.inWar(tag) || !landUnits.has(tag)) { delete rt.sup[tag]; continue; }
+      // Entfernung (in Etappen zu etwa 150 km) zur nächsten Nachschubquelle:
+      // Hauptstadt, verbündete Hauptstädte, Häfen und Versorgungszentren mit Bahnanschluss
+      const dist = new Float64Array(NP).fill(1e9); const heap = new U.Heap();
       const fr = (ctrl) => ctrl === tag || H.Dp.friendly(tag, ctrl);
       const src = (i, d) => { if (d < dist[i]) { dist[i] = d; heap.push(d, i); } };
-      if (fr(G.P[c.cap].c)) src(c.cap, 0);
       const blk = rt.block[tag] || 0;
-      if (blk < 0.85) for (let i = 0; i < NP; i++) if (G.P[i].port > 0 && fr(G.P[i].c)) src(i, 2.5 - 0.5 * G.P[i].port + blk * 3);
-      for (const t in G.C) if (t !== tag && G.C[t].on && H.Dp.friendly(tag, t)) { const cp = G.C[t].cap; if (fr(G.P[cp].c)) src(cp, 2); }
+      const portCost = (i) => (blk < 0.85 && G.P[i].port > 0 ? 2.5 - 0.5 * G.P[i].port + blk * 3 : 1e9);
+      // Bahnnetz: zusammenhängende eigene/verbündete Landgebiete; ein Versorgungszentrum zählt, wenn sein Gebiet
+      // die Hauptstadt (oder eine verbündete Hauptstadt) enthält, sonst über den besten Hafen des Gebiets
+      const comp = new Int32Array(NP).fill(-1); const compBase = [];
+      const roots = [];
+      if (fr(G.P[c.cap].c)) roots.push([c.cap, 0]);
+      for (const t in G.C) if (t !== tag && G.C[t].on && H.Dp.friendly(tag, t)) { const cp = G.C[t].cap; if (fr(G.P[cp].c)) roots.push([cp, 2]); }
+      for (const [r, d0] of roots) src(r, d0);
+      if (hubs.length) {
+        const flood = (start) => {
+          const id = compBase.length; let base = 1e9; const st = [start]; comp[start] = id;
+          while (st.length) { const a = st.pop(); const pc = portCost(a); if (pc < base) base = pc; const nb = M.P[a].nb; for (let i = 0; i < nb.length; i++) { const b = nb[i].id; if (comp[b] < 0 && !nb[i].strait && fr(G.P[b].c)) { comp[b] = id; st.push(b); } } }
+          compBase.push(base); return id;
+        };
+        for (const [r, d0] of roots) { const id = comp[r] >= 0 ? comp[r] : flood(r); compBase[id] = Math.min(compBase[id], d0); }
+        for (const i of hubs) {
+          if (!G.P[i].hub || !fr(G.P[i].c)) continue;
+          const id = comp[i] >= 0 ? comp[i] : flood(i);
+          const base = compBase[id]; if (base < 1e8) src(i, (base <= 0 ? 0.6 : base + 0.6) + (G.P[i].dmg || 0) * 2);
+        }
+      }
+      if (blk < 0.85) for (let i = 0; i < NP; i++) if (G.P[i].port > 0 && fr(G.P[i].c)) src(i, portCost(i));
       while (heap.size()) {
         const d = heap.topKey(), a = heap.pop(); if (d > dist[a]) continue;
         const nb = M.P[a].nb;
         for (let i = 0; i < nb.length; i++) {
           const b = nb[i].id, pb = G.P[b]; if (!fr(pb.c)) continue;
           const t = M.P[b].terr;
-          const nd = d + 1 + (pb.o !== tag && !H.Dp.friendly(tag, pb.o) ? 0.8 : 0) + (t === 'm' || t === 'j' || t === 'd' || t === 's' ? 0.5 : 0) + (pb.infra <= 1 ? 0.4 : pb.infra >= 4 ? -0.25 : 0) + (nb[i].strait ? 0.5 : 0);
+          // eine Etappe entspricht etwa 150 km (unabhängig davon, wie fein die Provinzen sind)
+          const kf = U.clamp(nb[i].km / 150, 0.15, 3);
+          const nd = d + kf * (1 + (pb.o !== tag && !H.Dp.friendly(tag, pb.o) ? 0.8 : 0) + (t === 'm' || t === 'j' || t === 'd' || t === 's' ? 0.5 : 0) + (pb.infra <= 1 ? 0.4 : pb.infra >= 4 ? -0.25 : 0)) + (nb[i].strait ? 0.5 : 0);
           if (nd < dist[b]) { dist[b] = nd; heap.push(nd, b); }
         }
       }
       rt.sup[tag] = dist;
     }
     for (const id in G.U) {
-      const u = G.U[id]; if (u.loc >= NP) { u.sup = 1; continue; }
+      const u = G.U[id]; if (only && !only.has(u.o)) continue; if (u.loc >= NP) { u.sup = 1; continue; }
       const dist = rt.sup[u.o]; let rf = 1;
       if (dist) { const d = dist[u.loc]; if (d > 1e8) { u.sup = 0; continue; } rf = U.clamp(1 - 0.065 * (d - 4), 0.3, 1); }
       u.sup = Math.min(1, rf, Mi.supplyCap(u.loc) / Math.max(0.01, use[u.loc]));
@@ -450,7 +483,12 @@
         }
       }
     }
-    if (rt.supDirty || G.hour % (24 * 2) === 0) Mi.refreshSupply();
+    // Nachschub: die Länder werden über die folgenden Stunden verteilt neu berechnet (keine Ruckler am Tageswechsel)
+    if (rt.supDirty || G.hour % (24 * 2) === 0) {
+      rt.supDirty = false;
+      const q = []; for (const t in G.C) if (G.C[t].on && (H.Dp.inWar(t) || rt.sup[t])) q.push(t);
+      rt.supQ = q;
+    }
   };
 
   // ---------- Sichtbarkeit (Nebel des Krieges) ----------

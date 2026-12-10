@@ -66,6 +66,7 @@
       if (TERRTINT[P.terr]) { const t = chunk((tm[P.terr] = tm[P.terr] || new Map()), P.bb); for (const r of rings) if (r.length >= 6) trace(t, r); }
     }
     for (const t in tm) terrCh[t] = chList(tm[t]);
+    cityOrd = M.P.filter((P) => !P.filler).sort((a, b) => b.vp - a.vp || b.area - a.area).map((P) => P.id);
     provArcs = M.P.map(() => []);
     for (let i = 0; i < M.arcs.length; i++) { const ab = M.ab[i]; if (ab[1] < 0) continue; provArcs[ab[0]].push([i, ab[1]]); provArcs[ab[1]].push([i, ab[0]]); }
     const cm = new Map(), lm = new Map(), sm = new Map();
@@ -100,26 +101,192 @@
   function nodePos(n) { return n < M.NP ? M.P[n].c : M.SZ[n - M.NP].c; }
 
   // ---------- dynamische Geometrie (Besitzverhältnisse) ----------
+  // Flächen und Grenzen liegen in Kacheln; bei Besitzwechseln werden nur die betroffenen Kacheln neu aufgebaut
+  let provK = null, kProvs = null, arcK = null, kArcs = null, lastC = null, lastO = null, modeDay = -1, labelV = -1;
+  let fm = {}, om = {}, ctyM = new Map(), stM = new Map(), pvM = new Map(), stCh = [], modeCh = [];
+  const keyOf = (bb) => Math.floor((bb[1] + bb[3]) / 2 / CS) * 64 + Math.floor((bb[0] + bb[2]) / 2 / CS);
+  const newE = () => ({ bb: [1e9, 1e9, -1e9, -1e9], p: new Path2D() });
+  const bbU = (e, bb) => { const b = e.bb; if (bb[0] < b[0]) b[0] = bb[0]; if (bb[1] < b[1]) b[1] = bb[1]; if (bb[2] > b[2]) b[2] = bb[2]; if (bb[3] > b[3]) b[3] = bb[3]; };
+  function initDyn() {
+    provK = new Int32Array(M.NP); kProvs = new Map(); arcK = new Int32Array(M.arcs.length).fill(-1); kArcs = new Map();
+    const push = (m, k, v) => { let l = m.get(k); if (!l) m.set(k, (l = [])); l.push(v); };
+    for (let i = 0; i < M.NP; i++) { const k = keyOf(M.P[i].bb); provK[i] = k; push(kProvs, k, i); }
+    for (let a = 0; a < M.arcs.length; a++) { if (M.ab[a][1] < 0) continue; const k = keyOf(arcBB[a]); arcK[a] = k; push(kArcs, k, a); }
+    // Fläche in Kartenpixeln (für die Größe der Ländernamen)
+    const K = M.W / (2 * Math.PI), mill = (lat) => 1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * lat)), top = mill(78 * Math.PI / 180);
+    for (const P of M.P) { const lat = (Math.atan(Math.exp((top - P.c[1] / K) / 1.25)) - Math.PI / 4) / 0.4; P.apx = P.area * (K / 6371) * (K / 6371) / (Math.cos(lat) * Math.cos(0.8 * lat)); }
+  }
+  function addTo(map, t, k, i) { const m = map[t] || (map[t] = new Map()); let e = m.get(k); if (!e) m.set(k, (e = newE())); bbU(e, M.P[i].bb); for (const r of provRings[i]) if (r.length >= 6) trace(e.p, r); }
+  function fillChunk(k) {
+    const G = H.G;
+    for (const t in fm) fm[t].delete(k); for (const t in om) om[t].delete(k);
+    for (const i of kProvs.get(k)) { const p = G.P[i]; addTo(fm, p.c, k, i); if (p.o !== p.c) addTo(om, p.o, k, i); }
+  }
+  function arcChunk(k) {
+    const G = H.G; let c = null, st = null, pv = null;
+    for (const a of kArcs.get(k)) {
+      const ab = M.ab[a], p = ab[0], q = ab[1]; let e;
+      if (G.P[p].c !== G.P[q].c) e = c || (c = newE()); else if (M.P[p].st !== M.P[q].st) e = st || (st = newE()); else e = pv || (pv = newE());
+      bbU(e, arcBB[a]); arcLine(e.p, M.arcs[a]);
+    }
+    if (c) ctyM.set(k, c); else ctyM.delete(k);
+    if (st) stM.set(k, st); else stM.delete(k);
+    if (pv) pvM.set(k, pv); else pvM.delete(k);
+  }
   function rebuild() {
-    const G = H.G, fm = {}, om = {}, cm = new Map(), pm = new Map();
-    for (let i = 0; i < M.NP; i++) {
-      const p = G.P[i], bb = M.P[i].bb; const f = chunk((fm[p.c] = fm[p.c] || new Map()), bb);
-      for (const r of provRings[i]) if (r.length >= 6) trace(f, r);
-      if (p.o !== p.c) { const o = chunk((om[p.o] = om[p.o] || new Map()), bb); for (const r of provRings[i]) if (r.length >= 6) trace(o, r); }
+    const G = H.G; if (!provK) initDyn();
+    let changed = false;
+    if (!lastC || lastC.length !== M.NP) {
+      lastC = new Array(M.NP); lastO = new Array(M.NP); fm = {}; om = {};
+      for (let i = 0; i < M.NP; i++) { lastC[i] = G.P[i].c; lastO[i] = G.P[i].o; }
+      for (const k of kProvs.keys()) fillChunk(k);
+      for (const k of kArcs.keys()) arcChunk(k);
+      changed = true;
+    } else {
+      const df = new Set(), da = new Set();
+      for (let i = 0; i < M.NP; i++) {
+        const p = G.P[i]; if (p.c === lastC[i] && p.o === lastO[i]) continue;
+        lastC[i] = p.c; lastO[i] = p.o; df.add(provK[i]);
+        for (const [a] of provArcs[i]) if (arcK[a] >= 0) da.add(arcK[a]);
+      }
+      for (const k of df) fillChunk(k);
+      for (const k of da) arcChunk(k);
+      changed = df.size > 0;
     }
-    for (let i = 0; i < M.arcs.length; i++) { const ab = M.ab[i]; if (ab[1] < 0) continue; arcLine(chunk(G.P[ab[0]].c !== G.P[ab[1]].c ? cm : pm, arcBB[i]), M.arcs[i]); }
-    fillCh = {}; occCh = {}; for (const t in fm) fillCh[t] = chList(fm[t]); for (const t in om) occCh[t] = chList(om[t]);
-    ctyCh = chList(cm); provCh = chList(pm);
-    // Ländernamen: größtes zusammenhängendes Gebiet je Staat
-    labels = []; const seen = new Uint8Array(M.NP);
-    const best = {};
-    for (let i = 0; i < M.NP; i++) {
-      if (seen[i]) continue; const tag = G.P[i].c; const q = [i]; seen[i] = 1; let area = 0, sx = 0, sy = 0, x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, n = 0;
-      while (q.length) { const a = q.pop(); const P = M.P[a]; const w = P.area; area += w; sx += P.c[0] * w; sy += P.c[1] * w; n++; if (P.c[0] - P.pr < x0) x0 = P.c[0] - P.pr; if (P.c[0] + P.pr > x1) x1 = P.c[0] + P.pr; if (P.c[1] - P.pr < y0) y0 = P.c[1] - P.pr; if (P.c[1] + P.pr > y1) y1 = P.c[1] + P.pr; for (const nb of P.nb) if (!seen[nb.id] && G.P[nb.id].c === tag && !nb.strait) { seen[nb.id] = 1; q.push(nb.id); } }
-      if (!best[tag] || area > best[tag].area) best[tag] = { tag, area, x: sx / area, y: sy / area, w: x1 - x0, h: y1 - y0 };
+    if (changed || !ctyCh.length) {
+      fillCh = {}; occCh = {};
+      for (const t in fm) if (fm[t].size) fillCh[t] = chList(fm[t]);
+      for (const t in om) if (om[t].size) occCh[t] = chList(om[t]);
+      ctyCh = chList(ctyM); stCh = chList(stM); provCh = chList(pvM);
     }
-    for (const t in best) { const b = best[t], c = G.C[t]; if (!c || !c.on) continue; const name = (c.name || '').toUpperCase(); const fs = Math.min(b.w / (name.length * 0.68), b.h * 0.5) * 0.92; labels.push({ x: b.x, y: b.y, name, fs }); }
+    // andere Kartenmodi: Flächen nach Farbe gruppiert (wird täglich aufgefrischt)
+    if (MV.mode !== 'pol' && (changed || builtMode !== MV.mode || modeDay !== Math.floor(G.hour / 24))) {
+      modeDay = Math.floor(G.hour / 24);
+      const byCol = new Map();
+      for (let i = 0; i < M.NP; i++) { const cl = provColor(i); let m = byCol.get(cl); if (!m) byCol.set(cl, (m = new Map())); let e = m.get(provK[i]); if (!e) m.set(provK[i], (e = newE())); bbU(e, M.P[i].bb); for (const r of provRings[i]) if (r.length >= 6) trace(e.p, r); }
+      modeCh = [...byCol].map(([cl, m]) => ({ cl, ch: chList(m) }));
+    }
+    if (changed || labelV < 0) { computeLabels(); labelV = 1; }
     builtMode = MV.mode; H.rt.mapDirty = false;
+  }
+  // ---------- Ländernamen: entlang der Hauptachse des Landes gebogen, Größe nach Fläche ----------
+  const LFONT = (px) => '600 ' + px.toFixed(1) + 'px Bahnschrift, "DIN Condensed", "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif';
+  function computeLabels() {
+    const G = H.G; labels = [];
+    // zusammenhängende Gebiete je Land; beschriftet wird das Kernland (mit Hauptstadt) und jedes noch größere Gebiet (z. B. Kolonien)
+    const seen = new Uint8Array(M.NP), comps = {};
+    for (let i = 0; i < M.NP; i++) {
+      if (seen[i]) continue; const tag = G.P[i].c; const q = [i], cells = []; seen[i] = 1; let area = 0, cap = false;
+      const cp = G.C[tag] ? G.C[tag].cap : -1;
+      while (q.length) { const a = q.pop(); cells.push(a); area += M.P[a].apx; if (a === cp) cap = true; for (const nb of M.P[a].nb) if (!seen[nb.id] && G.P[nb.id].c === tag && !nb.strait) { seen[nb.id] = 1; q.push(nb.id); } }
+      (comps[tag] = comps[tag] || []).push({ area, cells, cap });
+    }
+    for (const t in comps) {
+      const c = G.C[t]; if (!c || !c.on) continue;
+      const list = comps[t].sort((a, b) => b.area - a.area);
+      const home = list.find((x) => x.cap) || list[0];
+      const pick = [home];
+      for (const x of list) if (x !== home && x.area > home.area * 1.2 && x.area > list[0].area * 0.3 && pick.length < 3) pick.push(x);
+      const nm = (c.name || '').toUpperCase();
+      let hf = 0;
+      for (const x of pick) { const L = makeLabel(x.cells, x.area, nm); if (!L) continue; if (x === home) hf = L.fs; else if (hf) L.fs = Math.min(L.fs, hf * 1.7); labels.push(L); }
+    }
+    labels.sort((a, b) => b.area - a.area);
+  }
+  MV.labelInfo = () => labels.map((L) => ({ n: L.name, fs: Math.round(L.fs), total: Math.round(L.total), lines: L.lines, cx: Math.round(L.cx), cy: Math.round(L.cy) }));
+  function makeLabel(cells, area, name) {
+    if (!name) return null;
+    let sw = 0, mx = 0, my = 0;
+    for (const i of cells) { const P = M.P[i], w = P.apx; sw += w; mx += P.c[0] * w; my += P.c[1] * w; }
+    mx /= sw; my /= sw;
+    let sxx = 0, syy = 0, sxy = 0;
+    for (const i of cells) { const P = M.P[i], w = P.apx, dx = P.c[0] - mx, dy = P.c[1] - my; sxx += w * dx * dx; syy += w * dy * dy; sxy += w * dx * dy; }
+    let th = 0.5 * Math.atan2(2 * sxy, sxx - syy);
+    // fast runde Länder: waagerecht beschriften
+    const ev = Math.sqrt((sxx - syy) * (sxx - syy) + 4 * sxy * sxy) / Math.max(1e-9, sxx + syy);
+    if (ev < 0.25) th *= ev / 0.25;
+    th = U.clamp(th, -1.15, 1.15);
+    const ux = Math.cos(th), uy = Math.sin(th);
+    // gewichtete Ausgleichsparabel v(t) in Achsenkoordinaten
+    let tmin = 1e9, tmax = -1e9; const S = [0, 0, 0, 0, 0], T = [0, 0, 0]; let rr2 = 0;
+    for (const i of cells) {
+      const P = M.P[i], w = P.apx, dx = P.c[0] - mx, dy = P.c[1] - my, t = dx * ux + dy * uy, v = -dx * uy + dy * ux, r = Math.sqrt(P.apx) * 0.55;
+      if (t - r < tmin) tmin = t - r; if (t + r > tmax) tmax = t + r; rr2 += w * r;
+      let tp = 1; for (let k = 0; k < 5; k++) { S[k] += w * tp; if (k < 3) T[k] += w * tp * v; tp *= t; }
+    }
+    rr2 /= sw;
+    const A = [[S[4], S[3], S[2]], [S[3], S[2], S[1]], [S[2], S[1], S[0]]], B = [T[2], T[1], T[0]];
+    const det = (m) => m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1]) - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0]) + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]);
+    const D0 = det(A); let qa = 0, qb = 0, qc = 0;
+    if (Math.abs(D0) > 1e-12) { const col = (k) => A.map((row, r) => row.map((x, j) => (j === k ? B[r] : x))); qa = det(col(0)) / D0; qb = det(col(1)) / D0; qc = det(col(2)) / D0; }
+    const span = tmax - tmin, tc = (tmin + tmax) / 2;
+    // Biegung begrenzen
+    const lim = span * 0.1 / Math.max(1, (span / 2) * (span / 2)); qa = U.clamp(qa, -lim, lim);
+    const fv = (t) => qa * t * t + qb * t + qc;
+    let vv = 0; for (const i of cells) { const P = M.P[i], dx = P.c[0] - mx, dy = P.c[1] - my, t = dx * ux + dy * uy, v = -dx * uy + dy * ux; vv += P.apx * (v - fv(t)) * (v - fv(t)); }
+    const thick = Math.sqrt(vv / sw) * 3.46 + rr2 * 1.4;
+    // Kurve als Punktfolge mit Bogenlänge
+    const N = 48, pts = new Float32Array((N + 1) * 2), len = new Float32Array(N + 1);
+    const t0 = tc - span * 0.5, t1 = tc + span * 0.5;
+    for (let k = 0; k <= N; k++) { const t = t0 + (t1 - t0) * k / N, v = fv(t); pts[k * 2] = mx + t * ux - v * uy; pts[k * 2 + 1] = my + t * uy + v * ux; if (k) len[k] = len[k - 1] + Math.hypot(pts[k * 2] - pts[k * 2 - 2], pts[k * 2 + 1] - pts[k * 2 - 1]); }
+    const total = len[N];
+    // Schriftgröße: nach Fläche, begrenzt durch Länge und Breite des Landes
+    ctx.font = LFONT(100);
+    const meas = (str) => { let w = 0; for (const ch of str) w += ctx.measureText(ch).width / 100 + 0.1; return w - 0.1; };
+    const avail = total * 0.8, szA = 0.19 * Math.sqrt(area);
+    let lines = [name], fs = Math.min(szA, avail / meas(name), thick * 0.62);
+    const sp = name.indexOf(' ');
+    if (sp > 0 && fs < szA * 0.85) {
+      let bi = sp, bd = 1e9; for (let k = 0; k < name.length; k++) if (name[k] === ' ' && Math.abs(k - name.length / 2) < bd) { bd = Math.abs(k - name.length / 2); bi = k; }
+      const l2 = [name.slice(0, bi), name.slice(bi + 1)];
+      const fs2 = Math.min(szA, avail / Math.max(meas(l2[0]), meas(l2[1])), thick * 0.3);
+      if (fs2 > fs * 1.12) { lines = l2; fs = fs2; }
+    }
+    if (!(fs > 0)) return null;
+    const lw = lines.map((l) => [...l].map((ch) => ctx.measureText(ch).width / 100));
+    return { area, name, lines, lw, fs, pts, len, total, cx: mx, cy: my };
+  }
+  // Punkt und Richtung auf der Kurve bei Bogenlänge s
+  function curveAt(L, s) {
+    const len = L.len, N = len.length - 1; s = U.clamp(s, 0, L.total);
+    let lo = 0, hi = N; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (len[m] < s) lo = m; else hi = m; }
+    const f = (s - len[lo]) / Math.max(1e-6, len[hi] - len[lo]), p = L.pts;
+    const x = p[lo * 2] + (p[hi * 2] - p[lo * 2]) * f, y = p[lo * 2 + 1] + (p[hi * 2 + 1] - p[lo * 2 + 1]) * f;
+    return [x, y, Math.atan2(p[hi * 2 + 1] - p[lo * 2 + 1], p[hi * 2] - p[lo * 2])];
+  }
+  function drawLabels(z) {
+    const al = U.clamp((1.5 - z) / 0.5, 0, 1) * 0.66; if (al <= 0.01) return;
+    const placed = []; const hitTest = (x, y, r) => { for (const q of placed) if ((q[0] - x) * (q[0] - x) + (q[1] - y) * (q[1] - y) < (q[2] + r) * (q[2] + r)) return true; return false; };
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+    for (const L of labels) {
+      const fsW = Math.min(L.fs, 62 / z), px = fsW * z; if (px < 9) continue;
+      const cx = sX(L.cx), cy = sY(L.cy), ext = L.total * z / 2 + 40; if (cx < -ext || cx > W + ext || cy < -ext || cy > Hh + ext) continue;
+      // Zeichenpositionen bestimmen
+      const glyphs = [], nl = L.lines.length;
+      for (let li = 0; li < nl; li++) {
+        const ws = L.lw[li].map((w) => w * fsW), gap = 0.1 * fsW; let tw = -gap; for (const w of ws) tw += w + gap;
+        let s = L.total / 2 - tw / 2; const off = nl === 1 ? 0 : (li === 0 ? -0.56 : 0.56) * fsW;
+        const str = [...L.lines[li]];
+        for (let k = 0; k < str.length; k++) {
+          const c = curveAt(L, s + ws[k] / 2); s += ws[k] + gap;
+          const x = c[0] - Math.sin(c[2]) * off, y = c[1] + Math.cos(c[2]) * off;
+          glyphs.push([sX(x), sY(y), c[2], str[k]]);
+        }
+      }
+      const r = px * 0.42; let hit = false;
+      for (const g of glyphs) if (g[3] !== ' ' && hitTest(g[0], g[1], r)) { hit = true; break; }
+      if (hit) continue;
+      for (const g of glyphs) if (g[3] !== ' ') placed.push([g[0], g[1], r]);
+      ctx.font = LFONT(px); ctx.lineWidth = Math.max(2, px * 0.12);
+      ctx.strokeStyle = 'rgba(0,0,0,' + (al * 0.4).toFixed(3) + ')'; ctx.fillStyle = 'rgba(255,248,236,' + al.toFixed(3) + ')';
+      for (const g of glyphs) {
+        if (g[3] === ' ') continue;
+        const co = Math.cos(g[2]), si = Math.sin(g[2]);
+        ctx.setTransform(dpr * co, dpr * si, -dpr * si, dpr * co, dpr * g[0], dpr * g[1]);
+        ctx.strokeText(g[3], 0, 0); ctx.fillText(g[3], 0, 0);
+      }
+    }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   }
   function provColor(i) {
     const G = H.G, p = G.P[i], P = M.P[i], me = G.player;
@@ -154,10 +321,12 @@
       for (const t in occCh) { const p = hatch(t); try { p.setTransform(new DOMMatrix().scaleSelf(1 / z)); } catch (e) { /* ältere Browser */ } g.fillStyle = p; drawCh(g, occCh[t], true, v); }
       for (const t in terrCh) { g.fillStyle = TERRTINT[t]; drawCh(g, terrCh[t], true, v); }
     } else {
-      for (let i = 0; i < M.NP; i++) { const b = M.P[i].bb; if (b[2] < x0 || b[0] > x1 || b[3] < y0 || b[1] > y1) continue; g.fillStyle = provColor(i); g.fill(provPath[i], 'evenodd'); }
+      for (const e of modeCh) { g.fillStyle = e.cl; drawCh(g, e.ch, true, v); }
     }
     // Grenzen
-    if (z > 0.11) { g.strokeStyle = 'rgba(0,0,0,' + Math.min(0.26, 0.1 + z * 0.12).toFixed(2) + ')'; g.lineWidth = 1 / z; drawCh(g, provCh, false, vs); }
+    // Provinzgrenzen nur aus der Nähe, Regionsgrenzen ab mittlerem Zoom, Landesgrenzen immer
+    if (z > 0.55) { g.strokeStyle = 'rgba(0,0,0,' + Math.min(0.2, (z - 0.55) * 0.3).toFixed(3) + ')'; g.lineWidth = 0.8 / z; drawCh(g, provCh, false, vs); }
+    if (z > 0.12) { g.strokeStyle = 'rgba(0,0,0,' + Math.min(0.42, 0.12 + z * 0.22).toFixed(2) + ')'; g.lineWidth = Math.min(1.6, 0.9 + z * 0.4) / z; drawCh(g, stCh, false, vs); }
     g.strokeStyle = 'rgba(18,14,10,.9)'; g.lineWidth = Math.min(2.6, 1.3 + z * 0.9) / z; drawCh(g, ctyCh, false, vs);
     g.strokeStyle = 'rgba(16,30,42,.75)'; g.lineWidth = 1.1 / z; drawCh(g, coastCh, false, vs); drawCh(g, lakeCh, false, vs);
   }
@@ -166,7 +335,7 @@
     if (!cv || !H.G) return;
     const G = H.G, rt = H.rt, c = MV.cam, z = c.z;
     // Besitzwechsel höchstens viermal pro Sekunde einarbeiten
-    if (builtMode !== MV.mode || (rt.mapDirty && now - lastBuild > 250)) { rebuild(); lastBuild = now; bOk = false; MV.dirty = true; }
+    if (builtMode !== MV.mode || ((rt.mapDirty || (MV.mode !== 'pol' && Math.floor(G.hour / 24) !== modeDay)) && now - lastBuild > 250)) { rebuild(); lastBuild = now; bOk = false; MV.dirty = true; }
     const anim = !UI.paused || MV.fx.length > 0;
     if (!MV.dirty && !anim) return;
     MV.dirty = false;
@@ -200,35 +369,33 @@
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     const me = G.player, obs = !!G.opts.observer;
     // Ländernamen
-    if ((MV.mode === 'pol' || MV.mode === 'dip') && z < 1.5) {
-      const al = U.clamp((1.5 - z) / 0.5, 0, 1) * 0.62, LS = 'letterSpacing' in ctx; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      for (const l of labels) {
-        const fs = Math.min(64, l.fs * z); if (fs < 9) continue; const x = sX(l.x), y = sY(l.y); if (x < -200 || x > W + 200 || y < -50 || y > Hh + 50) continue;
-        ctx.font = '600 ' + fs.toFixed(1) + 'px Bahnschrift, "DIN Condensed", "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif';
-        if (LS) ctx.letterSpacing = (fs * 0.09).toFixed(1) + 'px';
-        ctx.lineWidth = Math.max(2, fs * 0.12); ctx.strokeStyle = 'rgba(0,0,0,' + (al * 0.42).toFixed(3) + ')'; ctx.strokeText(l.name, x, y);
-        ctx.fillStyle = 'rgba(255,248,236,' + al.toFixed(3) + ')'; ctx.fillText(l.name, x, y);
-      }
-      if (LS) ctx.letterSpacing = '0px';
-    }
+    if ((MV.mode === 'pol' || MV.mode === 'dip') && z < 1.5) drawLabels(z);
     // Seezonennamen
     if (z > 0.3) { ctx.font = 'italic 11px Georgia, serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = 'rgba(190,215,232,.42)'; for (const s of M.SZ) { const x = sX(s.c[0]), y = sY(s.c[1]); if (x < -80 || x > W + 80 || y < -20 || y > Hh + 20) continue; ctx.fillText(s.name, x, y + 22); } }
     // Winzige Provinzen als Marker
     for (const i of tinyList) { const P = M.P[i], x = sX(P.s[0]), y = sY(P.s[1]); if (x < 0 || x > W || y < 0 || y > Hh || z < 0.2) continue; ctx.fillStyle = col(G.P[i].c).fill; ctx.strokeStyle = '#111'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.rect(x - 4.5, y - 4.5, 9, 9); ctx.fill(); ctx.stroke(); }
-    // Städte
-    ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+    // Provinzen im Bild (für Einheiten)
     const inView = [];
-    for (let i = 0; i < M.NP; i++) {
-      const P = M.P[i]; if (P.c[0] < x0 - 60 || P.c[0] > x1 + 60 || P.c[1] < y0 - 60 || P.c[1] > y1 + 60) continue;
-      inView.push(i);
-      const cap = G.C[G.P[i].o] && G.C[G.P[i].o].cap === i && G.C[G.P[i].o].on;
-      const need = cap || P.vp >= 20 ? 0.3 : P.vp >= 8 ? 0.55 : P.vp >= 4 ? 0.9 : 1.45;
-      if (z < need) continue;
-      const x = sX(P.s[0]), y = sY(P.s[1]);
-      ctx.fillStyle = cap ? '#fff3c4' : '#f4f1ea'; ctx.strokeStyle = '#161616'; ctx.lineWidth = 1.3;
-      if (cap) { ctx.beginPath(); for (let k = 0; k < 10; k++) { const a = -Math.PI / 2 + k * Math.PI / 5, r = k % 2 ? 2.4 : 5.6; ctx.lineTo(x + Math.cos(a) * r, y + Math.sin(a) * r); } ctx.closePath(); ctx.fill(); ctx.stroke(); }
-      else { ctx.beginPath(); ctx.arc(x, y, P.vp >= 10 ? 3.2 : 2.3, 0, 7); ctx.fill(); ctx.stroke(); }
-      if (z >= need * 1.25) { ctx.font = (cap ? '700 ' : '600 ') + (P.vp >= 10 || cap ? 12 : 11) + 'px system-ui, sans-serif'; ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(10,12,16,.8)'; ctx.strokeText(P.name, x + 7, y + 0.5); ctx.fillStyle = '#f7f3ea'; ctx.fillText(P.name, x + 7, y + 0.5); }
+    for (let i = 0; i < M.NP; i++) { const P = M.P[i]; if (P.c[0] < x0 - 60 || P.c[0] > x1 + 60 || P.c[1] < y0 - 60 || P.c[1] > y1 + 60) continue; inView.push(i); }
+    // Häfen und Versorgungszentren (kleine eckige Symbole)
+    if (z >= 0.95) {
+      const sz = z >= 1.6 ? 13 : 11;
+      for (const i of inView) {
+        const p = G.P[i]; if (!p.port && !p.hub) continue; if (!obs && !rt.vis[i] && p.o !== me) continue;
+        const P = M.P[i]; let x = sX(P.s[0]) - sz - 7, y = sY(P.s[1]) - sz / 2;
+        if (p.hub) { drawBadge(x, y, sz, 'hub', p.c); x -= sz + 2; }
+        if (p.port) drawBadge(x, y, sz, 'port', p.c, p.port);
+      }
+    }
+    // Städte: nur echte Orte, wichtige zuerst; Namen überlappen sich nicht
+    ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+    const taken = [];
+    const free = (x, y, w, h) => { for (const r of taken) if (x < r[0] + r[2] && x + w > r[0] && y < r[1] + r[3] && y + h > r[1]) return false; return true; };
+    for (const t in G.C) { const c = G.C[t]; if (!c.on || c.cap === undefined || c.cap < 0) continue; const P = M.P[c.cap]; if (P.s[0] < x0 - 40 || P.s[0] > x1 + 40 || P.s[1] < y0 - 40 || P.s[1] > y1 + 40) continue; cityMark(c.cap, true, z, free, taken); }
+    for (const i of cityOrd) {
+      const P = M.P[i]; if (P.s[0] < x0 - 40 || P.s[0] > x1 + 40 || P.s[1] < y0 - 40 || P.s[1] > y1 + 40) continue;
+      const o = G.C[G.P[i].o]; if (o && o.on && o.cap === i) continue;
+      cityMark(i, false, z, free, taken);
     }
     drawUnits(now, inView, me, obs, z);
     const labs = drawPlanArrows(z);
@@ -362,6 +529,45 @@
   }
   function rr(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.arcTo(x + w, y, x + w, y + r, r); ctx.lineTo(x + w, y + h - r); ctx.arcTo(x + w, y + h, x + w - r, y + h, r); ctx.lineTo(x + r, y + h); ctx.arcTo(x, y + h, x, y + h - r, r); ctx.lineTo(x, y + r); ctx.arcTo(x, y, x + r, y, r); ctx.closePath(); }
 
+  // Städte nach Bedeutung sortiert (Füllprovinzen ohne Stadt bekommen keinen Punkt)
+  let cityOrd = [];
+  function cityMark(i, cap, z, free, taken) {
+    const P = M.P[i];
+    const need = cap || P.vp >= 20 ? 0.3 : P.vp >= 8 ? 0.55 : P.vp >= 4 ? 0.85 : P.vp >= 1 ? 1.25 : 1.9;
+    if (z < need) return;
+    const x = sX(P.s[0]), y = sY(P.s[1]);
+    const big = cap || P.vp >= 10;
+    if (!free(x - 5, y - 5, 10, 10)) return;
+    ctx.fillStyle = cap ? '#fff3c4' : '#f4f1ea'; ctx.strokeStyle = '#161616'; ctx.lineWidth = 1.3;
+    if (cap) { ctx.beginPath(); for (let k = 0; k < 10; k++) { const a = -Math.PI / 2 + k * Math.PI / 5, r = k % 2 ? 2.4 : 5.6; ctx.lineTo(x + Math.cos(a) * r, y + Math.sin(a) * r); } ctx.closePath(); ctx.fill(); ctx.stroke(); }
+    else { ctx.beginPath(); ctx.arc(x, y, P.vp >= 10 ? 3.2 : P.vp >= 1 ? 2.4 : 1.9, 0, 7); ctx.fill(); ctx.stroke(); }
+    taken.push([x - 5, y - 5, 10, 10]);
+    if (z < need * 1.25) return;
+    ctx.font = (cap ? '700 ' : '600 ') + (big ? 12 : 11) + 'px system-ui, sans-serif';
+    const w = ctx.measureText(P.name).width + 4, h = big ? 15 : 13;
+    if (!free(x + 6, y - h / 2, w, h)) return;
+    taken.push([x + 6, y - h / 2, w, h]);
+    ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(10,12,16,.8)'; ctx.strokeText(P.name, x + 7, y + 0.5); ctx.fillStyle = '#f7f3ea'; ctx.fillText(P.name, x + 7, y + 0.5);
+  }
+  // eckige Symbole: Hafen (Anker), Versorgungszentrum (Kiste), Flotte
+  function glyph(kind, x, y, s) {
+    ctx.beginPath();
+    if (kind === 'port' || kind === 'fleet') {
+      const cx = x + s / 2; ctx.arc(cx, y + s * 0.24, s * 0.09, 0, 7); ctx.moveTo(cx, y + s * 0.33); ctx.lineTo(cx, y + s * 0.82);
+      ctx.moveTo(cx - s * 0.18, y + s * 0.45); ctx.lineTo(cx + s * 0.18, y + s * 0.45);
+      ctx.moveTo(x + s * 0.2, y + s * 0.58); ctx.quadraticCurveTo(x + s * 0.22, y + s * 0.82, cx, y + s * 0.82); ctx.quadraticCurveTo(x + s * 0.78, y + s * 0.82, x + s * 0.8, y + s * 0.58);
+    } else {
+      ctx.rect(x + s * 0.22, y + s * 0.3, s * 0.56, s * 0.46); ctx.moveTo(x + s * 0.22, y + s * 0.3); ctx.lineTo(x + s * 0.5, y + s * 0.18); ctx.lineTo(x + s * 0.78, y + s * 0.3);
+      ctx.moveTo(x + s * 0.5, y + s * 0.3); ctx.lineTo(x + s * 0.5, y + s * 0.76);
+    }
+    ctx.stroke();
+  }
+  function drawBadge(x, y, s, kind, tag, lvl) {
+    ctx.fillStyle = 'rgba(16,22,30,.9)'; ctx.fillRect(x, y, s, s);
+    ctx.strokeStyle = tag ? col(tag).lite : '#9fc6e8'; ctx.lineWidth = 1; ctx.strokeRect(x + 0.5, y + 0.5, s - 1, s - 1);
+    ctx.strokeStyle = kind === 'hub' ? '#f0d48a' : '#cfe6f8'; ctx.lineWidth = 1.2; glyph(kind, x, y, s);
+    if (lvl > 1) { ctx.fillStyle = '#cfe6f8'; for (let k = 0; k < lvl; k++) ctx.fillRect(x + 2 + k * 3, y + s - 2.5, 2, 1.5); }
+  }
   function drawUnits(now, inView, me, obs, z) {
     const G = H.G, rt = H.rt, NP = M.NP;
     MV.counters.length = 0; MV.fmarks.length = 0; MV.bmarks.length = 0;
@@ -375,16 +581,30 @@
     const cw = 46 * s, ch = 25 * s;
     const pips = z < 0.42;
     const pulse = 0.5 + 0.5 * Math.sin(now / 220);
-    for (const i of inView) {
-      const l = rt.at[i]; if (!l.length) continue;
-      if (!obs && !rt.vis[i]) continue;
-      const P = M.P[i]; const bx = sX(P.c[0]), by = sY(P.c[1]);
+    // Herausgezoomt werden die Divisionen je Region (und Kontrolleur) gebündelt, damit sich die Marker nicht überdecken
+    const agg = z < 1.5;
+    const stacks = [];
+    if (agg) {
+      const by = new Map();
+      for (const i of inView) {
+        const l = rt.at[i]; if (!l.length) continue; if (!obs && !rt.vis[i]) continue;
+        const key = M.P[i].st + '|' + G.P[i].c; let e = by.get(key);
+        if (!e) by.set(key, (e = { x: 0, y: 0, n: 0, ids: [], i, best: 0 }));
+        const P = M.P[i]; e.x += P.c[0] * l.length; e.y += P.c[1] * l.length; e.n += l.length; for (const id of l) e.ids.push(id);
+        if (l.length > e.best) { e.best = l.length; e.i = i; }
+      }
+      for (const e of by.values()) stacks.push({ i: e.i, x: e.x / e.n, y: e.y / e.n, ids: e.ids });
+    } else for (const i of inView) { const l = rt.at[i]; if (!l.length) continue; if (!obs && !rt.vis[i]) continue; stacks.push({ i, x: M.P[i].c[0], y: M.P[i].c[1], ids: l }); }
+    for (const st of stacks) {
+      const i = st.i, l = st.ids;
+      const bx = sX(st.x), by = sY(st.y);
       const groups = new Map();
       for (let k = 0; k < l.length; k++) {
-        const u = G.U[l[k]]; const mv = u.path.length ? u.path[0] : -1; const key = u.o + '|' + mv;
+        const u = G.U[l[k]]; const mv = !agg && u.path.length ? u.path[0] : -1; const key = u.o + '|' + mv;
         let g = groups.get(key); if (!g) { g = { o: u.o, n: 0, org: 0, str: 0, ids: [], mv, t: 0, atk: false, pz: 0, mot: 0, sel: false, ret: false }; groups.set(key, g); }
         g.n++; g.org += u.org; g.str += u.str; g.ids.push(u.id);
         if (mv >= 0) { g.t = Math.max(g.t, u.need > 0 ? Math.min(1, u.mp / u.need) : 0); if (u.atk >= 0) g.atk = true; if (u.ret) g.ret = true; }
+        else if (agg && u.atk >= 0) g.atk = true;
         const st = H.Mi.stats(u); if (st.pz > 0.3) g.pz++; else if (st.fuel > 0) g.mot++;
         if (sel.has(u.id)) g.sel = true;
       }
@@ -442,17 +662,19 @@
       if (!seen || z < 0.22) continue;
       let k = 0; const tags = Object.keys(by).sort((a, b) => rank(a, me) - rank(b, me));
       for (const t of tags) {
-        const g = by[t]; const w2 = 44, h2 = 18; const X = Math.round(x - w2 / 2), Y = Math.round(y - h2 / 2 - k * (h2 + 3)); k++;
+        const g = by[t]; const w2 = 50, h2 = 18; const X = Math.round(x - w2 / 2), Y = Math.round(y - h2 / 2 - k * (h2 + 3)); k++;
         const enemy = H.Dp.atWar(me, t), own = t === me; const selF = g.f.some((f) => f.id === UI.fleet);
-        rr(X, Y, w2, h2, 9); ctx.fillStyle = col(t).dark; ctx.fill(); ctx.lineWidth = selF ? 2.4 : 1.4; ctx.strokeStyle = selF ? '#ffd76a' : enemy ? '#ef6258' : own ? '#f6f3ea' : '#6f8fb0'; ctx.stroke();
-        ctx.drawImage(UI.flagCanvas(t).cv, X + 5, Y + 4, 15, 10);
+        rr(X, Y, w2, h2, 2.5); ctx.fillStyle = col(t).dark; ctx.fill(); ctx.lineWidth = selF ? 2.4 : 1.4; ctx.strokeStyle = selF ? '#ffd76a' : enemy ? '#ef6258' : own ? '#f6f3ea' : '#6f8fb0'; ctx.stroke();
+        ctx.drawImage(UI.flagCanvas(t).cv, X + 4, Y + 4, 15, 10);
+        ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.2;
+        if (g.n) glyph('fleet', X + 20, Y + 2, 14); else { ctx.beginPath(); ctx.moveTo(X + 22, Y + 13); ctx.lineTo(X + 27, Y + 5); ctx.lineTo(X + 32, Y + 13); ctx.closePath(); ctx.stroke(); }
         ctx.fillStyle = '#fff'; ctx.font = '700 11px system-ui, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText(g.n ? '⚓' + g.n : '▲' + g.tr, X + 32, Y + h2 / 2 + 0.5);
+        ctx.fillText(g.n || g.tr, X + 42, Y + h2 / 2 + 0.5);
         if (g.f.length) MV.fmarks.push({ x: X, y: Y, w: w2, h: h2, o: t, ids: g.f.map((f) => f.id) });
       }
     }
     // Eigene Flotten im Hafen
-    if (z > 0.35) for (const f of G.F) { if (f.o !== me || !H.N.inPort(f)) continue; const P = M.P[f.base]; const x = sX(P.s[0]) - 16, y = sY(P.s[1]) + 9; if (x < -30 || x > W + 30 || y < -30 || y > Hh + 30) continue; const selF = f.id === UI.fleet; rr(x - 11, y - 8, 30, 16, 8); ctx.fillStyle = 'rgba(20,34,48,.92)'; ctx.fill(); ctx.strokeStyle = selF ? '#ffd76a' : '#9fc6e8'; ctx.lineWidth = selF ? 2.2 : 1.2; ctx.stroke(); ctx.fillStyle = '#dcecf8'; ctx.font = '700 10px system-ui'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('⚓' + f.ships.length, x + 4, y + 0.5); MV.fmarks.push({ x: x - 11, y: y - 8, w: 30, h: 16, o: me, ids: [f.id] }); }
+    if (z > 0.35) for (const f of G.F) { if (f.o !== me || !H.N.inPort(f)) continue; const P = M.P[f.base]; const x = sX(P.s[0]) - 16, y = sY(P.s[1]) + 9; if (x < -30 || x > W + 30 || y < -30 || y > Hh + 30) continue; const selF = f.id === UI.fleet; rr(x - 11, y - 8, 32, 16, 2); ctx.fillStyle = 'rgba(20,34,48,.92)'; ctx.fill(); ctx.strokeStyle = selF ? '#ffd76a' : '#9fc6e8'; ctx.lineWidth = selF ? 2.2 : 1.2; ctx.stroke(); ctx.strokeStyle = '#dcecf8'; ctx.lineWidth = 1.1; glyph('fleet', x - 10, y - 7, 14); ctx.fillStyle = '#dcecf8'; ctx.font = '700 10px system-ui'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(f.ships.length, x + 12, y + 0.5); MV.fmarks.push({ x: x - 11, y: y - 8, w: 32, h: 16, o: me, ids: [f.id] }); }
     // Gefechte
     for (const key in G.battles) {
       const b = G.battles[key]; if (!obs && !rt.vis[b.p]) continue;

@@ -1,0 +1,271 @@
+name	lon	lat	size	country
+Budapest	19.04	47.50	3	Hungary
+Debrecen	21.63	47.53	2	Hungary
+Szeged	20.15	46.25	2	Hungary
+Miskolc	20.78	48.10	2	Hungary
+Pécs	18.23	46.07	2	Hungary
+Győr	17.65	47.69	2	Hungary
+Kecskemét	19.69	46.91	2	Hungary
+Szombathely	16.62	47.23	2	Hungary
+Székesfehérvár	18.41	47.19	1	Hungary
+Nyíregyháza	21.72	47.96	1	Hungary
+Szolnok	20.20	47.18	1	Hungary
+Sopron	16.59	47.68	1	Hungary
+Eger	20.38	47.90	1	Hungary
+Esztergom	18.74	47.79	1	Hungary
+Kaposvár	17.80	46.36	1	Hungary
+Szekszárd	18.71	46.35	1	Hungary
+Baja	18.95	46.18	1	Hungary
+Hódmezővásárhely	20.32	46.42	1	Hungary
+Szentes	20.26	46.65	1	Hungary
+Békéscsaba	21.09	46.68	1	Hungary
+Gyula	21.29	46.65	1	Hungary
+Veszprém	17.91	47.09	1	Hungary
+Keszthely	17.25	46.77	1	Hungary
+Nagykanizsa	17.00	46.45	1	Hungary
+Zalaegerszeg	16.84	46.84	1	Hungary
+Tatabánya	18.40	47.58	1	Hungary
+Mohács	18.68	45.99	1	Hungary
+Salgótarján	19.80	48.10	1	Hungary
+Gödöllő	19.36	47.60	1	Hungary
+Dunapentele	18.94	46.96	1	Hungary
+Kiskunfélegyháza	19.85	46.72	1	Hungary
+Mezőkövesd	20.57	47.80	1	Hungary
+Sátoraljaújhely	21.66	48.40	1	Hungary
+Mosonmagyaróvár	17.27	47.87	1	Hungary
+Pápa	17.47	47.33	1	Hungary
+Cegléd	19.80	47.17	1	Hungary
+Hajdúböszörmény	21.50	47.67	1	Hungary
+Kiskunhalas	19.49	46.43	1	Hungary
+Ózd	20.29	48.22	1	Hungary
+Siófok	18.05	46.91	1	Hungary
+Paks	18.85	46.63	1	Hungary
+Sárospatak	21.42	48.32	1	Hungary
+Makó	20.48	46.22	1	Hungary
+Chişinău	28.83	47.01	2	Moldova
+Bălți	27.92	47.76	1	Moldova
+Cahul	28.20	45.91	1	Moldova
+Soroca	28.30	48.16	1	Moldova
+Orhei	28.82	47.38	1	Moldova
+Bender	29.47	46.83	1	Moldova
+Tiraspol	29.65	46.85	1	Moldova
+Cernăuți	25.94	48.29	2	Ukraine
+Chotin	26.50	48.51	1	Ukraine
+Akkerman	30.36	46.20	1	Ukraine
+Reni	28.27	45.46	1	Ukraine
+Ismail	28.84	45.35	1	Ukraine
+Bukarest	26.10	44.43	3	Romania
+Cluj	23.59	46.77	2	Romania
+Timișoara	21.23	45.75	2	Romania
+Iași	27.58	47.16	2	Romania
+Konstanza	28.64	44.18	2	Romania
+Brașov	25.60	45.65	2	Romania
+Sibiu	24.15	45.80	1	Romania
+Oradea	21.93	47.05	2	Romania
+Galați	28.05	45.44	2	Romania
+Brăila	27.98	45.27	2	Romania
+Craiova	23.80	44.32	2	Romania
+Ploiești	26.02	44.94	2	Romania
+Arad	21.31	46.18	2	Romania
+Suceava	26.25	47.65	1	Romania
+Botoșani	26.67	47.75	1	Romania
+Bacău	26.91	46.57	1	Romania
+Piatra Neamț	26.37	46.93	1	Romania
+Roman	26.93	46.92	1	Romania
+Focșani	27.18	45.70	1	Romania
+Râmnicu Vâlcea	24.37	45.10	1	Romania
+Neumarkt	24.56	46.55	1	Romania
+Satu Mare	22.88	47.79	1	Romania
+Baia Mare	23.58	47.66	1	Romania
+Bistritz	24.50	47.13	1	Romania
+Deva	22.91	45.88	1	Romania
+Hunedoara	22.88	45.75	1	Romania
+Karlsburg	23.57	46.07	1	Romania
+Reschitza	21.89	45.30	1	Romania
+Lugosch	21.91	45.69	1	Romania
+Drobeta-Turnu Severin	22.64	44.63	1	Romania
+Pitești	24.87	44.86	1	Romania
+Târgoviște	25.45	44.93	1	Romania
+Buzău	26.82	45.15	1	Romania
+Slatina	24.36	44.43	1	Romania
+Giurgiu	25.97	43.90	1	Romania
+Călărași	27.33	44.20	1	Romania
+Tulcea	28.80	45.18	1	Romania
+Medgidia	28.27	44.25	1	Romania
+Mangalia	28.58	43.81	1	Romania
+Sfântu Gheorghe	25.79	45.87	1	Romania
+Csíkszereda	25.80	46.36	1	Romania
+Odorheiu	25.30	46.30	1	Romania
+Sighet	23.92	47.93	1	Romania
+Turda	23.79	46.57	1	Romania
+Broos	23.27	45.84	1	Romania
+Caransebeș	22.22	45.41	1	Romania
+Orsova	22.40	44.69	1	Romania
+Tecuci	27.43	45.85	1	Romania
+Fogarasch	24.97	45.84	1	Romania
+Schäßburg	24.79	46.22	1	Romania
+Dorohoi	26.40	47.96	1	Romania
+Vatra Dornei	25.36	47.35	1	Romania
+Câmpulung	25.55	47.53	1	Romania
+Slobozia	27.37	44.56	1	Romania
+Beograd	20.46	44.80	3	Serbia
+Novi Sad	19.85	45.25	2	Serbia
+Niš	21.90	43.32	1	Serbia
+Subotica	19.67	46.10	2	Serbia
+Kragujevac	20.92	44.01	1	Serbia
+Zemun	20.41	44.84	1	Serbia
+Pančevo	20.65	44.87	1	Serbia
+Šabac	19.69	44.75	1	Serbia
+Smederevo	20.93	44.66	1	Serbia
+Zrenjanin	20.39	45.38	1	Serbia
+Vršac	21.30	45.12	1	Serbia
+Sombor	19.12	45.77	1	Serbia
+Sremska Mitrovica	19.61	44.98	1	Serbia
+Valjevo	19.88	44.27	1	Serbia
+Užice	19.85	43.86	1	Serbia
+Čačak	20.35	43.89	1	Serbia
+Kraljevo	20.69	43.72	1	Serbia
+Leskovac	21.95	42.99	1	Serbia
+Pirot	22.59	43.15	1	Serbia
+Vranje	21.90	42.55	1	Serbia
+Zaječar	22.27	43.90	1	Serbia
+Bor	22.09	44.07	1	Serbia
+Kruševac	21.33	43.58	1	Serbia
+Novi Pazar	20.51	43.14	1	Serbia
+Priština	21.17	42.66	1	Kosovo
+Prizren	20.74	42.21	1	Kosovo
+Peć	20.29	42.66	1	Kosovo
+Gjakova	20.43	42.38	1	Kosovo
+Kosovska Mitrovica	20.87	42.89	1	Kosovo
+Ljubljana	14.51	46.06	2	Slovenia
+Marburg	15.65	46.56	1	Slovenia
+Celje	15.26	46.24	1	Slovenia
+Ptuj	15.87	46.42	1	Slovenia
+Kranj	14.36	46.24	1	Slovenia
+Novo Mesto	15.18	45.80	1	Slovenia
+Murska Sobota	16.17	46.66	1	Slovenia
+Zagreb	15.98	45.81	2	Croatia
+Osijek	18.69	45.55	1	Croatia
+Split	16.44	43.51	1	Croatia
+Karlovac	15.55	45.49	1	Croatia
+Varaždin	16.34	46.31	1	Croatia
+Vukovar	18.99	45.35	1	Croatia
+Sisak	16.37	45.50	1	Croatia
+Bjelovar	16.85	45.90	1	Croatia
+Slavonski Brod	18.01	45.16	1	Croatia
+Vinkovci	18.80	45.29	1	Croatia
+Knin	16.20	44.04	1	Croatia
+Šibenik	15.90	43.74	1	Croatia
+Dubrovnik	18.09	42.65	1	Croatia
+Koprivnica	16.82	46.16	1	Croatia
+Makarska	17.02	43.30	1	Croatia
+Sarajevo	18.41	43.86	2	Bosnia and Herzegovina
+Banja Luka	17.19	44.77	1	Bosnia and Herzegovina
+Tuzla	18.68	44.54	1	Bosnia and Herzegovina
+Zenica	17.91	44.20	1	Bosnia and Herzegovina
+Mostar	17.81	43.34	1	Bosnia and Herzegovina
+Bijeljina	19.22	44.76	1	Bosnia and Herzegovina
+Doboj	18.07	44.73	1	Bosnia and Herzegovina
+Travnik	17.66	44.23	1	Bosnia and Herzegovina
+Bihać	15.87	44.82	1	Bosnia and Herzegovina
+Brčko	18.79	44.87	1	Bosnia and Herzegovina
+Prijedor	16.71	44.98	1	Bosnia and Herzegovina
+Višegrad	19.29	43.78	1	Bosnia and Herzegovina
+Trebinje	18.34	42.71	1	Bosnia and Herzegovina
+Cetinje	18.92	42.39	1	Montenegro
+Podgorica	19.26	42.44	1	Montenegro
+Nikšić	18.94	42.77	1	Montenegro
+Bar	19.10	42.09	1	Montenegro
+Kotor	18.77	42.42	1	Montenegro
+Ulcinj	19.19	41.93	1	Montenegro
+Skopje	21.43	42.00	2	North Macedonia
+Bitola	21.34	41.03	1	North Macedonia
+Ohrid	20.80	41.12	1	North Macedonia
+Štip	22.19	41.74	1	North Macedonia
+Veles	21.78	41.72	1	North Macedonia
+Kumanovo	21.72	42.13	1	North Macedonia
+Strumica	22.64	41.44	1	North Macedonia
+Prilep	21.55	41.35	1	North Macedonia
+Tetovo	20.97	42.01	1	North Macedonia
+Gostivar	20.91	41.80	1	North Macedonia
+Gevgelija	22.50	41.14	1	North Macedonia
+Sofia	23.32	42.70	3	Bulgaria
+Plowdiw	24.75	42.15	2	Bulgaria
+Varna	27.92	43.21	2	Bulgaria
+Burgas	27.47	42.50	1	Bulgaria
+Russe	25.97	43.85	2	Bulgaria
+Stara Zagora	25.63	42.43	1	Bulgaria
+Plewen	24.62	43.42	1	Bulgaria
+Vidin	22.87	43.99	1	Bulgaria
+Schumen	26.92	43.27	1	Bulgaria
+Gabrovo	25.32	42.87	1	Bulgaria
+Veliko Tarnovo	25.63	43.08	1	Bulgaria
+Kjustendil	22.69	42.28	1	Bulgaria
+Pernik	23.03	42.60	1	Bulgaria
+Haskowo	25.56	41.93	1	Bulgaria
+Lowetsch	24.71	43.14	1	Bulgaria
+Sliven	26.32	42.68	1	Bulgaria
+Wratza	23.55	43.21	1	Bulgaria
+Montana	23.23	43.41	1	Bulgaria
+Kardschali	25.37	41.65	1	Bulgaria
+Razgrad	26.52	43.53	1	Bulgaria
+Dobritsch	28.57	43.57	1	Bulgaria
+Baltschik	28.16	43.41	1	Bulgaria
+Silistra	27.27	44.12	1	Bulgaria
+Tutrakan	26.62	44.05	1	Bulgaria
+Pazardschik	24.33	42.19	1	Bulgaria
+Blagoewgrad	23.09	42.02	1	Bulgaria
+Sandanski	23.28	41.57	1	Bulgaria
+Athen	23.73	37.98	3	Greece
+Saloniki	22.94	40.64	2	Greece
+Piräus	23.64	37.94	2	Greece
+Patras	21.73	38.25	2	Greece
+Kandia	25.13	35.34	1	Greece
+Kanea	24.02	35.51	1	Greece
+Larissa	22.42	39.64	1	Greece
+Volos	22.95	39.36	1	Greece
+Kavalla	24.41	40.94	1	Greece
+Serres	23.55	41.09	1	Greece
+Kalamata	22.11	37.04	1	Greece
+Janina	20.85	39.67	1	Greece
+Kozani	21.79	40.30	1	Greece
+Drama	24.15	41.15	1	Greece
+Florina	21.41	40.78	1	Greece
+Komotini	25.41	41.12	1	Greece
+Dedeagatsch	25.87	40.85	1	Greece
+Xanthi	24.89	41.13	1	Greece
+Kastoria	21.27	40.52	1	Greece
+Trikala	21.77	39.56	1	Greece
+Lamia	22.43	38.90	1	Greece
+Chalkis	23.60	38.46	1	Greece
+Korinth	22.93	37.94	1	Greece
+Nauplia	22.80	37.57	1	Greece
+Tripolis	22.37	37.51	1	Greece
+Agrinion	21.41	38.62	1	Greece
+Preveza	20.75	38.96	1	Greece
+Rhodos	28.23	36.44	1	Greece
+Kos	27.29	36.89	1	Greece
+Mytilene	26.56	39.10	1	Greece
+Chios	26.14	38.37	1	Greece
+Vathy	26.98	37.75	1	Greece
+Hermupolis	24.94	37.44	1	Greece
+Rethymno	24.48	35.37	1	Greece
+Korfu	19.92	39.62	1	Greece
+Argostoli	20.49	38.18	1	Greece
+Missolunghi	21.44	38.37	1	Greece
+Kalabaka	21.63	39.70	1	Greece
+Edessa	22.05	40.80	1	Greece
+Verria	22.20	40.52	1	Greece
+Didymoteichon	26.50	41.35	1	Greece
+Sparta	22.43	37.07	1	Greece
+Agios Nikolaos	25.73	35.19	1	Greece
+Naxos	25.38	37.10	1	Greece
+Istanbul	28.98	41.01	3	Turkey
+Edirne	26.56	41.68	1	Turkey
+Rodosto	27.51	40.98	1	Turkey
+Kirkkilisse	27.22	41.73	1	Turkey
+Çorlu	27.80	41.16	1	Turkey
+Lüleburgaz	27.36	41.41	1	Turkey
+Gallipoli	26.67	40.41	1	Turkey
+Babaeski	27.09	41.43	1	Turkey
+Silivri	28.25	41.07	1	Turkey

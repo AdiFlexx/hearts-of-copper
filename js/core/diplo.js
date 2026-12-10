@@ -189,7 +189,14 @@
   };
 
   // ---------- Kapitulation ----------
+  let lfC = { k: '', m: {} };
   Dp.lostFrac = function (tag) {
+    const k = H.G.hour + ':' + H.rt.ctrlV + ':' + H.G.P.length; if (lfC.k !== k) lfC = { k, m: {} };
+    const v = lfC.m[tag]; if (v !== undefined) return v;
+    return (lfC.m[tag] = lostFrac0(tag));
+  };
+  Dp.lostFracReset = () => { lfC.k = ''; nbC.d = -1; };
+  function lostFrac0(tag) {
     const G = H.G, MP = H.M.P; let tot = 0, lost = 0;
     for (let i = 0; i < G.P.length; i++) {
       const p = G.P[i]; if (p.o !== tag) continue;
@@ -197,7 +204,7 @@
       tot += w; if (p.c !== tag && !Dp.friendly(p.c, tag)) lost += w;
     }
     return tot > 0 ? lost / tot : 1;
-  };
+  }
   Dp.capLimit = function (tag) { const c = C(tag); return U.clamp(0.3 + 0.35 * c.ws + (H.E.mods(c).capLimit || 0) - (c.nuked || 0) * 0.12, 0.2, 0.92); };
   Dp.checkCapitulation = function (tag) {
     const c = C(tag); if (!c || !c.on || c.capit || !Dp.inWar(tag)) return false;
@@ -286,6 +293,7 @@
       p.o = to; p.c = to;
     }
     for (const t in restored) Dp.restore(t, restored[t], victor);
+    H.rt.ctrlV++; Dp.lostFracReset();
     L.capit = false; L.winners = null;
     const left = H.W.ownedBy(loser);
     for (const t of winners) { L.truce[t] = G.hour + 24 * 730; C(t).truce[loser] = G.hour + 24 * 730; }
@@ -346,14 +354,20 @@
     T.on = false; Dp.leaveFaction(target);
     for (const t in G.C) { const c = G.C[t]; c.guar = c.guar.filter((x) => x !== target); if (c.lord === target) c.lord = null; }
     cleanupWars();
-    B.md = 1; H.rt.mapDirty = true; H.rt.ds = {};
+    B.md = 1; H.rt.mapDirty = true; H.rt.ds = {}; H.rt.ctrlV++; Dp.lostFracReset();
     H.Mi.refreshSupply();
     H.emit('annex', target, by);
   };
-  // Einzelne Provinz abtreten
-  Dp.transfer = function (pid, to, makeCore) {
+  // Gebiet abtreten: die Hauptprovinz eines Staates nimmt den ganzen Staat mit (soweit er demselben Land gehört)
+  Dp.transfer = function (pid, to, makeCore, single) {
+    if (!single && H.M.ST && H.W.isStateCap(pid)) {
+      const from = H.G.P[pid].o;
+      Dp.transfer(pid, to, makeCore, true);
+      for (const i of H.W.stateOf(pid).ps) if (i !== pid && H.G.P[i].o === from) Dp.transfer(i, to, makeCore, true);
+      return;
+    }
     const p = H.G.P[pid]; const from = p.o;
-    p.o = to; p.c = to; if (makeCore) H.W.addCore(pid, to);
+    p.o = to; p.c = to; if (makeCore) H.W.addCore(pid, to); Dp.lostFracReset(); H.rt.ctrlV++;
     H.Mi.evict(pid);
     if (C(from)) { C(from).md = 1; if (C(from).cap === pid) { const l = H.W.ownedBy(from); if (l.length) { let b = l[0]; for (const i of l) if (H.M.P[i].vp > H.M.P[b].vp) b = i; C(from).cap = b; } else { C(from).on = false; Dp.leaveFaction(from); cleanupWars(); } } }
     C(to).md = 1; H.rt.mapDirty = true;
@@ -418,11 +432,16 @@
     for (let i = 0; i < G.P.length; i++) if (G.P[i].o === tag) for (const n of MP[i].nb) { const o = G.P[n.id].o; if (o !== tag && C(o) && D.C[o] && D.C[o].major && Dp.opinion(tag, o) < -15 && Dp.inWar(o)) return true; }
     return false;
   };
+  let nbC = { d: -1, m: {} };
   Dp.neighbors = function (tag) {
+    const d = Math.floor(H.G.hour / 24); if (nbC.d !== d) nbC = { d, m: {} };
+    return nbC.m[tag] || (nbC.m[tag] = neighbors0(tag));
+  };
+  function neighbors0(tag) {
     const G = H.G, MP = H.M.P, s = new Set();
     for (let i = 0; i < G.P.length; i++) if (G.P[i].o === tag) for (const n of MP[i].nb) { const o = G.P[n.id].o; if (o !== tag) s.add(o); }
     return s;
-  };
+  }
 
   // ---------- Wöchentliche Pflege ----------
   Dp.weekly = function () {

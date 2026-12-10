@@ -1,1522 +1,1522 @@
 {
-  "group": "BALTIC_NW",
-  "units": {
-    "LTU0": [
-      "LIT",
-      1,
-      "Schaulen"
-    ],
-    "LTU1": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU2": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU3": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU4": [
-      "LIT",
-      1,
-      "Schaulen"
-    ],
-    "LTU5": [
-      "LIT",
-      1,
-      "Telschen"
-    ],
-    "LTU6": [
-      "LIT",
-      0,
-      "Memel"
-    ],
-    "LTU7": [
-      "LIT",
-      1,
-      "Poniewesch"
-    ],
-    "LTU8": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU9": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU10": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU11": [
-      "LIT",
-      1,
-      "Poniewesch"
-    ],
-    "LTU12": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU13": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU14": [
-      "LIT",
-      1,
-      "Schaulen"
-    ],
-    "LTU15": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU16": [
-      "LIT",
-      0,
-      "Memel"
-    ],
-    "LTU17": [
-      "LIT",
-      1,
-      "Telschen"
-    ],
-    "LTU18": [
-      "LIT",
-      1,
-      "Poniewesch"
-    ],
-    "LTU19": [
-      "LIT",
-      1,
-      "Schaulen"
-    ],
-    "LTU20": [
-      "LIT",
-      1,
-      "Schaulen"
-    ],
-    "LTU21": [
-      "LIT",
-      1,
-      "Telschen"
-    ],
-    "LTU22": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU23": [
-      "LIT",
-      1,
-      "Telschen"
-    ],
-    "LTU24": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU25": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU26": [
-      "LIT",
-      1,
-      "Schaulen"
-    ],
-    "LTU27": [
-      "LIT",
-      1,
-      "Poniewesch"
-    ],
-    "LTU28": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU29": [
-      "LIT",
-      0,
-      "Memel"
-    ],
-    "LTU30": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU31": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU32": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU33": [
-      "LIT",
-      0,
-      "Memel"
-    ],
-    "LTU34": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU35": [
-      "LIT",
-      1,
-      "Poniewesch"
-    ],
-    "LTU36": [
-      "LIT",
-      1,
-      "Schaulen"
-    ],
-    "LTU37": [
-      "LIT",
-      1,
-      "Poniewesch"
-    ],
-    "LTU38": [
-      "LIT",
-      1,
-      "Schaulen"
-    ],
-    "LTU39": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU40": [
-      "LIT",
-      1,
-      "Telschen"
-    ],
-    "LTU41": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU42": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU43": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU44": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU45": [
-      "LIT",
-      1,
-      "Poniewesch"
-    ],
-    "LTU46": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU47": [
-      "LIT",
-      1,
-      "Poniewesch"
-    ],
-    "LTU48": [
-      "LIT",
-      1,
-      "Poniewesch"
-    ],
-    "LTU49": [
-      "LIT",
-      1,
-      "Poniewesch"
-    ],
-    "LTU50": [
-      "POL",
-      0,
-      "Wilna"
-    ],
-    "LTU51": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU52": [
-      "LIT",
-      1,
-      "Schaulen"
-    ],
-    "LTU53": [
-      "LIT",
-      1,
-      "Telschen"
-    ],
-    "LTU54": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU55": [
-      "LIT",
-      1,
-      "Telschen"
-    ],
-    "LTU56": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU57": [
-      "LIT",
-      1,
-      "Telschen"
-    ],
-    "LTU58": [
-      "LIT",
-      1,
-      "Kaunas"
-    ],
-    "LTU59": [
-      "LIT",
-      0,
-      "Memel"
-    ],
-    "RUS19": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS25": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS116": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS124": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS145": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS152": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS188": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS207": [
-      "FIN",
-      1,
-      "Wiborg"
-    ],
-    "RUS216": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS217": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS266": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS290": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS311": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS378": [
-      "FIN",
-      1,
-      "Petsamo"
-    ],
-    "RUS495": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS506": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS524": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS550": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS553": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS591": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS621": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS651": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS662": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS671": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS672": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS703": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS706": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS820": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS821": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS824": [
-      "FIN",
-      1,
-      ""
-    ],
-    "RUS832": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS833": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS891": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS899": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS936": [
-      "FIN",
-      1,
-      "Wiborg"
-    ],
-    "RUS950": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS988": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1000": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1021": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1060": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1093": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1158": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1210": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1241": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1289": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1294": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1297": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1299": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1327": [
-      "FIN",
-      1,
-      ""
-    ],
-    "RUS1341": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1364": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1417": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1447": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1456": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1477": [
-      "LAT",
-      1,
-      ""
-    ],
-    "RUS1509": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1510": [
-      "FIN",
-      1,
-      ""
-    ],
-    "RUS1525": [
-      "FIN",
-      1,
-      ""
-    ],
-    "RUS1549": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1610": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1620": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1676": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1720": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1767": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1852": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1906": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1948": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1957": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1983": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS1999": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS2017": [
-      "EST",
-      1,
-      ""
-    ],
-    "RUS2038": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS2042": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS2047": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS2063": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS2092": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS2140": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS2183": [
-      "SOV",
-      1,
-      ""
-    ],
-    "RUS2316": [
-      "EST",
-      1,
-      ""
-    ],
-    "EST-2350": [
-      "EST",
-      1,
-      "Dorpat"
-    ],
-    "LVA-5796": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5791": [
-      "LAT",
-      1,
-      ""
-    ],
-    "EST-2346": [
-      "EST",
-      1,
-      "Pernau"
-    ],
-    "LVA-5755": [
-      "LAT",
-      1,
-      ""
-    ],
-    "EST-2349": [
-      "EST",
-      1,
-      "Dorpat"
-    ],
-    "LVA-5792": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5774": [
-      "LAT",
-      1,
-      ""
-    ],
-    "EST-2351": [
-      "EST",
-      1,
-      "Dorpat"
-    ],
-    "LVA-5782": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1077": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1076": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5742": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5743": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5744": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5745": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1065": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5746": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5724": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5733": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5735": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1068": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5718": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5715": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5713": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5740": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1079": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5739": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1084": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5738": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5734": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5749": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1081": [
-      "LAT",
-      1,
-      "Dünaburg"
-    ],
-    "FIN-3176": [
-      "FIN",
-      1,
-      "Rovaniemi"
-    ],
-    "FIN-3180": [
-      "FIN",
-      1,
-      "Oulu"
-    ],
-    "FIN-3179": [
-      "FIN",
-      1,
-      "Oulu"
-    ],
-    "FIN-3190": [
-      "FIN",
-      1,
-      "Mikkeli"
-    ],
-    "FIN-3188": [
-      "FIN",
-      1,
-      "Wiborg"
-    ],
-    "FIN-3187": [
-      "FIN",
-      1,
-      "Wiborg"
-    ],
-    "LVA-5747": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1064": [
-      "LAT",
-      1,
-      ""
-    ],
-    "RUS-2324": [
-      "GER",
-      1,
-      ""
-    ],
-    "EST-1655": [
-      "EST",
-      1,
-      "Reval"
-    ],
-    "EST-2347": [
-      "EST",
-      1,
-      "Dorpat"
-    ],
-    "EST-1659": [
-      "EST",
-      1,
-      "Dorpat"
-    ],
-    "EST-1657": [
-      "EST",
-      1,
-      "Dorpat"
-    ],
-    "LVA-5717": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-4848": [
-      "LAT",
-      1,
-      "Libau"
-    ],
-    "LVA-5716": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5719": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-934": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-4852": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5721": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5722": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1091": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5723": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5759": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5764": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1094": [
-      "LAT",
-      1,
-      "Riga"
-    ],
-    "LVA-5758": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5776": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1086": [
-      "LAT",
-      1,
-      ""
-    ],
-    "EST-1661": [
-      "EST",
-      1,
-      "Pernau"
-    ],
-    "EST-1654": [
-      "EST",
-      1,
-      "Reval"
-    ],
-    "EST-1658": [
-      "EST",
-      1,
-      "Reval"
-    ],
-    "FIN-3193": [
-      "FIN",
-      1,
-      "Helsinki"
-    ],
-    "FIN-3191": [
-      "FIN",
-      1,
-      "Tampere"
-    ],
-    "FIN-3192": [
-      "FIN",
-      1,
-      "Tampere"
-    ],
-    "FIN-3182": [
-      "FIN",
-      1,
-      "Tampere"
-    ],
-    "FIN-3181": [
-      "FIN",
-      1,
-      "Oulu"
-    ],
-    "EST-2352": [
-      "EST",
-      1,
-      "Pernau"
-    ],
-    "EST-1660": [
-      "EST",
-      1,
-      "Pernau"
-    ],
-    "LVA-5798": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1063": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5795": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5783": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5784": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5788": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1066": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5797": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5799": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5794": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5793": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5768": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1083": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5741": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5787": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5748": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5752": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5753": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5756": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5760": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5767": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5771": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5772": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5775": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5780": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5777": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5770": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5778": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1087": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5790": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5800": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5781": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5786": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5785": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1088": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5773": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5761": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5757": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5766": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5736": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5728": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5729": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5730": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5731": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5769": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5732": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1089": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5750": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5751": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5725": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5726": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5727": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5714": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5709": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5710": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5712": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5765": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1092": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1082": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5763": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5711": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5737": [
-      "LAT",
-      1,
-      ""
-    ],
-    "EST-2348": [
-      "EST",
-      1,
-      "Reval"
-    ],
-    "EST-1656": [
-      "EST",
-      1,
-      "Reval"
-    ],
-    "FIN-3178": [
-      "FIN",
-      1,
-      "Mikkeli"
-    ],
-    "FIN-3189": [
-      "FIN",
-      1,
-      "Mikkeli"
-    ],
-    "FIN-3177": [
-      "FIN",
-      1,
-      "Tampere"
-    ],
-    "FIN-3183": [
-      "FIN",
-      1,
-      "Tampere"
-    ],
-    "FIN-3186": [
-      "FIN",
-      1,
-      "Tampere"
-    ],
-    "FIN-3185": [
-      "FIN",
-      1,
-      "Tampere"
-    ],
-    "FIN-3184": [
-      "FIN",
-      1,
-      "Tampere"
-    ],
-    "LVA-4849": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-4850": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-4851": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5720": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5762": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5754": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1093": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1080": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-5789": [
-      "LAT",
-      1,
-      ""
-    ],
-    "LVA-1085": [
-      "LAT",
-      1,
-      ""
-    ]
-  },
-  "newSeeds": [
-    {
-      "tag": "FIN",
-      "region": "SCA",
-      "name": "Petsamo",
-      "lon": 31.1,
-      "lat": 69.45,
-      "vp": 1,
-      "terr": "p"
-    },
-    {
-      "tag": "LIT",
-      "region": "EEU",
-      "name": "Schaulen",
-      "lon": 23.32,
-      "lat": 55.93,
-      "vp": 3,
-      "terr": "p"
-    },
-    {
-      "tag": "LIT",
-      "region": "EEU",
-      "name": "Telschen",
-      "lon": 22.25,
-      "lat": 55.98,
-      "vp": 2,
-      "terr": "p"
-    },
-    {
-      "tag": "LIT",
-      "region": "EEU",
-      "name": "Poniewesch",
-      "lon": 24.36,
-      "lat": 55.73,
-      "vp": 2,
-      "terr": "p"
-    },
-    {
-      "tag": "LAT",
-      "region": "EEU",
-      "name": "Libau",
-      "lon": 21.01,
-      "lat": 56.51,
-      "vp": 2,
-      "terr": "p"
-    },
-    {
-      "tag": "EST",
-      "region": "EEU",
-      "name": "Pernau",
-      "lon": 24.49,
-      "lat": 58.39,
-      "vp": 2,
-      "terr": "p"
-    }
+ "group": "BALTIC_NW",
+ "units": {
+  "LTU0": [
+   "LIT",
+   1,
+   "Schaulen"
   ],
-  "notes": "Memelgebiet (Klaipeda, Klaipeda-Rajon, Neringa, Silute, Pageg.) = LIT, Provinz Memel, Kernland 0 (autonomes Gebiet). Wilnagebiet (Vilnius, Salcininkai, Svencionys, Trakai, Elektrenai, Visaginas, Ignalina, Druskininkai, Varena komplett, Sirvintos, Ukmerge) = POL, Provinz Wilna, Kernland 0. Molētai und Zarasai bleiben LIT (Zarasai laut Auftrag litauisch). Ukmerge (Wilkomierz) im Zweifel POL. Varena ganz POL (Auftrag: nur oestlicher Teil, Einheit nicht teilbar). Kaliningrad = GER, Kernland 1, Konigsberg/Insterburg automatisch geteilt. Karelische Landenge (Vyborgsky, Kaekisalmi), Ladoga-Karelien (Lahdenpohja, Pitkaranta, Sortavala, Suojaervi) = FIN, Provinz Wiborg. Petsamo (RUS378) = FIN, neuer Keim Petsamo. Pytalovo (Abrene) = LAT, Pechory (Petseri) = EST, Jaama (Narva-Ostufer, Jaanilinn) = EST. Pskower Restgebiet, Krasnogorodsk (RUS1906), Palkino (RUS1093) = SOV. Unsicher: Kaarosta (RUS124) bei 29.5E/59.8N ist ausserhalb der Karelischen Landenge, als SOV belassen. Koskenala (RUS672) und Laukaa (RUS290) nicht geprueft, SOV. Latvia/Estonia/Finland: NE-Einheiten uebernommen, Provinzen ueber Keime, Libau (Kurland), Pernau neu. Schaulen, Telschen, Poniewesch neue LIT-Provinzen zur Teilung des grossen Kaunas-Keims. Grenz- und Historienfragen sind per WebSearch nur teilweise belegt."
+  "LTU1": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU2": [
+   "POL",
+   0,
+   "Wilna"
+  ],
+  "LTU3": [
+   "POL",
+   0,
+   "Wilna"
+  ],
+  "LTU4": [
+   "LIT",
+   1,
+   "Schaulen"
+  ],
+  "LTU5": [
+   "LIT",
+   1,
+   "Telschen"
+  ],
+  "LTU6": [
+   "LIT",
+   0,
+   "Memel"
+  ],
+  "LTU7": [
+   "LIT",
+   1,
+   "Poniewesch"
+  ],
+  "LTU8": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU9": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU10": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU11": [
+   "LIT",
+   1,
+   "Poniewesch"
+  ],
+  "LTU12": [
+   "POL",
+   0,
+   "Wilna"
+  ],
+  "LTU13": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU14": [
+   "LIT",
+   1,
+   "Schaulen"
+  ],
+  "LTU15": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU16": [
+   "LIT",
+   0,
+   "Memel"
+  ],
+  "LTU17": [
+   "LIT",
+   1,
+   "Telschen"
+  ],
+  "LTU18": [
+   "LIT",
+   1,
+   "Poniewesch"
+  ],
+  "LTU19": [
+   "LIT",
+   1,
+   "Schaulen"
+  ],
+  "LTU20": [
+   "LIT",
+   1,
+   "Schaulen"
+  ],
+  "LTU21": [
+   "LIT",
+   1,
+   "Telschen"
+  ],
+  "LTU22": [
+   "POL",
+   0,
+   "Wilna"
+  ],
+  "LTU23": [
+   "LIT",
+   1,
+   "Telschen"
+  ],
+  "LTU24": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU25": [
+   "POL",
+   0,
+   "Wilna"
+  ],
+  "LTU26": [
+   "LIT",
+   1,
+   "Schaulen"
+  ],
+  "LTU27": [
+   "LIT",
+   1,
+   "Poniewesch"
+  ],
+  "LTU28": [
+   "POL",
+   0,
+   "Wilna"
+  ],
+  "LTU29": [
+   "LIT",
+   0,
+   "Memel"
+  ],
+  "LTU30": [
+   "POL",
+   0,
+   "Wilna"
+  ],
+  "LTU31": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU32": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU33": [
+   "LIT",
+   0,
+   "Memel"
+  ],
+  "LTU34": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU35": [
+   "LIT",
+   1,
+   "Poniewesch"
+  ],
+  "LTU36": [
+   "LIT",
+   1,
+   "Schaulen"
+  ],
+  "LTU37": [
+   "LIT",
+   1,
+   "Poniewesch"
+  ],
+  "LTU38": [
+   "LIT",
+   1,
+   "Schaulen"
+  ],
+  "LTU39": [
+   "POL",
+   0,
+   "Wilna"
+  ],
+  "LTU40": [
+   "LIT",
+   1,
+   "Telschen"
+  ],
+  "LTU41": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU42": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU43": [
+   "POL",
+   0,
+   "Wilna"
+  ],
+  "LTU44": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU45": [
+   "LIT",
+   1,
+   "Poniewesch"
+  ],
+  "LTU46": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU47": [
+   "LIT",
+   1,
+   "Poniewesch"
+  ],
+  "LTU48": [
+   "LIT",
+   1,
+   "Poniewesch"
+  ],
+  "LTU49": [
+   "LIT",
+   1,
+   "Poniewesch"
+  ],
+  "LTU50": [
+   "POL",
+   0,
+   "Wilna"
+  ],
+  "LTU51": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU52": [
+   "LIT",
+   1,
+   "Schaulen"
+  ],
+  "LTU53": [
+   "LIT",
+   1,
+   "Telschen"
+  ],
+  "LTU54": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU55": [
+   "LIT",
+   1,
+   "Telschen"
+  ],
+  "LTU56": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU57": [
+   "LIT",
+   1,
+   "Telschen"
+  ],
+  "LTU58": [
+   "LIT",
+   1,
+   "Kaunas"
+  ],
+  "LTU59": [
+   "LIT",
+   0,
+   "Memel"
+  ],
+  "RUS19": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS25": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS116": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS124": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS145": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS152": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS188": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS207": [
+   "FIN",
+   1,
+   "Wiborg"
+  ],
+  "RUS216": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS217": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS266": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS290": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS311": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS378": [
+   "FIN",
+   1,
+   "Petsamo"
+  ],
+  "RUS495": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS506": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS524": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS550": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS553": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS591": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS621": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS651": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS662": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS671": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS672": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS703": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS706": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS820": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS821": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS824": [
+   "FIN",
+   1,
+   ""
+  ],
+  "RUS832": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS833": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS891": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS899": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS936": [
+   "FIN",
+   1,
+   "Wiborg"
+  ],
+  "RUS950": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS988": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1000": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1021": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1060": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1093": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1158": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1210": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1241": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1289": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1294": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1297": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1299": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1327": [
+   "FIN",
+   1,
+   ""
+  ],
+  "RUS1341": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1364": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1417": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1447": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1456": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1477": [
+   "LAT",
+   1,
+   ""
+  ],
+  "RUS1509": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1510": [
+   "FIN",
+   1,
+   ""
+  ],
+  "RUS1525": [
+   "FIN",
+   1,
+   ""
+  ],
+  "RUS1549": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1610": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1620": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1676": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1720": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1767": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1852": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1906": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1948": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1957": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1983": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS1999": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS2017": [
+   "EST",
+   1,
+   ""
+  ],
+  "RUS2038": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS2042": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS2047": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS2063": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS2092": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS2140": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS2183": [
+   "SOV",
+   1,
+   ""
+  ],
+  "RUS2316": [
+   "SOV",
+   1,
+   ""
+  ],
+  "EST-2350": [
+   "EST",
+   1,
+   "Dorpat"
+  ],
+  "LVA-5796": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5791": [
+   "LAT",
+   1,
+   ""
+  ],
+  "EST-2346": [
+   "EST",
+   1,
+   "Pernau"
+  ],
+  "LVA-5755": [
+   "LAT",
+   1,
+   ""
+  ],
+  "EST-2349": [
+   "EST",
+   1,
+   "Dorpat"
+  ],
+  "LVA-5792": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5774": [
+   "LAT",
+   1,
+   ""
+  ],
+  "EST-2351": [
+   "EST",
+   1,
+   "Dorpat"
+  ],
+  "LVA-5782": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1077": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1076": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5742": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5743": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5744": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5745": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1065": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5746": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5724": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5733": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5735": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1068": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5718": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5715": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5713": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5740": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1079": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5739": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1084": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5738": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5734": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5749": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1081": [
+   "LAT",
+   1,
+   "Dünaburg"
+  ],
+  "FIN-3176": [
+   "FIN",
+   1,
+   "Rovaniemi"
+  ],
+  "FIN-3180": [
+   "FIN",
+   1,
+   "Oulu"
+  ],
+  "FIN-3179": [
+   "FIN",
+   1,
+   "Oulu"
+  ],
+  "FIN-3190": [
+   "FIN",
+   1,
+   "Mikkeli"
+  ],
+  "FIN-3188": [
+   "FIN",
+   1,
+   "Wiborg"
+  ],
+  "FIN-3187": [
+   "FIN",
+   1,
+   "Wiborg"
+  ],
+  "LVA-5747": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1064": [
+   "LAT",
+   1,
+   ""
+  ],
+  "RUS-2324": [
+   "GER",
+   1,
+   ""
+  ],
+  "EST-1655": [
+   "EST",
+   1,
+   "Reval"
+  ],
+  "EST-2347": [
+   "EST",
+   1,
+   "Dorpat"
+  ],
+  "EST-1659": [
+   "EST",
+   1,
+   "Dorpat"
+  ],
+  "EST-1657": [
+   "EST",
+   1,
+   "Dorpat"
+  ],
+  "LVA-5717": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-4848": [
+   "LAT",
+   1,
+   "Libau"
+  ],
+  "LVA-5716": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5719": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-934": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-4852": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5721": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5722": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1091": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5723": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5759": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5764": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1094": [
+   "LAT",
+   1,
+   "Riga"
+  ],
+  "LVA-5758": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5776": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1086": [
+   "LAT",
+   1,
+   ""
+  ],
+  "EST-1661": [
+   "EST",
+   1,
+   "Pernau"
+  ],
+  "EST-1654": [
+   "EST",
+   1,
+   "Reval"
+  ],
+  "EST-1658": [
+   "EST",
+   1,
+   "Reval"
+  ],
+  "FIN-3193": [
+   "FIN",
+   1,
+   "Helsinki"
+  ],
+  "FIN-3191": [
+   "FIN",
+   1,
+   "Tampere"
+  ],
+  "FIN-3192": [
+   "FIN",
+   1,
+   "Tampere"
+  ],
+  "FIN-3182": [
+   "FIN",
+   1,
+   "Tampere"
+  ],
+  "FIN-3181": [
+   "FIN",
+   1,
+   "Oulu"
+  ],
+  "EST-2352": [
+   "EST",
+   1,
+   "Pernau"
+  ],
+  "EST-1660": [
+   "EST",
+   1,
+   "Pernau"
+  ],
+  "LVA-5798": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1063": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5795": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5783": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5784": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5788": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1066": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5797": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5799": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5794": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5793": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5768": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1083": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5741": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5787": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5748": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5752": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5753": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5756": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5760": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5767": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5771": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5772": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5775": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5780": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5777": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5770": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5778": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1087": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5790": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5800": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5781": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5786": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5785": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1088": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5773": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5761": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5757": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5766": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5736": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5728": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5729": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5730": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5731": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5769": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5732": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1089": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5750": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5751": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5725": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5726": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5727": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5714": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5709": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5710": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5712": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5765": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1092": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1082": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5763": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5711": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5737": [
+   "LAT",
+   1,
+   ""
+  ],
+  "EST-2348": [
+   "EST",
+   1,
+   "Reval"
+  ],
+  "EST-1656": [
+   "EST",
+   1,
+   "Reval"
+  ],
+  "FIN-3178": [
+   "FIN",
+   1,
+   "Mikkeli"
+  ],
+  "FIN-3189": [
+   "FIN",
+   1,
+   "Mikkeli"
+  ],
+  "FIN-3177": [
+   "FIN",
+   1,
+   "Tampere"
+  ],
+  "FIN-3183": [
+   "FIN",
+   1,
+   "Tampere"
+  ],
+  "FIN-3186": [
+   "FIN",
+   1,
+   "Tampere"
+  ],
+  "FIN-3185": [
+   "FIN",
+   1,
+   "Tampere"
+  ],
+  "FIN-3184": [
+   "FIN",
+   1,
+   "Tampere"
+  ],
+  "LVA-4849": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-4850": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-4851": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5720": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5762": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5754": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1093": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1080": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-5789": [
+   "LAT",
+   1,
+   ""
+  ],
+  "LVA-1085": [
+   "LAT",
+   1,
+   ""
+  ]
+ },
+ "newSeeds": [
+  {
+   "tag": "FIN",
+   "region": "SCA",
+   "name": "Petsamo",
+   "lon": 31.1,
+   "lat": 69.45,
+   "vp": 1,
+   "terr": "p"
+  },
+  {
+   "tag": "LIT",
+   "region": "EEU",
+   "name": "Schaulen",
+   "lon": 23.32,
+   "lat": 55.93,
+   "vp": 3,
+   "terr": "p"
+  },
+  {
+   "tag": "LIT",
+   "region": "EEU",
+   "name": "Telschen",
+   "lon": 22.25,
+   "lat": 55.98,
+   "vp": 2,
+   "terr": "p"
+  },
+  {
+   "tag": "LIT",
+   "region": "EEU",
+   "name": "Poniewesch",
+   "lon": 24.36,
+   "lat": 55.73,
+   "vp": 2,
+   "terr": "p"
+  },
+  {
+   "tag": "LAT",
+   "region": "EEU",
+   "name": "Libau",
+   "lon": 21.01,
+   "lat": 56.51,
+   "vp": 2,
+   "terr": "p"
+  },
+  {
+   "tag": "EST",
+   "region": "EEU",
+   "name": "Pernau",
+   "lon": 24.49,
+   "lat": 58.39,
+   "vp": 2,
+   "terr": "p"
+  }
+ ],
+ "notes": "Memelgebiet (Klaipeda, Klaipeda-Rajon, Neringa, Silute, Pageg.) = LIT, Provinz Memel, Kernland 0 (autonomes Gebiet). Wilnagebiet (Vilnius, Salcininkai, Svencionys, Trakai, Elektrenai, Visaginas, Ignalina, Druskininkai, Varena komplett, Sirvintos, Ukmerge) = POL, Provinz Wilna, Kernland 0. Molētai und Zarasai bleiben LIT (Zarasai laut Auftrag litauisch). Ukmerge (Wilkomierz) im Zweifel POL. Varena ganz POL (Auftrag: nur oestlicher Teil, Einheit nicht teilbar). Kaliningrad = GER, Kernland 1, Konigsberg/Insterburg automatisch geteilt. Karelische Landenge (Vyborgsky, Kaekisalmi), Ladoga-Karelien (Lahdenpohja, Pitkaranta, Sortavala, Suojaervi) = FIN, Provinz Wiborg. Petsamo (RUS378) = FIN, neuer Keim Petsamo. Pytalovo (Abrene) = LAT, Pechory (Petseri) = EST, Jaama (Narva-Ostufer, Jaanilinn) = EST. Pskower Restgebiet, Krasnogorodsk (RUS1906), Palkino (RUS1093) = SOV. Unsicher: Kaarosta (RUS124) bei 29.5E/59.8N ist ausserhalb der Karelischen Landenge, als SOV belassen. Koskenala (RUS672) und Laukaa (RUS290) nicht geprueft, SOV. Latvia/Estonia/Finland: NE-Einheiten uebernommen, Provinzen ueber Keime, Libau (Kurland), Pernau neu. Schaulen, Telschen, Poniewesch neue LIT-Provinzen zur Teilung des grossen Kaunas-Keims. Grenz- und Historienfragen sind per WebSearch nur teilweise belegt. Korrektur: Ukmergė (LTU46) und Širvintos (LTU31) lagen 1936 auf litauischer Seite der Demarkationslinie. Korrektur: Kingissepp/Jamburg (RUS2316) war 1936 sowjetisch, nur ein schmaler Streifen östlich der Narva war estnisch."
 }

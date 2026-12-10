@@ -217,7 +217,10 @@ input[type=text]:focus, select:focus { outline: none; border-color: var(--copper
 /* ---------- Handy ---------- */
 @media (max-width: 760px) {
   #menu { background: var(--brush), linear-gradient(180deg, #1e2930, #10171b); border-top: 1px solid #04070a; box-shadow: 0 -1px 0 rgba(229,165,107,.3), 0 -4px 14px rgba(0,0,0,.5); }
-  #menu button { background: none; border-color: transparent; box-shadow: none; font-size: 11px; letter-spacing: .06em; }
+  #menu button { background: none; border-color: transparent; box-shadow: none; font-size: 10.5px; letter-spacing: .02em; }
+  /* Beschriftungen nie über den Knopf hinaus: Knöpfe wachsen mit dem Text, die Leiste scrollt seitlich */
+  #menu button { flex: 1 0 auto; min-width: 54px; padding: 0 6px; white-space: nowrap; }
+  #menu button span { overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
   #menu button.on { background: var(--cuplate); border-color: #3a1e0a; }
   #cname { font-size: 15px; }
   #date { font-size: 13.5px; letter-spacing: .03em; }

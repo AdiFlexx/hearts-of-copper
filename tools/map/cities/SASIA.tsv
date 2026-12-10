@@ -1,0 +1,366 @@
+name	lon	lat	size	country
+Bombay	72.88	19.08	3	India
+Kalkutta	88.36	22.57	3	India
+Madras	80.27	13.08	3	India
+Delhi	77.21	28.61	3	India
+Lahore	74.34	31.55	3	Pakistan
+Karatschi	67.01	24.86	3	Pakistan
+Hyderabad (Sind)	68.37	25.39	2	Pakistan
+Lucknow	80.95	26.85	3	India
+Kanpur	80.33	26.45	3	India
+Benares	82.99	25.32	2	India
+Allahabad	81.85	25.44	2	India
+Agra	78.01	27.18	2	India
+Ahmedabad	72.57	23.02	3	India
+Poona	73.86	18.52	2	India
+Hyderabad (Dekkan)	78.47	17.38	3	India
+Bangalore	77.59	12.97	3	India
+Mysore	76.65	12.30	2	India
+Nagpur	79.08	21.15	2	India
+Jabalpur	79.95	23.18	2	India
+Indore	75.86	22.72	2	India
+Bhopal	77.41	23.26	2	India
+Gwalior	78.18	26.22	2	India
+Jaipur	75.79	26.91	2	India
+Jodhpur	73.02	26.29	2	India
+Amritsar	74.87	31.63	2	India
+Multan	71.48	30.20	2	Pakistan
+Peschawar	71.58	34.01	2	Pakistan
+Quetta	67.01	30.18	2	Pakistan
+Rawalpindi	73.04	33.60	2	Pakistan
+Sialkot	74.53	32.49	2	Pakistan
+Sukkur	68.86	27.70	2	Pakistan
+Bahawalpur	71.68	29.40	2	Pakistan
+Lyallpur	73.08	31.42	2	Pakistan
+Dera Ghazi Khan	70.63	30.05	1	Pakistan
+Jhelum	73.73	32.93	1	Pakistan
+Gujranwala	74.19	32.16	2	Pakistan
+Rajkot	70.80	22.30	2	India
+Surat	72.83	21.17	2	India
+Baroda	73.18	22.31	2	India
+Bhavnagar	72.15	21.76	1	India
+Cuttack	85.88	20.46	2	India
+Puri	85.82	19.81	1	India
+Patna	85.14	25.61	2	India
+Ranchi	85.31	23.34	1	India
+Jamshedpur	86.20	22.80	1	India
+Dhanbad	86.43	23.80	1	India
+Gaya	85.00	24.80	2	India
+Muzaffarpur	85.39	26.12	1	India
+Bhagalpur	87.00	25.25	2	India
+Darjeeling	88.26	27.04	1	India
+Siliguri	88.43	26.71	1	India
+Gauhati	91.75	26.14	2	India
+Dibrugarh	94.91	27.47	1	India
+Shillong	91.88	25.57	1	India
+Silchar	92.80	24.83	1	India
+Jorhat	94.22	26.75	1	India
+Dacca	90.41	23.81	2	Bangladesh
+Chittagong	91.83	22.36	2	Bangladesh
+Khulna	89.55	22.82	1	Bangladesh
+Rajshahi	88.60	24.37	2	Bangladesh
+Comilla	91.18	23.46	1	Bangladesh
+Barisal	90.37	22.70	1	Bangladesh
+Jessore	89.21	23.17	1	Bangladesh
+Mymensingh	90.40	24.75	1	Bangladesh
+Sylhet	91.87	24.89	2	Bangladesh
+Bogra	89.37	24.85	1	Bangladesh
+Rangpur	89.25	25.74	1	Bangladesh
+Murshidabad	88.27	24.18	1	India
+Coimbatore	76.96	11.00	2	India
+Madurai	78.12	9.92	2	India
+Trichinopoly	78.70	10.79	2	India
+Tanjore	79.14	10.79	1	India
+Calicut	75.78	11.25	2	India
+Cochin	76.27	9.97	2	India
+Trivandrum	76.94	8.52	2	India
+Mangalore	74.86	12.87	2	India
+Vizagapatam	83.30	17.69	2	India
+Rajahmundry	81.78	17.00	1	India
+Vijayawada	80.65	16.51	2	India
+Guntur	80.44	16.31	1	India
+Nellore	79.98	14.44	1	India
+Pondicherry	79.83	11.93	1	India
+Belgaum	74.50	15.85	2	India
+Hubli	75.12	15.36	2	India
+Sholapur	75.91	17.66	2	India
+Aurangabad	75.34	19.88	1	India
+Kolhapur	74.24	16.70	1	India
+Bellary	76.92	15.14	1	India
+Salem	78.15	11.66	2	India
+Vellore	79.13	12.92	1	India
+Ajmer	74.64	26.45	2	India
+Bikaner	73.30	28.02	2	India
+Kota	75.83	25.18	1	India
+Warangal	79.59	17.97	1	India
+Meerut	77.71	28.98	2	India
+Bareilly	79.42	28.37	2	India
+Moradabad	78.78	28.84	2	India
+Aligarh	78.08	27.90	2	India
+Mathura	77.67	27.49	1	India
+Dehra Dun	78.03	30.32	1	India
+Roorkee	77.88	29.87	1	India
+Saharanpur	77.55	29.97	2	India
+Muzaffarnagar	77.70	29.47	1	India
+Ambala	76.78	30.38	2	India
+Ludhiana	75.85	30.90	2	India
+Jullundur	75.58	31.33	2	India
+Patiala	76.39	30.34	2	India
+Ferozepur	74.60	30.93	1	India
+Simla	77.17	31.10	2	India
+Jammu	74.86	32.73	1	India
+Srinagar	74.80	34.08	2	India
+Abbottabad	73.22	34.15	1	Pakistan
+Kohat	71.44	33.59	1	Pakistan
+Dera Ismail Khan	70.90	31.83	1	Pakistan
+Rohtak	76.57	28.90	1	India
+Hissar	75.72	29.15	1	India
+Karnal	76.98	29.69	1	India
+Gorakhpur	83.37	26.76	2	India
+Jhansi	78.57	25.45	2	India
+Faizabad	82.14	26.77	1	India
+Shahjahanpur	79.91	27.88	1	India
+Ujjain	75.78	23.18	2	India
+Raipur	81.63	21.25	1	India
+Akola	77.00	20.71	1	India
+Amraoti	77.75	20.93	1	India
+Sagar	78.74	23.84	1	India
+Bilaspur	82.15	22.08	1	India
+Berhampur	84.79	19.31	2	India
+Sambalpur	83.97	21.47	1	India
+Balasore	86.93	21.49	1	India
+Imphal	93.94	24.82	1	India
+Kohima	94.11	25.67	1	India
+Rangun	96.17	16.87	3	Myanmar
+Mandalay	96.08	21.97	2	Myanmar
+Moulmein	97.63	16.49	2	Myanmar
+Akyab	92.90	20.15	2	Myanmar
+Bassein	95.30	16.78	2	Myanmar
+Pegu	96.48	17.35	1	Myanmar
+Toungoo	96.48	18.94	1	Myanmar
+Prome	95.22	18.82	1	Myanmar
+Myitkyina	97.40	25.38	1	Myanmar
+Taunggyi	97.04	20.79	1	Myanmar
+Maymyo	96.47	22.03	1	Myanmar
+Bhamo	97.21	24.26	1	Myanmar
+Tavoy	98.20	14.10	1	Myanmar
+Mergui	98.60	12.44	1	Myanmar
+Thayetmyo	95.93	19.32	1	Myanmar
+Magwe	94.92	20.15	1	Myanmar
+Lashio	97.75	22.94	1	Myanmar
+Colombo	79.86	6.93	3	Sri Lanka
+Kandy	80.63	7.29	1	Sri Lanka
+Jaffna	80.01	9.66	1	Sri Lanka
+Galle	80.22	6.03	1	Sri Lanka
+Trincomalee	81.23	8.57	1	Sri Lanka
+Batticaloa	81.70	7.72	1	Sri Lanka
+Anuradhapura	80.38	8.31	1	Sri Lanka
+Negombo	79.84	7.21	1	Sri Lanka
+Nuwara Eliya	80.79	6.97	1	Sri Lanka
+Matara	80.54	5.95	1	Sri Lanka
+Kurunegala	80.37	7.49	1	Sri Lanka
+Ratnapura	80.40	6.68	1	Sri Lanka
+Katmandu	85.32	27.72	2	Nepal
+Patan	85.32	27.67	1	Nepal
+Bhadgaon	85.43	27.67	1	Nepal
+Pokhara	83.98	28.21	1	Nepal
+Birganj	84.87	27.02	1	Nepal
+Biratnagar	87.28	26.45	1	Nepal
+Thimphu	89.64	27.47	1	Bhutan
+Punakha	89.87	27.58	1	Bhutan
+Bangkok	100.50	13.75	3	Thailand
+Chiang Mai	98.99	18.79	1	Thailand
+Udon	102.78	17.41	1	Thailand
+Korat	102.10	14.97	1	Thailand
+Ubon	104.85	15.23	1	Thailand
+Songkhla	100.61	7.20	1	Thailand
+Nakhon Sawan	100.12	15.70	1	Thailand
+Phitsanulok	100.26	16.82	1	Thailand
+Nakhon Si Thammarat	100.05	8.41	1	Thailand
+Hat Yai	100.47	7.00	1	Thailand
+Phuket	98.39	7.88	1	Thailand
+Surat Thani	99.33	9.14	1	Thailand
+Chumphon	99.18	10.49	1	Thailand
+Sukhothai	99.82	17.01	1	Thailand
+Nakhon Phanom	104.78	17.39	1	Thailand
+Pattani	101.25	6.87	1	Thailand
+Tak	99.13	16.87	1	Thailand
+Lampang	99.49	18.29	1	Thailand
+Ratchaburi	99.83	13.53	1	Thailand
+Kanchanaburi	99.53	14.01	1	Thailand
+Ayutthaya	100.57	14.35	1	Thailand
+Chanthaburi	102.10	12.61	1	Thailand
+Mukdahan	104.75	16.54	1	Thailand
+Saigon	106.66	10.78	2	Vietnam
+Hanoi	105.85	21.03	2	Vietnam
+Haiphong	106.68	20.86	2	Vietnam
+Hue	107.59	16.46	1	Vietnam
+Tourane	108.21	16.05	1	Vietnam
+Nam Dinh	106.17	20.42	2	Vietnam
+Vinh	105.68	18.68	1	Vietnam
+Hon Gai	107.07	20.96	1	Vietnam
+Qui Nhon	109.22	13.77	1	Vietnam
+Nha Trang	109.19	12.24	1	Vietnam
+Dalat	108.44	11.94	1	Vietnam
+Thanh Hoa	105.78	19.80	1	Vietnam
+Hai Duong	106.31	20.94	1	Vietnam
+Bac Ninh	106.07	21.18	1	Vietnam
+Tuyen Quang	105.21	21.82	1	Vietnam
+Lao Kay	103.97	22.48	1	Vietnam
+Lang Son	106.76	21.85	1	Vietnam
+Cao Bang	106.26	22.67	1	Vietnam
+Ban Me Thuot	108.05	12.67	1	Vietnam
+Soc Trang	105.98	9.60	1	Vietnam
+Can Tho	105.78	10.03	1	Vietnam
+My Tho	106.35	10.36	1	Vietnam
+Long Xuyen	105.42	10.38	1	Vietnam
+Rach Gia	105.08	10.01	1	Vietnam
+Ha Tien	104.49	10.38	1	Vietnam
+Bien Hoa	106.82	10.95	1	Vietnam
+Phnom Penh	104.92	11.56	2	Cambodia
+Battambang	103.20	13.10	1	Cambodia
+Siem Reap	103.86	13.36	1	Cambodia
+Kampot	104.18	10.61	1	Cambodia
+Kompong Som	103.49	10.63	1	Cambodia
+Kampong Cham	105.97	12.00	1	Cambodia
+Kratie	106.02	12.49	1	Cambodia
+Stung Treng	105.97	13.53	1	Cambodia
+Vientiane	102.60	17.97	1	Laos
+Luang Prabang	102.14	19.89	1	Laos
+Savannakhet	104.75	16.56	1	Laos
+Pakse	105.80	15.12	1	Laos
+Xieng Khouang	103.39	19.45	1	Laos
+Thakhek	104.83	17.41	1	Laos
+Singapur	103.85	1.29	3	Singapore
+Kuala Lumpur	101.69	3.15	2	Malaysia
+Penang	100.33	5.42	2	Malaysia
+Ipoh	101.09	4.60	2	Malaysia
+Malakka	102.25	2.19	2	Malaysia
+Taiping	100.74	4.85	2	Malaysia
+Seremban	101.94	2.72	1	Malaysia
+Johore Bahru	103.76	1.46	2	Malaysia
+Kuantan	103.32	3.82	1	Malaysia
+Alor Star	100.37	6.12	1	Malaysia
+Kota Bharu	102.24	6.13	1	Malaysia
+Kuala Terengganu	103.13	5.33	1	Malaysia
+Muar	102.57	2.05	1	Malaysia
+Klang	101.45	3.04	1	Malaysia
+Batu Pahat	102.93	1.85	1	Malaysia
+Kluang	103.32	2.03	1	Malaysia
+Port Dickson	101.80	2.52	1	Malaysia
+Teluk Anson	101.02	4.02	1	Malaysia
+Kangar	100.19	6.44	1	Malaysia
+Kuching	110.34	1.55	1	Malaysia
+Sibu	111.83	2.30	1	Malaysia
+Miri	114.00	4.40	1	Malaysia
+Bintulu	113.04	3.17	1	Malaysia
+Bandar Seri Begawan	114.94	4.94	1	Brunei
+Jesselton	116.07	5.98	1	Malaysia
+Sandakan	118.12	5.84	1	Malaysia
+Tawau	117.89	4.25	1	Malaysia
+Labuan	115.24	5.28	1	Malaysia
+Medan	98.67	3.59	2	Indonesia
+Palembang	104.75	-2.99	2	Indonesia
+Padang	100.36	-0.95	2	Indonesia
+Pakanbaru	101.45	0.51	1	Indonesia
+Benkoelen	102.27	-3.80	1	Indonesia
+Tandjong Karang	105.26	-5.43	1	Indonesia
+Kotaradja	95.32	5.55	1	Indonesia
+Sibolga	98.78	1.74	1	Indonesia
+Fort de Kock	100.37	-0.31	1	Indonesia
+Jambi	103.61	-1.61	1	Indonesia
+Pangkalpinang	106.12	-2.13	1	Indonesia
+Tandjong Pinang	104.45	0.92	1	Indonesia
+Batavia	106.85	-6.21	3	Indonesia
+Buitenzorg	106.80	-6.60	2	Indonesia
+Bandoeng	107.61	-6.92	2	Indonesia
+Semarang	110.42	-6.97	3	Indonesia
+Soerabaja	112.75	-7.25	3	Indonesia
+Jogjakarta	110.36	-7.80	2	Indonesia
+Soerakarta	110.83	-7.57	2	Indonesia
+Malang	112.63	-7.98	2	Indonesia
+Cheribon	108.55	-6.73	2	Indonesia
+Tegal	109.14	-6.87	1	Indonesia
+Pekalongan	109.67	-6.89	1	Indonesia
+Magelang	110.22	-7.47	1	Indonesia
+Madioen	111.52	-7.63	2	Indonesia
+Kediri	112.02	-7.82	1	Indonesia
+Probolinggo	113.22	-7.75	1	Indonesia
+Pasoeroean	112.91	-7.65	1	Indonesia
+Djember	113.48	-8.17	1	Indonesia
+Banjoewangi	114.35	-8.22	1	Indonesia
+Bojonegoro	111.88	-7.15	1	Indonesia
+Tjilatjap	109.02	-7.73	1	Indonesia
+Poerwokerto	109.24	-7.42	1	Indonesia
+Sukabumi	106.93	-6.92	1	Indonesia
+Serang	106.15	-6.12	1	Indonesia
+Tangerang	106.63	-6.18	1	Indonesia
+Garoet	107.70	-7.22	1	Indonesia
+Tasikmalaya	108.22	-7.33	1	Indonesia
+Salatiga	110.50	-7.33	1	Indonesia
+Blitar	112.44	-8.10	1	Indonesia
+Ponorogo	111.46	-7.87	1	Indonesia
+Denpasar	115.22	-8.65	1	Indonesia
+Mataram	116.12	-8.58	1	Indonesia
+Kupang	123.61	-10.17	1	Indonesia
+Ende	121.66	-8.84	1	Indonesia
+Pontianak	109.33	-0.03	2	Indonesia
+Banjarmasin	114.59	-3.32	2	Indonesia
+Samarinda	117.15	-0.50	1	Indonesia
+Balikpapan	116.83	-1.27	1	Indonesia
+Tarakan	117.57	3.30	1	Indonesia
+Singkawang	108.98	0.91	1	Indonesia
+Makassar	119.41	-5.15	2	Indonesia
+Manado	124.84	1.49	1	Indonesia
+Palu	119.87	-0.90	1	Indonesia
+Kendari	122.51	-3.97	1	Indonesia
+Gorontalo	123.06	0.54	1	Indonesia
+Watampone	120.33	-4.53	1	Indonesia
+Parepare	119.63	-4.02	1	Indonesia
+Ambon	128.18	-3.70	1	Indonesia
+Ternate	127.38	0.79	1	Indonesia
+Tual	132.74	-5.63	1	Indonesia
+Banda Neira	129.90	-4.52	1	Indonesia
+Hollandia	140.72	-2.53	1	Indonesia
+Merauke	140.40	-8.49	1	Indonesia
+Manokwari	134.06	-0.86	1	Indonesia
+Sorong	131.25	-0.88	1	Indonesia
+Fakfak	132.30	-2.92	1	Indonesia
+Dili	125.57	-8.56	1	East Timor
+Baucau	126.45	-8.47	1	East Timor
+Manila	120.98	14.60	3	Philippines
+Cebu	123.89	10.32	2	Philippines
+Iloilo	122.56	10.70	2	Philippines
+Davao	125.61	7.07	1	Philippines
+Zamboanga	122.07	6.92	1	Philippines
+Bacolod	123.00	10.67	1	Philippines
+Vigan	120.39	17.57	1	Philippines
+Baguio	120.60	16.41	1	Philippines
+Legazpi	123.74	13.14	1	Philippines
+Tacloban	124.99	11.24	1	Philippines
+Cagayan de Oro	124.65	8.48	1	Philippines
+Dagupan	120.34	16.04	1	Philippines
+Lucena	121.61	13.94	1	Philippines
+Batangas	121.06	13.76	1	Philippines
+Jolo	121.00	6.05	1	Philippines
+Aparri	121.63	18.36	1	Philippines
+Laoag	120.59	18.20	1	Philippines
+Surigao	125.49	9.79	1	Philippines
+Pagadian	123.43	7.83	1	Philippines
+Dumaguete	123.30	9.31	1	Philippines
+Tuguegarao	121.73	17.61	1	Philippines
+Calbayog	124.06	12.07	1	Philippines
+Naga	123.19	13.62	1	Philippines
+Puerto Princesa	118.74	9.74	1	Philippines
+Cotabato	124.25	7.22	1	Philippines
+Iligan	124.23	8.23	1	Philippines
+Port Moresby	147.18	-9.44	1	Papua New Guinea
+Rabaul	152.17	-4.20	1	Papua New Guinea
+Lae	147.00	-6.73	1	Papua New Guinea
+Madang	145.79	-5.22	1	Papua New Guinea
+Wewak	143.62	-3.55	1	Papua New Guinea
+Kieta	155.57	-6.22	1	Papua New Guinea
+Samarai	150.67	-10.62	1	Papua New Guinea
+Kavieng	150.80	-2.57	1	Papua New Guinea
+Finschhafen	147.85	-6.60	1	Papua New Guinea
+Vanimo	141.30	-2.68	1	Papua New Guinea

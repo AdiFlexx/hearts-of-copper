@@ -89,6 +89,7 @@
     fort: { n: 'Festung', cost: 1500, max: 5, d: 'Jede Stufe erschwert Angriffe um 12 %.' },
     air: { n: 'Flugplatz', cost: 1500, max: 5, d: 'Basis für 200 Flugzeuge je Stufe.' },
     port: { n: 'Hafen', cost: 2500, max: 3, coastal: 1, d: 'Erlaubt Einschiffung, Flottenbasis und Nachschub über See.' },
+    hub: { n: 'Versorgungszentrum', cost: 4000, max: 1, d: 'Versorgt das Umland wie die Hauptstadt, solange eigenes Gebiet es mit der Hauptstadt oder einem Hafen verbindet.' },
     aa: { n: 'Flakstellung', cost: 1500, max: 3, d: 'Mindert Bombenschäden.' },
   };
   D.BLDK = Object.keys(D.BLD);

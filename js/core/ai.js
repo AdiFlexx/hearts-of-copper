@@ -52,7 +52,7 @@
         for (const [p, w] of want) { const def = w - have.get(p); if (def <= 0.05 || dead.has(p + reg)) continue; const s = def / (1 + dist(u.loc, p) / 260); if (s > bs) { bs = s; best = p; } }
         if (best < 0) break;
         if (best === u.loc) { have.set(best, have.get(best) + 1); if (u.path.length) H.Mi.halt(u); placed = true; break; }
-        if (H.Mi.order(u, best, { safe: true, invade: false, noEnemy: true })) { have.set(best, have.get(best) + 1); placed = true; } else dead.add(best + reg);
+        if (H.Mi.order(u, best, { safe: true, invade: false, noEnemy: true, max: 24 * 50 })) { have.set(best, have.get(best) + 1); placed = true; } else dead.add(best + reg);
       }
       if (placed) continue;
       // kein Platz an der Front: aus überfüllten Frontprovinzen in die zweite Linie ausweichen
@@ -64,11 +64,22 @@
     }
   }
 
+  // Provinzen, deren Nachbar einen anderen Kontrolleur hat (nur dort kann eine Front verlaufen)
+  let bcC = { k: '', l: null };
+  function borderCells() {
+    const G = H.G, M = H.M, k = H.rt.ctrlV + ':' + Math.floor(G.hour / 24) + ':' + G.wars.length; if (bcC.k === k) return bcC.l;
+    const l = [];
+    for (let i = 0; i < M.NP; i++) { const c = G.P[i].c, nb = M.P[i].nb; for (let j = 0; j < nb.length; j++) if (G.P[nb[j].id].c !== c) { l.push(i); break; } }
+    bcC = { k, l }; return l;
+  }
+  AI.borderCells = borderCells;
   // ---------- Frontverwaltung (KI und automatische Armeen des Spielers) ----------
   AI.frontRun = function (tag, units, mode, vs, agg, memo, opt) {
     const G = H.G, M = H.M, NP = M.NP;
-    const isEnemy = vs ? (c) => vs.has(c) : (c) => H.Dp.atWar(tag, c);
-    const mine = (c) => c === tag || H.Dp.friendly(tag, c);
+    const isEnemy0 = vs ? (c) => vs.has(c) : (c) => H.Dp.atWar(tag, c);
+    const mineT = {}, enT = {}; for (const t in G.C) { mineT[t] = t === tag || H.Dp.friendly(tag, t); enT[t] = isEnemy0(t); }
+    const isEnemy = (c) => enT[c] === undefined ? isEnemy0(c) : enT[c];
+    const mine = (c) => mineT[c] === undefined ? c === tag : mineT[c];
     // Feindstärke je Provinz
     const pw = new Float32Array(NP), thr0 = new Float32Array(NP);
     const passive = {};
@@ -83,21 +94,22 @@
         for (const n of M.P[i].nb) { const c2 = G.P[n.id].c; if (isEnemy(c2)) { th += thr0[n.id]; if (!tgt.has(n.id)) tgt.set(n.id, []); tgt.get(n.id).push(i); } }
         front.set(i, w0 + th / 90); any = true;
       }
-    } else for (let i = 0; i < NP; i++) {
+    } else for (const i of borderCells()) {
       if (!mine(G.P[i].c)) continue;
       let th = 0, adj = false;
       for (const n of M.P[i].nb) { const c2 = G.P[n.id].c; if (isEnemy(c2)) { adj = true; th += thr0[n.id]; if (!tgt.has(n.id)) tgt.set(n.id, []); tgt.get(n.id).push(i); } }
       if (adj) {
-        let w = 1 + th / 90 + M.P[i].vp * 0.12 + (i === C(tag).cap ? 3 : 0);
+        // Bedrohung zählt, aber gedeckelt: die Linie soll überall besetzt bleiben, statt sich an einer Stelle zu ballen
+        let w = 1 + Math.min(2.5, th / 110) + Math.min(2, M.P[i].vp * 0.1) + (i === C(tag).cap ? 3 : 0);
         if (G.P[i].o === tag) w *= 1.7; else if (G.P[i].c !== tag) w *= dist(i, C(tag).cap) < 900 ? 0.6 : 0.2;
         front.set(i, w); any = true;
       }
     }
     if (!any) return false;
     const war = !vs || [...vs].some((t) => H.Dp.atWar(tag, t));
-    if (!vs && !opt && units.length > 20) for (let i = 0; i < NP; i++) {
+    if (!vs && !opt && units.length > 20) for (const i of borderCells()) {
       if (G.P[i].c !== tag || front.has(i)) continue;
-      for (const n of M.P[i].nb) { const c2 = G.P[n.id].c; if (c2 !== tag && !mine(c2) && !isEnemy(c2)) { front.set(i, 0.7); break; } }
+      for (const n of M.P[i].nb) { const c2 = G.P[n.id].c; if (c2 !== tag && !mine(c2) && !isEnemy(c2)) { front.set(i, 0.35); break; } }
     }
     // Schwerpunkt: die schwächste Stelle der feindlichen Linie suchen und dort Kräfte ballen
     if (mode === 'atk' && war && units.length >= 6 && memo) {
@@ -217,14 +229,14 @@
     if (!c.tech.land1) return;
     const idle = units.filter((u) => u.loc < M.NP && !u.path.length && u.atk < 0 && u.org > 0.7 && u.str > 0.6);
     if (idle.length < 3) return;
-    const ports = []; for (let i = 0; i < M.NP; i++) if (G.P[i].c === tag && G.P[i].port) ports.push(i);
+    const ports = []; for (const i of M.CO) if (G.P[i].c === tag && G.P[i].port) ports.push(i);
     if (!ports.length) return;
     const pw = new Float32Array(M.NP);
     for (const id in G.U) { const u = G.U[id]; if (u.loc < M.NP && H.Dp.atWar(tag, u.o)) pw[u.loc] += H.Mi.power(u); }
     let best = -1, bs = -1e9, from = -1;
     const src = idle[0].loc;
-    for (let q = 0; q < M.NP; q++) {
-      const g = G.P[q]; if (!M.P[q].coastal || !H.Dp.atWar(tag, g.c)) continue;
+    for (const q of M.CO) {
+      const g = G.P[q]; if (!H.Dp.atWar(tag, g.c)) continue;
       if (!c.tech.land2 && D.C[g.c] && D.C[g.c].major && H.W.isCore(q, g.c) && H.Dp.lostFrac(g.c) < 0.25) continue;
       let ok = false; for (const z of M.P[q].seas) { const dom = H.rt.seaDom[z]; if (!dom || !H.Dp.atWar(dom, tag)) { ok = true; break; } }
       if (!ok) continue;
@@ -256,7 +268,7 @@
       const agg = c.x.fuel < 0.3 ? 0 : stale || c.spirits.indexOf('barbarossa') >= 0 ? (soft ? 1 : 2) : 1;
       // ein Siebtel der Divisionen bleibt als Reserve für Küsten und Hauptstadt zurück
       // Wer nur fremden Boden verteidigt, schickt höchstens ein Expeditionskorps
-      let ownFront = false; for (let i = 0; i < H.M.NP && !ownFront; i++) if (H.G.P[i].o === tag && H.G.P[i].c === tag) for (const n of H.M.P[i].nb) if (H.Dp.atWar(tag, H.G.P[n.id].c)) { ownFront = true; break; }
+      const ownFront = ownFronts().has(tag);
       const res = !ownFront ? units.filter((u) => u.id % 3 !== 0) : units.length > 10 ? units.filter((u) => u.id % 7 === 0) : [];
       const fr = !ownFront ? units.filter((u) => u.id % 3 === 0) : res.length ? units.filter((u) => u.id % 7 !== 0) : units;
       // Aufmarsch für den nächsten geplanten Feldzug: die Hälfte der Frontverbände verlegt an die neue Grenze
@@ -271,6 +283,14 @@
       else garrison(tag, units.slice(Math.ceil(units.length * 0.7)));
     }
   };
+  // Staaten, deren eigenes Kernland an einen Kriegsgegner grenzt (einmal je 12 Stunden für alle berechnet)
+  let ofC = { k: -1, s: null };
+  function ownFronts() {
+    const G = H.G, M = H.M, k = Math.floor(G.hour / 12); if (ofC.k === k && ofC.n === G.wars.length) return ofC.s;
+    const s = new Set();
+    for (let i = 0; i < M.NP; i++) { const p = G.P[i]; if (p.o !== p.c || s.has(p.o) || !H.Dp.inWar(p.o)) continue; for (const n of M.P[i].nb) if (H.Dp.atWar(p.o, G.P[n.id].c)) { s.add(p.o); break; } }
+    ofC = { k, n: G.wars.length, s }; return s;
+  }
   function isFrontProv(tag, i) { for (const n of H.M.P[i].nb) if (H.Dp.atWar(tag, H.G.P[n.id].c)) return true; return false; }
 
   // Automatische Armeen des Spielers
@@ -682,7 +702,8 @@
       const c = G.C[tag]; if (!c.on || c.capit) continue;
       const h = hashTag(tag); const war = H.Dp.inWar(tag);
       if (tag === G.player && !G.opts.observer) { if ((hour + h) % 12 === 0) AI.playerArmies(c); continue; }
-      if (war ? (hour + h) % 12 === 0 : (hour + h * 7) % (24 * 6) === 0) AI.military(c);
+      // wer auf eigenem Boden angegriffen wird, reagiert doppelt so oft
+      if (war ? (hour + h) % (H.Dp.lostFrac(tag) > 0.004 ? 6 : 12) === 0 : (hour + h * 7) % (24 * 6) === 0) AI.military(c);
     }
   };
 })();

@@ -1,0 +1,165 @@
+name	lon	lat	size	country
+Madrid	-3.70	40.42	3	Spain
+Barcelona	2.17	41.39	3	Spain
+Valencia	-0.38	39.47	3	Spain
+Sevilla	-5.98	37.39	3	Spain
+Saragossa	-0.88	41.65	2	Spain
+Málaga	-4.42	36.72	2	Spain
+Murcia	-1.13	37.98	2	Spain
+Bilbao	-2.93	43.26	2	Spain
+Valladolid	-4.72	41.65	2	Spain
+Córdoba	-4.78	37.89	2	Spain
+Alicante	-0.48	38.35	2	Spain
+Gijón	-5.66	43.54	2	Spain
+La Coruña	-8.41	43.37	2	Spain
+Vigo	-8.72	42.23	2	Spain
+Granada	-3.60	37.18	2	Spain
+Oviedo	-5.85	43.36	2	Spain
+Cádiz	-6.29	36.53	2	Spain
+Almería	-2.46	36.84	2	Spain
+Santander	-3.80	43.46	2	Spain
+San Sebastián	-2.00	43.32	2	Spain
+Pamplona	-1.64	42.82	2	Spain
+Palma	2.65	39.57	2	Spain
+Las Palmas	-15.41	28.12	2	Spain
+Santa Cruz de Tenerife	-16.25	28.47	2	Spain
+Jerez de la Frontera	-6.14	36.69	2	Spain
+Badajoz	-6.97	38.88	2	Spain
+Salamanca	-5.66	40.97	2	Spain
+Burgos	-3.70	42.34	2	Spain
+León	-5.57	42.60	2	Spain
+Toledo	-4.02	39.86	1	Spain
+Cáceres	-6.37	39.47	1	Spain
+Huelva	-6.94	37.26	2	Spain
+Logroño	-2.45	42.47	1	Spain
+Vitoria	-2.67	42.85	2	Spain
+Santiago de Compostela	-8.54	42.88	1	Spain
+Tarragona	1.25	41.12	2	Spain
+Lleida	0.62	41.62	2	Spain
+Girona	2.82	41.98	2	Spain
+Castellón de la Plana	-0.05	39.99	2	Spain
+Ferrol	-8.24	43.48	2	Spain
+Cartagena	-0.99	37.61	2	Spain
+Lugo	-7.56	43.01	1	Spain
+Ourense	-7.86	42.34	1	Spain
+Pontevedra	-8.65	42.43	1	Spain
+Ponferrada	-6.60	42.55	1	Spain
+Ávila	-4.70	40.66	1	Spain
+Segovia	-4.12	40.95	1	Spain
+Soria	-2.47	41.76	1	Spain
+Palencia	-4.52	42.01	1	Spain
+Zamora	-5.74	41.50	1	Spain
+Guadalajara	-3.16	40.63	1	Spain
+Cuenca	-2.13	40.07	1	Spain
+Ciudad Real	-3.93	38.99	1	Spain
+Albacete	-1.85	38.99	1	Spain
+Teruel	-1.11	40.35	1	Spain
+Huesca	-0.41	42.14	1	Spain
+Tudela	-1.61	42.06	1	Spain
+Jaca	-0.55	42.57	1	Spain
+Manresa	1.83	41.73	1	Spain
+Sabadell	2.11	41.55	1	Spain
+Mataró	2.44	41.54	1	Spain
+Figueres	2.96	42.27	1	Spain
+Vilanova i la Geltrú	1.73	41.22	1	Spain
+Reus	1.11	41.15	1	Spain
+Tortosa	0.52	40.81	1	Spain
+Morella	-0.09	40.62	1	Spain
+Vinaròs	0.47	40.47	1	Spain
+Sagunto	-0.27	39.68	1	Spain
+Alzira	-0.44	39.15	1	Spain
+Gandía	-0.16	38.97	1	Spain
+Xàtiva	-0.52	38.99	1	Spain
+Alcoy	-0.48	38.70	1	Spain
+Elche	-0.70	38.27	1	Spain
+Orihuela	-0.94	38.08	1	Spain
+Dénia	0.11	38.84	1	Spain
+Lorca	-1.70	37.67	1	Spain
+Linares	-3.63	38.09	1	Spain
+Úbeda	-3.37	38.01	1	Spain
+Antequera	-4.56	37.02	1	Spain
+Ronda	-5.16	36.74	1	Spain
+Algeciras	-5.45	36.13	1	Spain
+Marbella	-4.89	36.51	1	Spain
+Vélez-Málaga	-4.10	36.78	1	Spain
+Motril	-3.52	36.75	1	Spain
+Guadix	-3.14	37.30	1	Spain
+Loja	-4.15	37.17	1	Spain
+Sanlúcar de Barrameda	-6.35	36.78	1	Spain
+Écija	-5.08	37.58	1	Spain
+Osuna	-5.10	37.24	1	Spain
+Utrera	-5.79	37.18	1	Spain
+Mérida	-6.34	38.92	1	Spain
+Almendralejo	-6.40	38.68	1	Spain
+Plasencia	-6.09	40.03	1	Spain
+Trujillo	-5.88	39.46	1	Spain
+Talavera de la Reina	-4.83	39.96	1	Spain
+Aranjuez	-3.61	40.03	1	Spain
+Alcalá de Henares	-3.36	40.48	1	Spain
+Sigüenza	-2.44	41.06	1	Spain
+Ejea de los Caballeros	-1.14	42.13	1	Spain
+Estella	-2.03	42.67	1	Spain
+Miranda de Ebro	-2.95	42.69	1	Spain
+Aranda de Duero	-3.69	41.67	1	Spain
+Medina del Campo	-4.91	41.31	1	Spain
+Astorga	-6.06	42.46	1	Spain
+Eibar	-2.47	43.18	1	Spain
+Irún	-1.79	43.34	1	Spain
+Durango	-2.63	43.17	1	Spain
+Avilés	-5.92	43.56	1	Spain
+Villanueva de la Serena	-5.79	38.98	1	Spain
+Don Benito	-5.86	38.95	1	Spain
+Zafra	-6.42	38.42	1	Spain
+Moguer	-6.84	37.27	1	Spain
+Mahón	-4.27	39.89	1	Spain
+Ciutadella	3.84	40.00	1	Spain
+Ibiza	1.44	38.91	1	Spain
+Arrecife	-13.54	28.96	1	Spain
+Puerto del Rosario	-13.86	28.50	1	Spain
+San Cristóbal de La Laguna	-16.32	28.49	1	Spain
+Puerto de la Cruz	-16.55	28.41	1	Spain
+Ceuta	-5.32	35.89	1	Spain
+Melilla	-2.94	35.29	1	Spain
+Gibraltar	-5.35	36.14	1	Gibraltar
+Lissabon	-9.14	38.72	3	Portugal
+Porto	-8.61	41.15	2	Portugal
+Coimbra	-8.42	40.21	1	Portugal
+Braga	-8.43	41.55	1	Portugal
+Setúbal	-8.89	38.52	1	Portugal
+Faro	-7.93	37.02	1	Portugal
+Évora	-7.91	38.57	1	Portugal
+Aveiro	-8.65	40.64	1	Portugal
+Leiria	-8.81	39.74	1	Portugal
+Viseu	-7.91	40.66	1	Portugal
+Guarda	-7.27	40.54	1	Portugal
+Castelo Branco	-7.50	39.82	1	Portugal
+Portalegre	-7.43	39.30	1	Portugal
+Beja	-7.86	38.02	1	Portugal
+Vila Real	-7.74	41.30	1	Portugal
+Bragança	-6.74	41.81	1	Portugal
+Viana do Castelo	-8.83	41.69	1	Portugal
+Santarém	-8.69	39.24	1	Portugal
+Tomar	-8.41	39.60	1	Portugal
+Figueira da Foz	-8.86	40.15	1	Portugal
+Covilhã	-7.51	40.28	1	Portugal
+Elvas	-7.16	38.88	1	Portugal
+Lagos	-8.67	37.10	1	Portugal
+Tavira	-7.64	37.13	1	Portugal
+Sines	-8.87	37.96	1	Portugal
+Torres Vedras	-9.26	39.09	1	Portugal
+Caldas da Rainha	-9.14	39.40	1	Portugal
+Póvoa de Varzim	-8.76	41.38	1	Portugal
+Guimarães	-8.30	41.44	1	Portugal
+Chaves	-7.47	41.74	1	Portugal
+Mértola	-7.66	37.64	1	Portugal
+Moura	-7.45	38.14	1	Portugal
+Estremoz	-7.59	38.84	1	Portugal
+Alcobaça	-8.97	39.55	1	Portugal
+Abrantes	-7.73	39.46	1	Portugal
+Peniche	-9.38	39.36	1	Portugal
+Entroncamento	-8.47	39.47	1	Portugal
+Vila Franca de Xira	-8.99	38.95	1	Portugal
+Ponta Delgada	-25.67	37.74	1	Portugal
+Angra do Heroísmo	-27.22	38.66	1	Portugal
+Horta	-28.63	38.53	1	Portugal
+Funchal	-16.91	32.65	1	Portugal

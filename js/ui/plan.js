@@ -59,10 +59,35 @@
     if (on && k < 0) arr.push(pid); else if (!on && k >= 0) arr.splice(k, 1); else return;
     H.MV.dirty = true; UI.planBar();
   };
+  // Grenzabschnitt: zusammenhängende eigene Provinzen entlang der Grenze zu einem Land (wie die Fronten in HoI4)
+  UI.borderSeg = function (pid) {
+    const G = H.G, M = H.M; const cnt = {};
+    for (const n of M.P[pid].nb) { const t = G.P[n.id].c; if (!n.strait && !mine(t)) cnt[t] = (cnt[t] || 0) + (H.Dp.atWar(G.player, t) ? 10 : 1); }
+    let foe = null, b = 0; for (const t in cnt) if (cnt[t] > b) { b = cnt[t]; foe = t; }
+    if (!foe) return null;
+    const touches = (i) => { for (const n of M.P[i].nb) if (!n.strait && G.P[n.id].c === foe) return true; return false; };
+    const seg = [pid], seen = new Set([pid]);
+    for (let k = 0; k < seg.length; k++) for (const n of M.P[seg[k]].nb) { const j = n.id; if (seen.has(j) || n.strait) continue; seen.add(j); if (mine(G.P[j].c) && touches(j)) seg.push(j); }
+    return { foe, seg };
+  };
   UI.planToggle = function (pid) {
     const pl = UI.planning; if (!pl) return;
     if (!UI.planCan(pid)) { UI.toast(pl.tool === 'fr' ? 'Die Front verläuft durch eigene Provinzen' : 'Angriffsziele liegen beim Gegner an dieser Front', 'err'); return; }
-    UI.planSet(pid, !UI.planHas(pid)); H.A.sfx('tap');
+    const on = !UI.planHas(pid), M = H.M, G = H.G, P = pl.a.plan;
+    if (pl.tool === 'fr') {
+      const b = UI.borderSeg(pid);
+      if (b) {
+        // ganze Grenze zu diesem Land auf einmal
+        for (const i of b.seg) UI.planSet(i, on);
+        if (on) P.vs = (P.vs || []).filter((t) => t !== b.foe).concat([b.foe]);
+        UI.toast((on ? 'Front an der Grenze zu ' : 'Front entfernt: Grenze zu ') + H.W.name(b.foe) + ' (' + b.seg.length + ' Provinzen)', 'army');
+      } else UI.planSet(pid, on);
+    } else {
+      // Angriffsziel: die ganze Region, soweit sie derselbe Gegner hält
+      const c0 = G.P[pid].c, S = M.ST[M.P[pid].st];
+      for (const i of S.ps) if (i === pid || (G.P[i].c === c0 && UI.planCan(i))) UI.planSet(i, on);
+    }
+    H.A.sfx('tap');
   };
 
   // ---------- Leiste ----------
@@ -74,8 +99,8 @@
     const nb = new Set();
     for (let i = 0; i < M.NP; i++) { if (!mine(G.P[i].c)) continue; for (const n of M.P[i].nb) { const t = G.P[n.id].c; if (!n.strait && !mine(t) && G.C[t] && G.C[t].on) nb.add(t); } }
     const hint = pl.tool === 'fr'
-      ? 'Tippe auf die hell markierten Grenzprovinzen oder ziehe darüber. Provinzen im Hinterland ergeben eine Verteidigungslinie.'
-      : 'Tippe auf gegnerische Provinzen, die erobert werden sollen. Der Pfeil zeigt die Stoßrichtung.';
+      ? 'Tippe auf die Grenze: Der ganze Abschnitt zu diesem Land wird zur Front. Ziehen malt einzelne Provinzen, Provinzen im Hinterland ergeben eine Verteidigungslinie.'
+      : 'Tippe auf eine gegnerische Region, die erobert werden soll (ziehen wählt einzelne Provinzen). Der Pfeil zeigt die Stoßrichtung.';
     UI.morph(el, '<div class="hd">' + ico('flag') + '<span>Schlachtplan · ' + esc(a.n) + '</span><span class="hint">Planung ' + Math.round(P.pb * 100) + ' / ' + Math.round(cap * 100) + ' %</span><button class="x" data-a="planx" title="Fertig">' + ico('x') + '</button></div>' +
       '<div class="seg" style="display:flex;margin-top:7px"><button style="flex:1" data-a="pltool" data-t="fr" class="' + (pl.tool === 'fr' ? 'on' : '') + '">Frontlinie · ' + P.fr.length + '</button><button style="flex:1" data-a="pltool" data-t="gl" class="' + (pl.tool === 'gl' ? 'on' : '') + '"' + (P.fr.length ? '' : ' disabled') + '>Angriffsziel · ' + P.gl.length + '</button></div>' +
       '<div class="dim sm" style="margin:6px 1px">' + hint + '</div>' +
